@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="theme-color" content="#16283F" />
+<title>MNN Learning — Exam Simulation</title>
+<meta name="description" content="JLPT N5, N4 and JFT-Basic exam simulation with timer and auto-scoring." />
+
+<!-- Tipografi: Shippori Mincho (mincho Jepang asli, dipakai buat judul/
+     display — kesan "dokumen resmi/sertifikat", cocok sama subjek app ini)
+     + Zen Kaku Gothic New (gothic Jepang, buat UI/body, sangat legible buat
+     teks campuran JP+ID). Fallback system font di styles.css tetap jalan
+     kalau font ini gagal load; setelah kepakai sekali secara online, font
+     ini ikut ke-cache otomatis lewat fetch handler generic di sw.js. -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;0,9..40,800&family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+
+<script>try{var _p=parent.document.documentElement,_u=_p.getAttribute("data-ui")||"biru";document.documentElement.setAttribute("data-ui",_u);document.documentElement.setAttribute("data-theme",_p.getAttribute("data-theme")==="dark"?"dark":"light")}catch(e){}</script>
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<div class="page">
+
+  <!-- ============ LOADING SCREEN — cek status login/premium ============ -->
+  <section id="screen-loading" class="screen active">
+    <div class="splash-wrap exl-wrap">
+      <div class="exl-spin" aria-hidden="true"></div>
+      <p class="loading-text" id="loading-text">Preparing the simulation…</p>
+    </div>
+  </section>
+
+  <!-- ============ HOME — one screen: Exams / History tabs (no separate profile, paywall or login screens) ============ -->
+  <section id="screen-home" class="screen">
+    <div class="wrap">
+      <header class="ex-head">
+        <div class="ex-head-text">
+          <p class="ex-kicker">Practice</p>
+          <h1 class="ex-title">Exam Simulation</h1>
+          <p class="ex-sub" id="header-greeting">Timed mock exams that follow the real JLPT and JFT-Basic structure.</p>
+        </div>
+        <button class="ex-help" id="btn-help" type="button" aria-label="How it works">?</button>
+      </header>
+
+      <div class="tutorial-card" id="tutorial-card" hidden>
+        <div class="tutorial-card-head">
+          <p class="tutorial-card-title">How it works</p>
+          <button class="tutorial-close" id="btn-tutorial-close" type="button" aria-label="Close">
+            <svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><line x1="4" y1="4" x2="20" y2="20"/><line x1="20" y1="4" x2="4" y2="20"/></svg>
+          </button>
+        </div>
+        <ol class="tutorial-steps">
+          <li><strong>Pick an exam</strong> — JLPT N5, JLPT N4 or JFT-Basic (for SSW). N5 is free; N4 and JFT-Basic are part of Premium.</li>
+          <li><strong>Choose a length</strong> — Quick, Medium or Full, depending on how much time you have.</li>
+          <li><strong>Work through each section</strong> — Moji-Goi, Bunpou, Choukai and Dokkai, in order, with the timer running.</li>
+          <li><strong>Get your result</strong> — scored automatically using the official score structure, with a certificate you can print.</li>
+        </ol>
+        <button class="tutorial-ok" id="btn-tutorial-ok" type="button">Got it</button>
+      </div>
+
+      <div class="ex-tabs" role="tablist">
+        <button class="ex-tab active" data-tab="exams" type="button" role="tab">Exams</button>
+        <button class="ex-tab" data-tab="history" type="button" role="tab">History</button>
+      </div>
+
+      <div id="tab-exams">
+        <div class="ex-stats" id="exam-stats"></div>
+
+        <div id="level-cards">
+          <button class="level-card" data-level="N5" type="button">
+            <div class="level-badge n5">N5</div>
+            <div class="level-info">
+              <p class="level-name">JLPT N5</p>
+              <p class="level-sub">Beginner · 5 question sets</p>
+              <p class="level-best" hidden></p>
+            </div>
+            <div class="level-right"><span class="chevron">›</span></div>
+          </button>
+          <button class="level-card" data-level="N4" type="button">
+            <div class="level-badge n4">N4</div>
+            <div class="level-info">
+              <p class="level-name">JLPT N4</p>
+              <p class="level-sub">Basic · 5 question sets</p>
+              <p class="level-best" hidden></p>
+            </div>
+            <div class="level-right"><span class="chevron">›</span></div>
+          </button>
+          <button class="level-card" data-level="JFT" type="button">
+            <div class="level-badge jft">JFT</div>
+            <div class="level-info">
+              <p class="level-name">JFT-Basic</p>
+              <p class="level-sub">For SSW · 7 question sets</p>
+              <p class="level-best" hidden></p>
+            </div>
+            <div class="level-right"><span class="chevron">›</span></div>
+          </button>
+        </div>
+
+        <div class="tip-card" id="tip-card">
+          <span class="tip-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7c.5.4.8 1 .8 1.6V17h6.4v-.7c0-.6.3-1.2.8-1.6A7 7 0 0 0 12 2z"/></svg>
+          </span>
+          <p class="tip-text" id="tip-text">Tips will appear here.</p>
+        </div>
+      </div>
+
+      <div id="tab-history" hidden>
+        <div class="history-filter" id="history-filter" role="tablist" aria-label="Filter by level"></div>
+        <div id="history-summary"></div>
+        <div id="history-list"></div>
+        <p class="history-sub">Saved on this device only. Keeps your last 50 results.</p>
+        <button id="btn-history-clear" class="logout-btn" type="button">Clear history</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ ROOM — exam format, question set, mode, history ============ -->
+  <section id="screen-room" class="screen">
+    <div class="wrap">
+      <div class="ex-bar">
+        <button class="ex-back" id="btn-room-back" type="button" aria-label="Back"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg></button>
+        <div class="ex-bar-mid">
+          <p class="ex-bar-title" id="room-title">JLPT N5</p>
+          <p class="ex-bar-sub">Exam Simulation</p>
+        </div>
+        <span class="exam-level-tag" id="room-level-tag">N5</span>
+      </div>
+
+      <div id="room-voice-warning"></div>
+
+      <div class="rm-card">
+        <h2 class="rm-h">Exam format</h2>
+        <ol class="rm-steps" id="room-phase-list"></ol>
+        <p class="rm-rule" id="room-requirement"></p>
+      </div>
+
+      <div class="rm-label">Question set</div>
+      <div class="rm-sets" id="pkg-options" role="tablist"></div>
+
+      <div class="rm-label">Mode</div>
+      <div class="rm-modes" id="count-options" role="radiogroup"></div>
+
+      <div class="rm-label">Name on certificate</div>
+      <input id="input-room-name" class="input" placeholder="Your name" autocomplete="name" maxlength="40" />
+
+      <button id="btn-start" class="rm-start" type="button">Start simulation</button>
+      <p class="rm-note">Choukai uses your device's built-in voice. Turn up the volume. Audio can be played up to 2 times per question.</p>
+
+      <div class="rm-label">History</div>
+      <div class="rm-history" id="room-history"></div>
+    </div>
+  </section>
+
+  <!-- ============ EXAM SCREEN ============ -->
+  <section id="screen-exam" class="screen">
+    <div class="exam-wrap">
+      <div class="exam-header">
+        <div>
+          <div class="exam-level-tag" id="exam-level-tag">N3</div>
+          <div class="exam-section-label" id="exam-section-label">Vocab / Grammar</div>
+        </div>
+        <div class="timer-box">
+          <div class="timer-label">Time left</div>
+          <div class="timer-value" id="timer-value">30:00</div>
+        </div>
+      </div>
+
+      <div class="progress-track" id="progress-track"></div>
+      <div class="section-counter" id="section-counter">Section 1 / 4 — Question 1 / 5</div>
+
+      <div class="q-card">
+        <div class="q-text" id="q-text">Question appears here</div>
+        <div id="q-extra"></div>
+        <div class="options-grid" id="options-grid"></div>
+        <div class="nav-bar" id="nav-bar">
+          <button id="btn-prev" class="nav-btn prev-btn">‹ Previous</button>
+          <button id="btn-finish-session" class="nav-btn finish-btn">Finish Section</button>
+          <button id="btn-next" class="nav-btn next-btn">Next ›</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ RESULT SCREEN ============ -->
+  <section id="screen-result" class="screen">
+    <div class="result-wrap">
+      <div class="result-header">
+        <h2 class="result-title">Simulation Results</h2>
+        <p class="result-sub">Your result certificate is shown below</p>
+      </div>
+
+      <div class="score-grid" id="result-score-view"></div>
+
+      <!-- Sertifikat langsung tampil di sini, tanpa perlu download dulu -->
+      <div id="certificate-view" class="certificate-inline"></div>
+
+      <div class="result-actions">
+        <button id="btn-print" class="download-btn">Print / Save as PDF</button>
+        <button id="btn-restart" class="restart-btn">Back to Level List</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CUSTOM CONFIRM MODAL (bukan native browser confirm) ============ -->
+  <div id="confirm-overlay" class="confirm-overlay" hidden style="display:none">
+    <div class="confirm-box">
+      <p id="confirm-message" class="confirm-message">Confirmation message</p>
+      <div class="confirm-actions">
+        <button id="confirm-cancel" class="confirm-btn confirm-cancel">Cancel</button>
+        <button id="confirm-ok" class="confirm-btn confirm-ok">Yes, continue</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============ PANDUAN PASANG SUARA JEPANG (voice TTS) ============ -->
+  <div id="voice-guide-overlay" class="confirm-overlay" hidden style="display:none">
+    <div class="confirm-box voice-guide-box">
+      <p class="voice-guide-title">Japanese Voice Not Installed</p>
+      <p class="voice-guide-desc">
+        The choukai (listening) audio uses your phone's built-in text-to-speech voice, not a file from the internet —
+        so once a Japanese voice is installed, all audio works, even offline.
+        A website can't install it automatically, but it only takes a few quick steps:
+      </p>
+      <ol class="voice-guide-steps" id="voice-guide-steps"></ol>
+      <button id="btn-voice-guide-settings" class="start-btn" type="button" hidden>Open Voice Settings</button>
+      <button id="btn-voice-guide-close" class="confirm-btn confirm-cancel" type="button">Close</button>
+    </div>
+  </div>
+
+  <!-- ============ TOAST / SNACKBAR ============ -->
+  <div id="toast-stack" class="toast-stack"></div>
+
+  <!-- ============ UPDATE PROMPT (muncul kalau ada versi app baru) ============ -->
+  <div id="update-toast" class="update-toast" hidden>
+    <span class="update-toast-text">A new version is available — refresh to use it.</span>
+    <button id="btn-update-refresh" class="update-toast-btn" type="button">Refresh</button>
+  </div>
+
+</div>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>

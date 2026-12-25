@@ -1,0 +1,917 @@
+[
+  {
+    "id": "N2_01",
+    "title": "高齢化{こうれいか}社会{しゃかい}と 労働力{ろうどうりょく}不足{ぶそく}",
+    "text": "日本{にほん}は 世界{せかい}でも 有数{ゆうすう}の 高齢化{こうれいか}社会{しゃかい}であり、\n総人口{そうじんこう}に 占{し}める 65歳{さい}以上{いじょう}の 割合{わりあい}は 年々{ねんねん} 上昇{じょうしょう}している。\nこの 傾向{けいこう}は、労働{ろうどう}人口{じんこう}の 減少{げんしょう}を 招{まね}き、\n多{おお}くの 業界{ぎょうかい}で 深刻{しんこく}な 人手{ひとで}不足{ぶそく}を 引{ひ}き起{お}こして いる。\nこうした 中{なか}、企業{きぎょう}各社{かくしゃ}は 外国人{がいこくじん}労働者{ろうどうしゃ}の 受{う}け入{い}れや、\nAI・ロボットによる 自動化{じどうか}を 進{すす}める ことで、この 課題{かだい}に 対応{たいおう}しようと して いる。\nしかし、単純{たんじゅん}な 労働力{ろうどうりょく}の 補充{ほじゅう}だけでなく、働{はたら}き方{かた}そのものを\n見直{みなお}す ことも、今後{こんご} 避{さ}けて 通{とお}れない 課題{かだい}と 言{い}えるだろう。",
+    "translation": "Jepang adalah salah satu negara dengan masyarakat paling menua di dunia, dan proporsi penduduk berusia 65 tahun ke atas dari total populasi terus meningkat setiap tahun.\nTren ini menyebabkan penurunan angkatan kerja, dan menimbulkan kekurangan tenaga kerja yang serius di banyak sektor industri.\nDi tengah situasi ini, berbagai perusahaan berupaya mengatasi tantangan ini dengan menerima pekerja asing dan mendorong otomatisasi melalui AI dan robot.\nNamun, bukan hanya sekadar menambal kekurangan tenaga kerja, meninjau ulang cara kerja itu sendiri juga bisa dikatakan sebagai tantangan yang tidak bisa dihindari ke depannya.",
+    "vocab": [
+      {
+        "word": "高齢化",
+        "reading": "こうれいか",
+        "meaning": "penuaan (populasi)",
+        "meaning_en": "population aging"
+      },
+      {
+        "word": "招く",
+        "reading": "まねく",
+        "meaning": "mengundang/menyebabkan",
+        "meaning_en": "to invite, to bring about"
+      },
+      {
+        "word": "見直す",
+        "reading": "みなおす",
+        "meaning": "meninjau ulang",
+        "meaning_en": "to review, to reconsider"
+      }
+    ],
+    "questions": [
+      {
+        "question": "労働力{ろうどうりょく}不足{ぶそく}の 原因{げんいん}は 何{なに}だと 述{の}べられて いるか。",
+        "choices": [
+          "若者{わかもの}の 失業{しつぎょう}",
+          "高齢化{こうれいか}による 労働{ろうどう}人口{じんこう}の 減少{げんしょう}",
+          "外国人{がいこくじん}労働者{ろうどうしゃ}の 増加{ぞうか}"
+        ],
+        "answer": 1,
+        "explanation": "「この傾向は、労働人口の減少を招き…人手不足を引き起こしている」と書いてあります。"
+      },
+      {
+        "question": "筆者{ひっしゃ}は、労働力{ろうどうりょく}不足{ぶそく}の 解決{かいけつ}に 何{なに}が 必要{ひつよう}だと 考{かんが}えて いるか。",
+        "choices": [
+          "外国人{がいこくじん}労働者{ろうどうしゃ}を 減{へ}らす こと",
+          "働{はたら}き方{かた}そのものを 見直{みなお}す こと",
+          "定年{ていねん}を 早{はや}める こと"
+        ],
+        "answer": 1,
+        "explanation": "「働き方そのものを見直すことも…避けて通れない課題」と述べています。"
+      },
+      {
+        "question": "企業{きぎょう}各社{かくしゃ}は 人手{ひとで}不足{ぶそく}に どう 対応{たいおう}しようと して いるか。",
+        "choices": [
+          "外国人{がいこくじん}労働者{ろうどうしゃ}の 受{う}け入{い}れや AI・ロボットの 導入{どうにゅう}",
+          "採用{さいよう}を 完全{かんぜん}に やめる こと",
+          "会社{かいしゃ}を 減{へ}らす こと"
+        ],
+        "answer": 0,
+        "explanation": "「外国人労働者の受け入れや、AI・ロボットによる自動化を進めることで、この課題に対応しようとしている」と書いてあります。"
+      }
+    ],
+    "difficulty": "sedang",
+    "theme": "shakai",
+    "translation_en": "Japan is one of the most rapidly aging societies in the world, and the proportion of people aged 65 and over in the total population rises every year.\nThis trend leads to a shrinking workforce and causes serious labor shortages in many industries.\nAgainst this background, various companies are trying to tackle the challenge by accepting foreign workers and promoting automation through AI and robots.\nHowever, beyond simply filling labor shortages, reviewing the way we work itself can be called a challenge that cannot be avoided in the future."
+  },
+  {
+    "id": "N2_02",
+    "title": "ワークライフバランスを 考{かんが}える",
+    "text": "近年{きんねん}、「ワークライフバランス」という 言葉{ことば}が 頻繁{ひんぱん}に 聞{き}かれる ように なった。\nこれは、仕事{しごと}と 私生活{しせいかつ}の 調和{ちょうわ}を 意味{いみ}する 言葉{ことば}であり、\n長時間{ちょうじかん}労働{ろうどう}が 当{あ}たり前{まえ}だった これまでの 日本{にほん}の 働{はたら}き方{かた}への\n反省{はんせい}から 生{う}まれた 概念{がいねん}だと 言{い}える。\nとはいえ、実際{じっさい}に ワークライフバランスを 実現{じつげん}する ことは 容易{ようい}ではない。\n残業{ざんぎょう}を 減{へ}らそうと しても、業務{ぎょうむ}量{りょう}が 変{か}わらなければ、\n結局{けっきょく} 家{いえ}に 仕事{しごと}を 持{も}ち帰{かえ}る ことに なりかねない。\n真{しん}の 意味{いみ}で 働{はたら}き方{かた}を 変{か}える ためには、業務{ぎょうむ}の 効率化{こうりつか}や\n組織{そしき}全体{ぜんたい}の 意識{いしき}改革{かいかく}が 欠{か}かせない だろう。",
+    "translation": "Belakangan ini, istilah \"work-life balance\" sering terdengar.\nIni adalah kata yang berarti keseimbangan antara pekerjaan dan kehidupan pribadi, dan bisa dikatakan sebagai konsep yang lahir dari refleksi terhadap cara kerja Jepang sebelumnya yang menganggap kerja lembur berjam-jam sebagai hal biasa.\nMeskipun demikian, mewujudkan work-life balance dalam kenyataan tidaklah mudah.\nSekalipun berusaha mengurangi lembur, jika jumlah pekerjaan tidak berubah, pada akhirnya bisa saja pekerjaan dibawa pulang ke rumah.\nUntuk benar-benar mengubah cara kerja, efisiensi pekerjaan dan perubahan kesadaran seluruh organisasi tidak bisa dihindari.",
+    "vocab": [
+      {
+        "word": "調和",
+        "reading": "ちょうわ",
+        "meaning": "keselarasan/keseimbangan",
+        "meaning_en": "harmony, balance"
+      },
+      {
+        "word": "持ち帰る",
+        "reading": "もちかえる",
+        "meaning": "membawa pulang",
+        "meaning_en": "to take home"
+      },
+      {
+        "word": "欠かせない",
+        "reading": "かかせない",
+        "meaning": "tidak bisa dihindari/wajib ada",
+        "meaning_en": "indispensable, essential"
+      }
+    ],
+    "questions": [
+      {
+        "question": "「ワークライフバランス」は どのような 概念{がいねん}から 生{う}まれたか。",
+        "choices": [
+          "長時間{ちょうじかん}労働{ろうどう}への 反省{はんせい}",
+          "外国{がいこく}の 制度{せいど}の まね",
+          "会社{かいしゃ}の 利益{りえき}を 増{ふ}やす ため"
+        ],
+        "answer": 0,
+        "explanation": "「長時間労働が当たり前だった…働き方への反省から生まれた概念」と書いてあります。"
+      },
+      {
+        "question": "筆者{ひっしゃ}に よると、残業{ざんぎょう}を 減{へ}らすだけでは なぜ 不十分{ふじゅうぶん}なのか。",
+        "choices": [
+          "給料{きゅうりょう}が 減{へ}るから",
+          "業務{ぎょうむ}量{りょう}が 変{か}わらなければ 家{いえ}に 仕事{しごと}を 持{も}ち帰{かえ}る ことに なるから",
+          "会社{かいしゃ}の 評判{ひょうばん}が 悪{わる}く なるから"
+        ],
+        "answer": 1,
+        "explanation": "「業務量が変わらなければ、結局家に仕事を持ち帰ることになりかねない」と書いてあります。"
+      },
+      {
+        "question": "残業{ざんぎょう}を 減{へ}らそうと しても うまく いかない 理由{りゆう}は 何{なに}か。",
+        "choices": [
+          "社員{しゃいん}が 反対{はんたい}するから",
+          "業務{ぎょうむ}量{りょう}が 変{か}わらなければ 仕事{しごと}を 家{いえ}に 持{も}ち帰{かえ}る ことに なるから",
+          "会社{かいしゃ}の 規則{きそく}が 厳{きび}しいから"
+        ],
+        "answer": 1,
+        "explanation": "「業務量が変わらなければ、結局家に仕事を持ち帰ることになりかねない」と書いてあります。"
+      }
+    ],
+    "difficulty": "sedang",
+    "theme": "shigoto",
+    "translation_en": "Recently, the term \"work-life balance\" is often heard.\nIt is a word meaning balance between work and private life, and it can be called a concept born from reflection on Japan's former way of working, in which long overtime hours were taken for granted.\nEven so, realizing work-life balance in reality is not easy.\nEven if you try to reduce overtime, if the amount of work does not change, you may end up taking work home in the end.\nTo truly change the way we work, improving work efficiency and changing the awareness of the whole organization are indispensable."
+  },
+  {
+    "id": "N2_03",
+    "title": "世代{せだい}間{かん}の 価値観{かちかん}の 違{ちが}い",
+    "text": "職場{しょくば}に おいて、世代{せだい}間{かん}の 価値観{かちかん}の 違{ちが}いが 問題{もんだい}と なる ことが 少{すく}なくない。\nたとえば、年配{ねんぱい}の 社員{しゃいん}は「会社{かいしゃ}への 忠誠心{ちゅうせいしん}」を 重視{じゅうし}する 傾向{けいこう}が\nある 一方{いっぽう}、若{わか}い 世代{せだい}は「自分{じぶん}自身{じしん}の 成長{せいちょう}」や「私生活{しせいかつ}との\nバランス」を より 重{おも}んじる 傾向{けいこう}が あると 言{い}われる。\nこうした 違{ちが}いは、時{とき}に 世代{せだい}間{かん}の 摩擦{まさつ}を 生{う}む 原因{げんいん}とも なるが、\n見方{みかた}を 変{か}えれば、多様{たよう}な 価値観{かちかん}が 組織{そしき}に 新{あら}たな 視点{してん}を\nもたらす チャンスでも ある。重要{じゅうよう}なのは、お互{たが}いの 価値観{かちかん}を 頭{あたま}ごなしに\n否定{ひてい}せず、対話{たいわ}を 重{かさ}ねて いく 姿勢{しせい}では ないだろうか。",
+    "translation": "Di tempat kerja, perbedaan nilai antar generasi tidak jarang menjadi masalah.\nMisalnya, karyawan yang lebih tua cenderung mengutamakan \"loyalitas terhadap perusahaan\", sementara generasi muda dikatakan cenderung lebih mengutamakan \"pertumbuhan diri sendiri\" atau \"keseimbangan dengan kehidupan pribadi\".\nPerbedaan seperti ini terkadang menjadi penyebab gesekan antar generasi, tapi jika dilihat dari sudut pandang lain, ini juga menjadi kesempatan bagi nilai-nilai yang beragam untuk membawa perspektif baru ke organisasi.\nYang penting adalah sikap untuk tidak menolak mentah-mentah nilai satu sama lain, melainkan terus membangun dialog.",
+    "vocab": [
+      {
+        "word": "忠誠心",
+        "reading": "ちゅうせいしん",
+        "meaning": "loyalitas",
+        "meaning_en": "loyalty"
+      },
+      {
+        "word": "摩擦",
+        "reading": "まさつ",
+        "meaning": "gesekan/konflik",
+        "meaning_en": "friction, conflict"
+      },
+      {
+        "word": "頭ごなしに",
+        "reading": "あたまごなしに",
+        "meaning": "secara sepihak/mentah-mentah",
+        "meaning_en": "flatly, outright"
+      }
+    ],
+    "questions": [
+      {
+        "question": "若{わか}い 世代{せだい}が 重{おも}んじる 傾向{けいこう}が あるのは 何{なに}か。",
+        "choices": [
+          "会社{かいしゃ}への 忠誠心{ちゅうせいしん}",
+          "自分{じぶん}の 成長{せいちょう}や 私生活{しせいかつ}との バランス",
+          "上司{じょうし}との 関係{かんけい}"
+        ],
+        "answer": 1,
+        "explanation": "「若い世代は『自分自身の成長』や『私生活とのバランス』をより重んじる傾向がある」と書いてあります。"
+      },
+      {
+        "question": "筆者{ひっしゃ}は 世代{せだい}間{かん}の 違{ちが}いに どう 向{む}き合{あ}うべきだと 考{かんが}えて いるか。",
+        "choices": [
+          "若{わか}い 世代{せだい}に 合{あ}わせるべきだ",
+          "対話{たいわ}を 重{かさ}ねる べきだ",
+          "できるだけ 関{かか}わらない ほうが いい"
+        ],
+        "answer": 1,
+        "explanation": "「対話を重ねていく姿勢ではないだろうか」と述べています。"
+      },
+      {
+        "question": "年配{ねんぱい}の 社員{しゃいん}が 重視{じゅうし}する 傾向{けいこう}が あるのは 何{なに}か。",
+        "choices": [
+          "自分{じぶん}自身{じしん}の 成長{せいちょう}",
+          "会社{かいしゃ}への 忠誠心{ちゅうせいしん}",
+          "私生活{しせいかつ}との バランス"
+        ],
+        "answer": 1,
+        "explanation": "「年配の社員は『会社への忠誠心』を重視する傾向がある」と書いてあります。"
+      }
+    ],
+    "difficulty": "sedang",
+    "theme": "shigoto",
+    "translation_en": "In the workplace, differences in values between generations are often a problem.\nFor example, older employees tend to prioritize \"loyalty to the company,\" while younger generations are said to tend to prioritize \"self-growth\" and \"balance with private life.\"\nSuch differences sometimes cause friction between generations, but from another point of view, they also give diverse values a chance to bring new perspectives to the organization.\nWhat matters is an attitude of not flatly rejecting each other's values, but continuing to build dialogue."
+  },
+  {
+    "id": "N2_04",
+    "title": "地方{ちほう}移住{いじゅう}という 選択{せんたく}",
+    "text": "コロナ禍{か}を きっかけに リモートワークが 普及{ふきゅう}した ことで、都会{とかい}を 離{はな}れ、\n地方{ちほう}へ 移住{いじゅう}する 人{ひと}が 増{ふ}えて いる。ある 調査{ちょうさ}会社{がいしゃ}の インタビューに\n答{こた}えた 移住者{いじゅうしゃ}の 一人{ひとり}は、「満員{まんいん}電車{でんしゃ}に 乗{の}る 必要{ひつよう}が なくなり、\n自然{しぜん}に 囲{かこ}まれた 環境{かんきょう}で 子育{こそだ}てが できる ように なった ことが、\n何{なに}より 大{おお}きな 変化{へんか}だ」と 語{かた}った。\n一方{いっぽう}で、地方{ちほう}には 都会{とかい}ほど 便利{べんり}な 施設{しせつ}が 少{すく}ない ことや、\n地域{ちいき}コミュニティに 馴染{なじ}む ことの 難{むずか}しさを 指摘{してき}する 声{こえ}も ある。\n移住{いじゅう}は、あくまで 個人{こじん}の 価値観{かちかん}に 基{もと}づいた 選択{せんたく}であり、\n誰{だれ}にとっても 正解{せいかい}と なる わけでは ない ことに 留意{りゅうい}したい。",
+    "translation": "Terpicu oleh pandemi Covid, meluasnya kerja jarak jauh membuat semakin banyak orang meninggalkan kota dan pindah ke daerah.\nSalah satu orang yang pindah, dalam wawancara dengan sebuah perusahaan survei, mengatakan, \"Perubahan terbesar adalah tidak perlu lagi naik kereta yang penuh sesak, dan bisa membesarkan anak di lingkungan yang dikelilingi alam.\"\nDi sisi lain, ada juga suara yang menunjukkan bahwa fasilitas di daerah tidak selengkap di kota, dan sulitnya beradaptasi dengan komunitas lokal.\nPerlu diingat bahwa pindah ke daerah adalah pilihan yang murni berdasarkan nilai pribadi masing-masing, dan bukan berarti jawaban benar bagi semua orang.",
+    "vocab": [
+      {
+        "word": "移住",
+        "reading": "いじゅう",
+        "meaning": "pindah/migrasi",
+        "meaning_en": "relocation, migration"
+      },
+      {
+        "word": "馴染む",
+        "reading": "なじむ",
+        "meaning": "beradaptasi/membaur",
+        "meaning_en": "to blend in, to adapt"
+      },
+      {
+        "word": "留意する",
+        "reading": "りゅういする",
+        "meaning": "memperhatikan/mengingat",
+        "meaning_en": "to keep in mind, to pay attention to"
+      }
+    ],
+    "questions": [
+      {
+        "question": "移住者{いじゅうしゃ}が 語{かた}った「大{おお}きな 変化{へんか}」とは 何{なん}か。",
+        "choices": [
+          "給料{きゅうりょう}が 上{あ}がった こと",
+          "満員{まんいん}電車{でんしゃ}に 乗{の}らずに 自然{しぜん}の 中{なか}で 子育{こそだ}て できる こと",
+          "友{とも}だちが 増{ふ}えた こと"
+        ],
+        "answer": 1,
+        "explanation": "「満員電車に乗る必要がなくなり…子育てができるようになったことが、何より大きな変化だ」と語っています。"
+      },
+      {
+        "question": "筆者{ひっしゃ}は 地方{ちほう}移住{いじゅう}に ついて どう 述{の}べて いるか。",
+        "choices": [
+          "誰{だれ}にでも おすすめの 選択{せんたく}だ",
+          "個人{こじん}の 価値観{かちかん}に よる 選択{せんたく}で あり、絶対{ぜったい}の 正解{せいかい}は ない",
+          "地方{ちほう}より 都会{とかい}が いい"
+        ],
+        "answer": 1,
+        "explanation": "「誰にとっても正解となるわけではないことに留意したい」と述べています。"
+      },
+      {
+        "question": "地方{ちほう}移住{いじゅう}の デメリットとして 挙{あ}げられて いるのは 何{なに}か。",
+        "choices": [
+          "家賃{やちん}が 高{たか}い こと",
+          "便利{べんり}な 施設{しせつ}が 少{すく}ない ことや 地域{ちいき}コミュニティに 馴染{なじ}む 難{むずか}しさ",
+          "仕事{しごと}が ない こと"
+        ],
+        "answer": 1,
+        "explanation": "「地方には都会ほど便利な施設が少ないことや、地域コミュニティに馴染むことの難しさを指摘する声もある」と書いてあります。"
+      }
+    ],
+    "difficulty": "sedang",
+    "theme": "shakai",
+    "translation_en": "Triggered by the Covid pandemic, the spread of remote work has led more and more people to leave the city and move to the countryside.\nOne person who moved said in an interview with a survey company, \"The biggest change is that I no longer have to ride crowded trains, and I can raise my children surrounded by nature.\"\nOn the other hand, there are also voices pointing out that facilities in the regions are not as complete as in the city, and that it is hard to adapt to the local community.\nIt should be kept in mind that moving to the countryside is a choice based purely on each person's values, and it is not necessarily the right answer for everyone."
+  },
+  {
+    "id": "N2_05",
+    "title": "サブスクリプション サービスの 拡大{かくだい}",
+    "text": "音楽{おんがく}や 映画{えいが}、ソフトウェアなど、様々{さまざま}な 分野{ぶんや}で「サブスクリプション」型{がた}の\nサービスが 拡大{かくだい}して いる。これは、商品{しょうひん}を 買{か}い切{き}るのでは なく、\n月{つき}ごとに 一定{いってい}の 料金{りょうきん}を 支払{しはら}う ことで、サービスを 利用{りよう}し続{つづ}ける\nしくみである。消費者{しょうひしゃ}に とっては、初期{しょき}費用{ひよう}を 抑{おさ}えつつ、\n最新{さいしん}の コンテンツを 楽{たの}しめる という 利点{りてん}が ある。\n企業{きぎょう}側{がわ}に とっても、安定{あんてい}した 収入{しゅうにゅう}が 見込{みこ}める という 点{てん}で、\nメリットは 大{おお}きい。しかし、複数{ふくすう}の サービスに 登録{とうろく}する うちに、\n使{つか}っていない サービスの 料金{りょうきん}を 払{はら}い続{つづ}けて しまう という 消費者{しょうひしゃ}も\n少{すく}なくなく、契約{けいやく}内容{ないよう}を 定期的{ていきてき}に 見直{みなお}す ことが 求{もと}められて いる。",
+    "translation": "Di berbagai bidang seperti musik, film, dan software, layanan berlangganan tipe \"subscription\" semakin meluas.\nIni adalah sistem di mana, alih-alih membeli produk secara penuh, pengguna membayar sejumlah biaya tetap setiap bulan untuk terus menggunakan layanan.\nBagi konsumen, ada keuntungan bisa menikmati konten terbaru sambil menekan biaya awal.\nBagi perusahaan pun, keuntungannya besar dalam hal bisa memperkirakan pendapatan yang stabil.\nNamun, tidak sedikit konsumen yang, karena mendaftar beberapa layanan sekaligus, terus membayar biaya layanan yang sebenarnya tidak digunakan, sehingga peninjauan berkala terhadap isi kontrak sangat dibutuhkan.",
+    "vocab": [
+      {
+        "word": "拡大",
+        "reading": "かくだい",
+        "meaning": "perluasan",
+        "meaning_en": "expansion"
+      },
+      {
+        "word": "見込める",
+        "reading": "みこめる",
+        "meaning": "bisa diperkirakan/diharapkan",
+        "meaning_en": "can be expected, can be anticipated"
+      },
+      {
+        "word": "見直す",
+        "reading": "みなおす",
+        "meaning": "meninjau ulang",
+        "meaning_en": "to review, to reconsider"
+      }
+    ],
+    "questions": [
+      {
+        "question": "サブスクリプション型{がた}サービスとは どんな しくみか。",
+        "choices": [
+          "商品{しょうひん}を 一度{いちど}だけ 買{か}い切{き}る しくみ",
+          "月{つき}ごとに 料金{りょうきん}を 支払{しはら}い、利用{りよう}し続{つづ}ける しくみ",
+          "無料{むりょう}で 使{つか}える しくみ"
+        ],
+        "answer": 1,
+        "explanation": "「月ごとに一定の料金を支払うことで、サービスを利用し続けるしくみ」と書いてあります。"
+      },
+      {
+        "question": "サブスクリプションの 問題点{もんだいてん}として 挙{あ}げられて いるのは 何{なに}か。",
+        "choices": [
+          "料金{りょうきん}が 高{たか}すぎる こと",
+          "使{つか}って いない サービスの 料金{りょうきん}を 払{はら}い続{つづ}けて しまう こと",
+          "コンテンツの 質{しつ}が 低{ひく}い こと"
+        ],
+        "answer": 1,
+        "explanation": "「使っていないサービスの料金を払い続けてしまうという消費者も少なくなく」と書いてあります。"
+      },
+      {
+        "question": "サブスクリプション型{がた}サービスの 企業{きぎょう}側{がわ}の メリットは 何{なに}か。",
+        "choices": [
+          "初期{しょき}費用{ひよう}を 抑{おさ}えられる こと",
+          "安定{あんてい}した 収入{しゅうにゅう}が 見込{みこ}める こと",
+          "商品{しょうひん}を 早{はや}く 作{つく}れる こと"
+        ],
+        "answer": 1,
+        "explanation": "「企業側にとっても、安定した収入が見込めるという点で、メリットは大きい」と書いてあります。"
+      }
+    ],
+    "difficulty": "sedang",
+    "theme": "shakai",
+    "translation_en": "In various fields such as music, film, and software, \"subscription\"-type services are spreading.\nIt is a system in which, instead of buying a product outright, users pay a fixed fee every month to keep using the service.\nFor consumers, there is the advantage of being able to enjoy the latest content while keeping initial costs down.\nFor companies too, the benefit is large in that they can expect stable revenue.\nHowever, not a few consumers sign up for several services at once and keep paying fees for services they don't actually use, so periodic review of contract details is very much needed."
+  },
+  {
+    "id": "N2_M01",
+    "title": "キャッシュレス決済{けっさい}の 普及{ふきゅう}",
+    "text": "スマートフォンの 決済{けっさい}アプリを 使{つか}う 人{ひと}が 年々{ねんねん} 増{ふ}えて いる。\n現金{げんきん}を 持{も}ち歩{ある}かなくても 買{か}い物{もの}が できる 便利{べんり}さが、\n若{わか}い 世代{せだい}を 中心{ちゅうしん}に 支持{しじ}されて いる 理由{りゆう}だと 考{かんが}えられる。",
+    "translation": "Jumlah orang yang menggunakan aplikasi pembayaran di smartphone terus bertambah setiap tahun.\nKemudahan berbelanja tanpa perlu membawa uang tunai dianggap sebagai alasan mengapa hal ini didukung terutama oleh generasi muda.",
+    "vocab": [
+      {
+        "word": "決済",
+        "reading": "けっさい",
+        "meaning": "pembayaran/transaksi",
+        "meaning_en": "payment, settlement"
+      },
+      {
+        "word": "普及",
+        "reading": "ふきゅう",
+        "meaning": "penyebaran/pemasyarakatan",
+        "meaning_en": "spread, popularization"
+      }
+    ],
+    "questions": [
+      {
+        "question": "決済{けっさい}アプリが 支持{しじ}されて いる 理由{りゆう}は 何{なに}か。",
+        "choices": [
+          "現金{げんきん}を 持{も}ち歩{ある}かなくても 買{か}い物{もの}が できる こと",
+          "現金{げんきん}より 安全{あんぜん}だから",
+          "アプリが 無料{むりょう}だから"
+        ],
+        "answer": 0,
+        "explanation": "「現金を持ち歩かなくても買い物ができる便利さが…理由だと考えられる」と書いてあります。"
+      },
+      {
+        "question": "決済{けっさい}アプリを 特{とく}に 支持{しじ}して いるのは どの 世代{せだい}か。",
+        "choices": [
+          "高齢{こうれい}世代{せだい}",
+          "若{わか}い 世代{せだい}",
+          "全{すべ}ての 世代{せだい}が 同{おな}じぐらい"
+        ],
+        "answer": 1,
+        "explanation": "「若い世代を中心に支持されている理由だと考えられる」と書いてあります。"
+      }
+    ],
+    "difficulty": "mudah",
+    "theme": "shakai",
+    "translation_en": "The number of people using payment apps on their smartphones keeps increasing every year.\nThe convenience of shopping without needing to carry cash is considered the reason it is supported mainly by younger generations."
+  },
+  {
+    "id": "N2_M02",
+    "title": "副業{ふくぎょう}を 認{みと}める 企業{きぎょう}",
+    "text": "近年{きんねん}、社員{しゃいん}の 副業{ふくぎょう}を 認{みと}める 企業{きぎょう}が 増{ふ}えて いる。\n背景{はいけい}には、社員{しゃいん}が 本業{ほんぎょう}以外{いがい}で 得{え}た 知識{ちしき}や 経験{けいけん}を\n本業{ほんぎょう}に 生{い}かせる という 期待{きたい}が あると 言{い}われて いる。",
+    "translation": "Belakangan ini, semakin banyak perusahaan yang mengizinkan karyawan memiliki pekerjaan sampingan.\nDi baliknya, dikatakan ada harapan bahwa pengetahuan dan pengalaman yang didapat karyawan di luar pekerjaan utama bisa dimanfaatkan untuk pekerjaan utamanya.",
+    "vocab": [
+      {
+        "word": "副業",
+        "reading": "ふくぎょう",
+        "meaning": "pekerjaan sampingan",
+        "meaning_en": "side job"
+      },
+      {
+        "word": "本業",
+        "reading": "ほんぎょう",
+        "meaning": "pekerjaan utama",
+        "meaning_en": "main job"
+      }
+    ],
+    "questions": [
+      {
+        "question": "企業{きぎょう}が 副業{ふくぎょう}を 認{みと}める 背景{はいけい}に ある 期待{きたい}は 何{なに}か。",
+        "choices": [
+          "社員{しゃいん}の 給料{きゅうりょう}を 減{へ}らせる こと",
+          "副業{ふくぎょう}で 得{え}た 知識{ちしき}や 経験{けいけん}を 本業{ほんぎょう}に 生{い}かせる こと",
+          "社員{しゃいん}が 早{はや}く 辞{や}める こと"
+        ],
+        "answer": 1,
+        "explanation": "「本業以外で得た知識や経験を本業に生かせるという期待がある」と書いてあります。"
+      },
+      {
+        "question": "副業{ふくぎょう}を 認{みと}める 企業{きぎょう}は 近年{きんねん}、どう なって いるか。",
+        "choices": [
+          "増{ふ}えて いる",
+          "減{へ}って いる",
+          "変{か}わらない"
+        ],
+        "answer": 0,
+        "explanation": "「近年、社員の副業を認める企業が増えている」と書いてあります。"
+      }
+    ],
+    "difficulty": "mudah",
+    "theme": "shigoto",
+    "translation_en": "Recently, more and more companies allow employees to have side jobs.\nBehind this, there is said to be an expectation that the knowledge and experience employees gain outside their main job can be used in their main job."
+  },
+  {
+    "id": "N2_S01",
+    "title": "食品{しょくひん}ロスを 減{へ}らす 取{と}り組{く}み",
+    "text": "日本{にほん}では 年間{ねんかん} 約{やく}500万{まん}トンもの 食品{しょくひん}が、まだ 食{た}べられるにも\nかかわらず 廃棄{はいき}されて いると 言{い}われる。これは「食品{しょくひん}ロス」と 呼{よ}ばれ、\n家庭{かてい}や 飲食店{いんしょくてん}、スーパーなど、様々{さまざま}な 場所{ばしょ}で 発生{はっせい}して いる。\n食品{しょくひん}ロスの 問題{もんだい}は、単{たん}に「もったいない」という 道徳{どうとく}的{てき}な 話{はなし}に\nとどまらない。廃棄{はいき}された 食品{しょくひん}を 焼却{しょうきゃく}する ことで 発生{はっせい}する\n二酸化炭素{にさんかたんそ}は、地球{ちきゅう}温暖化{おんだんか}にも つながって いる。\nこの 問題{もんだい}に 対{たい}し、賞味{しょうみ}期限{きげん}が 近{ちか}い 商品{しょうひん}を 安{やす}く 販売{はんばい}する\nアプリや、余{あま}った 食品{しょくひん}を 必要{ひつよう}と する 人{ひと}に 届{とど}ける「フードバンク」\nという 仕組{しく}みが、少{すこ}しずつ 広{ひろ}がりを 見{み}せて いる。",
+    "translation": "Di Jepang, dikatakan sekitar 5 juta ton makanan per tahun dibuang meskipun masih bisa dimakan.\nIni disebut \"food loss\", dan terjadi di berbagai tempat seperti rumah tangga, restoran, supermarket, dan lainnya.\nMasalah food loss ini tidak hanya berhenti pada pembicaraan moral tentang \"sayang sekali\".\nKarbon dioksida yang dihasilkan dari pembakaran makanan yang dibuang juga terhubung dengan pemanasan global.\nUntuk masalah ini, aplikasi yang menjual produk mendekati tanggal kadaluarsa dengan harga murah, dan sistem \"bank makanan\" yang mengirimkan makanan berlebih ke orang yang membutuhkan, sedikit demi sedikit mulai menyebar.",
+    "vocab": [
+      {
+        "word": "廃棄",
+        "reading": "はいき",
+        "meaning": "pembuangan",
+        "meaning_en": "disposal, discarding"
+      },
+      {
+        "word": "温暖化",
+        "reading": "おんだんか",
+        "meaning": "pemanasan (global)",
+        "meaning_en": "(global) warming"
+      },
+      {
+        "word": "仕組み",
+        "reading": "しくみ",
+        "meaning": "sistem/mekanisme",
+        "meaning_en": "system, mechanism"
+      }
+    ],
+    "questions": [
+      {
+        "question": "食品{しょくひん}ロスとは 何{なに}か。",
+        "choices": [
+          "食{た}べ物{もの}が 足{た}りない こと",
+          "まだ 食{た}べられる 食品{しょくひん}が 捨{す}てられる こと",
+          "食品{しょくひん}の 値段{ねだん}が 高{たか}い こと"
+        ],
+        "answer": 1,
+        "explanation": "「まだ食べられるにもかかわらず廃棄されている」ことを食品ロスと呼ぶと書いてあります。"
+      },
+      {
+        "question": "食品{しょくひん}ロスは 何{なに}に つながって いるか。",
+        "choices": [
+          "地球{ちきゅう}温暖化{おんだんか}",
+          "食品{しょくひん}の 値上{ねあ}がり",
+          "農業{のうぎょう}の 発展{はってん}"
+        ],
+        "answer": 0,
+        "explanation": "「廃棄された食品を焼却することで発生する二酸化炭素は、地球温暖化にもつながっている」と書いてあります。"
+      },
+      {
+        "question": "食品{しょくひん}ロスへの 対策{たいさく}として 挙{あ}げられて いるのは 何{なに}か。",
+        "choices": [
+          "食品{しょくひん}の 生産{せいさん}を 減{へ}らす こと",
+          "賞味{しょうみ}期限{きげん}が 近{ちか}い 商品{しょうひん}を 安{やす}く 売{う}る アプリや フードバンク",
+          "食{た}べ物{もの}を 輸入{ゆにゅう}する こと"
+        ],
+        "answer": 1,
+        "explanation": "「賞味期限が近い商品を安く販売するアプリや…『フードバンク』という仕組みが…広がりを見せている」と書いてあります。"
+      },
+      {
+        "question": "日本{にほん}で 年間{ねんかん} 廃棄{はいき}される 食品{しょくひん}は どのぐらいか。",
+        "choices": [
+          "約{やく}50万{まん}トン",
+          "約{やく}500万{まん}トン",
+          "約{やく}5000万{まん}トン"
+        ],
+        "answer": 1,
+        "explanation": "「日本では年間約500万トンもの食品が…廃棄されている」と書いてあります。"
+      },
+      {
+        "question": "食品{しょくひん}ロスの 問題{もんだい}は 何{なに}に とどまらないと 述{の}べられて いるか。",
+        "choices": [
+          "経済{けいざい}的{てき}な 問題{もんだい}",
+          "「もったいない」という 道徳{どうとく}的{てき}な 話{はなし}",
+          "農業{のうぎょう}の 問題{もんだい}"
+        ],
+        "answer": 1,
+        "explanation": "「単に『もったいない』という道徳的な話にとどまらない」と書いてあります。"
+      }
+    ],
+    "difficulty": "sulit",
+    "theme": "shakai",
+    "translation_en": "In Japan, it is said that about 5 million tons of food per year is thrown away even though it could still be eaten.\nThis is called \"food loss,\" and it occurs in many places such as households, restaurants, and supermarkets.\nThe problem of food loss does not end as a moral discussion about \"what a waste.\"\nThe carbon dioxide produced by burning discarded food is also connected to global warming.\nIn response to this problem, apps that sell products close to their expiry date at low prices, and \"food bank\" systems that send surplus food to people in need, are gradually starting to spread."
+  },
+  {
+    "id": "N2_S02",
+    "title": "リーダーシップの 形{かたち}の 変化{へんか}",
+    "text": "従来{じゅうらい}、日本{にほん}企業{きぎょう}の リーダー像{ぞう}は、強{つよ}い カリスマ性{せい}を 持{も}ち、\n部下{ぶか}を 力強{ちからづよ}く 引{ひ}っ張{ぱ}って いく タイプが 理想{りそう}と されて きた。\nしかし 近年{きんねん}、組織{そしき}の 多様化{たようか}が 進{すす}む 中{なか}で、そうした トップダウン型{がた}の\nリーダーシップだけでは 通用{つうよう}しなく なりつつ ある と 指摘{してき}される ように なった。\n代{か}わって 注目{ちゅうもく}されて いるのが、部下{ぶか}の 意見{いけん}に 耳{みみ}を 傾{かたむ}け、\n自律的{じりつてき}な 成長{せいちょう}を 支援{しえん}する「サーバント・リーダーシップ」という\n考{かんが}え方{かた}である。リーダーが 一方的{いっぽうてき}に 指示{しじ}を 出{だ}すのでは なく、\nメンバー一人{ひとり}一人{ひとり}の 力{ちから}を 引{ひ}き出{だ}す ことが、これからの 組織{そしき}運営{うんえい}に\n求{もと}められて いると 言{い}えるだろう。",
+    "translation": "Selama ini, sosok pemimpin ideal perusahaan Jepang dianggap adalah tipe yang memiliki karisma kuat dan menarik bawahan dengan kuat ke depan.\nNamun belakangan ini, seiring berkembangnya keberagaman organisasi, mulai ditunjukkan bahwa kepemimpinan top-down semacam itu saja mulai tidak lagi berlaku.\nSebagai gantinya, yang mulai mendapat perhatian adalah konsep \"servant leadership\" yang mendengarkan pendapat bawahan dan mendukung pertumbuhan mandiri.\nBukan pemimpin yang memberi instruksi secara sepihak, tapi menarik keluar kekuatan masing-masing anggota, itulah yang bisa dikatakan dibutuhkan dalam pengelolaan organisasi ke depannya.",
+    "vocab": [
+      {
+        "word": "カリスマ性",
+        "reading": "カリスマせい",
+        "meaning": "sifat karismatik",
+        "meaning_en": "charisma"
+      },
+      {
+        "word": "自律的",
+        "reading": "じりつてき",
+        "meaning": "mandiri/otonom",
+        "meaning_en": "autonomous, self-directed"
+      },
+      {
+        "word": "引き出す",
+        "reading": "ひきだす",
+        "meaning": "menarik keluar/memaksimalkan",
+        "meaning_en": "to draw out, to bring out"
+      }
+    ],
+    "questions": [
+      {
+        "question": "従来{じゅうらい}の 日本{にほん}企業{きぎょう}で 理想{りそう}と された リーダー像{ぞう}は 何{なに}か。",
+        "choices": [
+          "部下{ぶか}の 意見{いけん}を よく 聞{き}く タイプ",
+          "強{つよ}い カリスマ性{せい}を 持{も}ち、部下{ぶか}を 引{ひ}っ張{ぱ}る タイプ",
+          "あまり 目立{めだ}たない タイプ"
+        ],
+        "answer": 1,
+        "explanation": "「強いカリスマ性を持ち、部下を力強く引っ張っていくタイプが理想とされてきた」と書いてあります。"
+      },
+      {
+        "question": "「サーバント・リーダーシップ」とは どんな 考{かんが}え方{かた}か。",
+        "choices": [
+          "部下{ぶか}に 一方的{いっぽうてき}に 指示{しじ}を 出{だ}す",
+          "部下{ぶか}の 意見{いけん}に 耳{みみ}を 傾{かたむ}け、自律的{じりつてき}な 成長{せいちょう}を 支援{しえん}する",
+          "リーダーが 全{すべ}て 一人{ひとり}で 決{き}める"
+        ],
+        "answer": 1,
+        "explanation": "「部下の意見に耳を傾け、自律的な成長を支援する『サーバント・リーダーシップ』」と書いてあります。"
+      },
+      {
+        "question": "筆者{ひっしゃ}は これからの 組織{そしき}運営{うんえい}に 何{なに}が 求{もと}められると 述{の}べて いるか。",
+        "choices": [
+          "リーダーが すべて 決{き}める こと",
+          "メンバー一人{ひとり}一人{ひとり}の 力{ちから}を 引{ひ}き出{だ}す こと",
+          "組織{そしき}を 小{ちい}さく する こと"
+        ],
+        "answer": 1,
+        "explanation": "「メンバー一人一人の力を引き出すことが、これからの組織運営に求められている」と述べています。"
+      },
+      {
+        "question": "近年{きんねん}、従来{じゅうらい}の リーダーシップについて どんな ことが 指摘{してき}されて いるか。",
+        "choices": [
+          "今{いま}でも 十分{じゅうぶん}に 通用{つうよう}する",
+          "トップダウン型{がた}だけでは 通用{つうよう}しなく なりつつ ある",
+          "リーダーは 必要{ひつよう}なく なった"
+        ],
+        "answer": 1,
+        "explanation": "「トップダウン型のリーダーシップだけでは通用しなくなりつつあると指摘されるようになった」と書いてあります。"
+      }
+    ],
+    "difficulty": "sulit",
+    "theme": "shigoto",
+    "translation_en": "Until now, the ideal leader in Japanese companies has been considered to be the type with strong charisma who powerfully pulls subordinates forward.\nHowever, recently, as organizational diversity advances, it has begun to be pointed out that this kind of top-down leadership alone no longer works.\nInstead, what is attracting attention is the concept of \"servant leadership,\" which listens to subordinates' opinions and supports their independent growth.\nNot a leader who gives instructions one-sidedly, but one who draws out the strengths of each member — that can be said to be what is needed in organizational management going forward."
+  },
+  {
+    "id": "N2_M03",
+    "title": "テレワークの 定着{ていちゃく}",
+    "text": "テレワークは 一時{いちじ}的{てき}な 対応{たいおう}策{さく}だと 思{おも}われて いたが、\n多{おお}くの 企業{きぎょう}で 定着{ていちゃく}しつつ ある。柔軟{じゅうなん}な 働{はたら}き方{かた}を 求{もと}める\n従業員{じゅうぎょういん}が 増{ふ}えて いる ことが、その 背景{はいけい}に ある。",
+    "translation": "Kerja jarak jauh (telework) dulunya dianggap sebagai langkah sementara, tapi mulai menetap di banyak perusahaan.\nBertambahnya karyawan yang menginginkan cara kerja yang fleksibel menjadi latar belakangnya.",
+    "vocab": [
+      {
+        "word": "定着",
+        "reading": "ていちゃく",
+        "meaning": "penetapan/pemantapan",
+        "meaning_en": "establishment, taking root"
+      },
+      {
+        "word": "柔軟",
+        "reading": "じゅうなん",
+        "meaning": "fleksibel",
+        "meaning_en": "flexible"
+      }
+    ],
+    "questions": [
+      {
+        "question": "テレワークが 定着{ていちゃく}しつつ ある 背景{はいけい}は 何{なに}か。",
+        "choices": [
+          "会社{かいしゃ}の コストを 減{へ}らす ため",
+          "柔軟{じゅうなん}な 働{はたら}き方{かた}を 求{もと}める 従業員{じゅうぎょういん}が 増{ふ}えて いる こと",
+          "オフィスが 足{た}りない から"
+        ],
+        "answer": 1,
+        "explanation": "「柔軟な働き方を求める従業員が増えていることが、その背景にある」と書いてあります。"
+      },
+      {
+        "question": "テレワークは 以前{いぜん}、どのように 思{おも}われて いたか。",
+        "choices": [
+          "一時的{いちじてき}な 対応策{たいおうさく}",
+          "永続的{えいぞくてき}な 制度{せいど}",
+          "効果{こうか}の ない 方法{ほうほう}"
+        ],
+        "answer": 0,
+        "explanation": "「一時的な対応策だと思われていた」と書いてあります。"
+      }
+    ],
+    "difficulty": "mudah",
+    "theme": "shigoto",
+    "translation_en": "Remote work (telework) was once regarded as a temporary measure, but it is becoming established at many companies.\nThe increase in employees who want flexible ways of working is the background to this."
+  },
+  {
+    "id": "N2_M04",
+    "title": "電子{でんし}書籍{しょせき}の 市場{しじょう}拡大{かくだい}",
+    "text": "紙{かみ}の 本{ほん}の 売{う}り上{あ}げが 減少{げんしょう}する 一方{いっぽう}で、\n電子{でんし}書籍{しょせき}の 市場{しじょう}は 年々{ねんねん} 拡大{かくだい}して いる。持{も}ち運{はこ}びの 便利{べんり}さや、\nすぐに 購入{こうにゅう}できる 手軽{てがる}さが、多{おお}くの 読者{どくしゃ}に 支持{しじ}されて いる。",
+    "translation": "Sementara penjualan buku kertas menurun, pasar buku elektronik terus berkembang setiap tahun.\nKemudahan membawa dan kepraktisan bisa langsung membeli, didukung oleh banyak pembaca.",
+    "vocab": [
+      {
+        "word": "拡大",
+        "reading": "かくだい",
+        "meaning": "perluasan",
+        "meaning_en": "expansion"
+      },
+      {
+        "word": "手軽さ",
+        "reading": "てがるさ",
+        "meaning": "kepraktisan",
+        "meaning_en": "ease, convenience"
+      }
+    ],
+    "questions": [
+      {
+        "question": "電子{でんし}書籍{しょせき}が 支持{しじ}されて いる 理由{りゆう}は 何{なに}か。",
+        "choices": [
+          "紙{かみ}の 本{ほん}より 安{やす}いから",
+          "持{も}ち運{はこ}びの 便利{べんり}さと すぐ 購入{こうにゅう}できる 手軽{てがる}さ",
+          "本屋{ほんや}が 少{すく}ないから"
+        ],
+        "answer": 1,
+        "explanation": "「持ち運びの便利さや、すぐに購入できる手軽さが…支持されている」と書いてあります。"
+      },
+      {
+        "question": "紙{かみ}の 本{ほん}の 売{う}り上{あ}げは どう なって いるか。",
+        "choices": [
+          "増加{ぞうか}して いる",
+          "減少{げんしょう}して いる",
+          "変{か}わらない"
+        ],
+        "answer": 1,
+        "explanation": "「紙の本の売り上げが減少する一方で」と書いてあります。"
+      }
+    ],
+    "difficulty": "mudah",
+    "theme": "shakai",
+    "translation_en": "While sales of paper books are declining, the e-book market keeps growing every year.\nEase of carrying and the convenience of being able to buy instantly are supported by many readers."
+  },
+  {
+    "id": "N2_06",
+    "title": "少子化{しょうしか}問題{もんだい}への 対策{たいさく}",
+    "text": "日本{にほん}の 出生率{しゅっしょうりつ}は 長期{ちょうき}的{てき}に 低下{ていか}し続{つづ}けて おり、\n少子化{しょうしか}は 深刻{しんこく}な 社会{しゃかい}問題{もんだい}と なって いる。政府{せいふ}は 子育{こそだ}て支援{しえん}金{きん}の\n拡充{かくじゅう}や、保育{ほいく}施設{しせつ}の 整備{せいび}など、様々{さまざま}な 対策{たいさく}を 打{う}ち出{だ}して きた。\nしかし、根本{こんぽん}的{てき}な 原因{げんいん}は、経済{けいざい}的{てき}な 不安{ふあん}や、仕事{しごと}と 育児{いくじ}の\n両立{りょうりつ}の 難{むずか}しさに あると 指摘{してき}する 専門家{せんもんか}も 多{おお}い。\n単{たん}なる 補助金{ほじょきん}の ばらまきだけでは なく、社会{しゃかい}構造{こうぞう}そのものを 見直{みなお}す\n必要{ひつよう}が あると 言{い}えるだろう。",
+    "translation": "Angka kelahiran Jepang terus menurun dalam jangka panjang, dan penurunan angka kelahiran menjadi masalah sosial yang serius.\nPemerintah telah mengeluarkan berbagai kebijakan, seperti perluasan dana dukungan pengasuhan anak dan penataan fasilitas penitipan anak.\nNamun, banyak ahli yang menunjukkan bahwa penyebab mendasarnya ada pada kecemasan ekonomi, dan sulitnya menyeimbangkan pekerjaan dengan pengasuhan anak.\nBisa dikatakan perlu meninjau kembali struktur sosial itu sendiri, bukan hanya sekadar membagikan subsidi.",
+    "vocab": [
+      {
+        "word": "出生率",
+        "reading": "しゅっしょうりつ",
+        "meaning": "angka kelahiran",
+        "meaning_en": "birth rate"
+      },
+      {
+        "word": "両立",
+        "reading": "りょうりつ",
+        "meaning": "menyeimbangkan dua hal",
+        "meaning_en": "to balance (two things), to combine"
+      },
+      {
+        "word": "ばらまき",
+        "reading": "ばらまき",
+        "meaning": "pembagian (secara luas)",
+        "meaning_en": "handout, indiscriminate distribution"
+      }
+    ],
+    "questions": [
+      {
+        "question": "政府{せいふ}が 打{う}ち出{だ}して きた 対策{たいさく}の 例{れい}は 何{なに}か。",
+        "choices": [
+          "税金{ぜいきん}を 上{あ}げる こと",
+          "子育{こそだ}て支援{しえん}金{きん}の 拡充{かくじゅう}や 保育{ほいく}施設{しせつ}の 整備{せいび}",
+          "会社{かいしゃ}を 増{ふ}やす こと"
+        ],
+        "answer": 1,
+        "explanation": "「子育て支援金の拡充や、保育施設の整備など、様々な対策を打ち出してきた」と書いてあります。"
+      },
+      {
+        "question": "専門家{せんもんか}が 指摘{してき}する 根本{こんぽん}的{てき}な 原因{げんいん}は 何{なに}か。",
+        "choices": [
+          "若{わか}い 人{ひと}が 結婚{けっこん}したくないから",
+          "経済{けいざい}的{てき}な 不安{ふあん}や 仕事{しごと}と 育児{いくじ}の 両立{りょうりつ}の 難{むずか}しさ",
+          "子{こ}どもが きらいだから"
+        ],
+        "answer": 1,
+        "explanation": "「経済的な不安や、仕事と育児の両立の難しさにあると指摘する専門家も多い」と書いてあります。"
+      },
+      {
+        "question": "少子化{しょうしか}の 根本{こんぽん}的{てき}な 原因{げんいん}として 挙{あ}げられて いるのは 何{なに}か。",
+        "choices": [
+          "結婚{けっこん}したくない 若者{わかもの}が 多{おお}い こと",
+          "経済{けいざい}的{てき}な 不安{ふあん}や 仕事{しごと}と 育児{いくじ}の 両立{りょうりつ}の 難{むずか}しさ",
+          "保育{ほいく}施設{しせつ}が 多{おお}すぎる こと"
+        ],
+        "answer": 1,
+        "explanation": "「経済的な不安や、仕事と育児の両立の難しさにあると指摘する専門家も多い」と書いてあります。"
+      }
+    ],
+    "difficulty": "sedang",
+    "theme": "shakai",
+    "translation_en": "Japan's birth rate has continued to fall over the long term, and the declining birth rate has become a serious social problem.\nThe government has implemented various measures, such as expanding childcare support funds and developing childcare facilities.\nHowever, many experts point out that the underlying causes lie in economic anxiety and the difficulty of balancing work and childcare.\nIt can be said that the social structure itself needs to be reviewed, rather than simply handing out subsidies."
+  },
+  {
+    "id": "N2_07",
+    "title": "観光{かんこう}公害{こうがい}という 課題{かだい}",
+    "text": "近年{きんねん}、人気{にんき}観光地{かんこうち}では「オーバーツーリズム」、いわゆる 観光{かんこう}公害{こうがい}が\n問題{もんだい}視{し}される ように なった。観光客{かんこうきゃく}が 集中{しゅうちゅう}する ことで、交通{こうつう}渋滞{じゅうたい}や\nゴミの 増加{ぞうか}、住民{じゅうみん}の 生活{せいかつ}環境{かんきょう}の 悪化{あっか}が 引{ひ}き起{お}こされて いる。\n一部{いちぶ}の 自治体{じちたい}では、観光客{かんこうきゃく}の 人数{にんずう}を 制限{せいげん}したり、\n入場{にゅうじょう}料{りょう}を 引{ひ}き上{あ}げたり する ことで、この 問題{もんだい}に 対応{たいおう}しようと して いる。\n観光{かんこう}産業{さんぎょう}の 発展{はってん}と 住民{じゅうみん}の 生活{せいかつ}の 質{しつ}を どう 両立{りょうりつ}させるかが、\n今後{こんご}の 大{おお}きな 課題{かだい}だ。",
+    "translation": "Belakangan ini, di tempat wisata populer, mulai dipandang sebagai masalah \"overtourism\", yang disebut polusi wisata.\nKarena wisatawan berkumpul terlalu banyak, terjadi kemacetan lalu lintas, meningkatnya sampah, dan memburuknya lingkungan hidup warga.\nSebagian pemerintah daerah mencoba menangani masalah ini dengan membatasi jumlah wisatawan, atau menaikkan harga tiket masuk.\nBagaimana menyeimbangkan perkembangan industri wisata dengan kualitas hidup warga menjadi tantangan besar ke depannya.",
+    "vocab": [
+      {
+        "word": "渋滞",
+        "reading": "じゅうたい",
+        "meaning": "kemacetan",
+        "meaning_en": "traffic jam, congestion"
+      },
+      {
+        "word": "自治体",
+        "reading": "じちたい",
+        "meaning": "pemerintah daerah",
+        "meaning_en": "local government"
+      }
+    ],
+    "questions": [
+      {
+        "question": "オーバーツーリズムに よって 何{なに}が 起{お}こって いるか。",
+        "choices": [
+          "観光客{かんこうきゃく}が 減{へ}る こと",
+          "交通{こうつう}渋滞{じゅうたい}や ゴミの 増加{ぞうか}、住民{じゅうみん}の 生活{せいかつ}環境{かんきょう}の 悪化{あっか}",
+          "ホテルの 値段{ねだん}が 下{さ}がる こと"
+        ],
+        "answer": 1,
+        "explanation": "「交通渋滞やゴミの増加、住民の生活環境の悪化が引き起こされている」と書いてあります。"
+      },
+      {
+        "question": "一部{いちぶ}の 自治体{じちたい}は どう 対応{たいおう}しようと して いるか。",
+        "choices": [
+          "観光{かんこう}を 完全{かんぜん}に 禁止{きんし}する",
+          "観光客{かんこうきゃく}の 人数{にんずう}制限{せいげん}や 入場{にゅうじょう}料{りょう}の 引{ひ}き上{あ}げ",
+          "何{なに}も しない"
+        ],
+        "answer": 1,
+        "explanation": "「観光客の人数を制限したり、入場料を引き上げたりすることで、この問題に対応しようとしている」と書いてあります。"
+      },
+      {
+        "question": "今後{こんご}の 大{おお}きな 課題{かだい}は 何{なん}か。",
+        "choices": [
+          "観光産業{かんこうさんぎょう}の 発展{はってん}と 住民{じゅうみん}の 生活{せいかつ}の 質{しつ}の 両立{りょうりつ}",
+          "観光客{かんこうきゃく}を もっと 増{ふ}やす こと",
+          "入場料{にゅうじょうりょう}を 無料{むりょう}に する こと"
+        ],
+        "answer": 0,
+        "explanation": "「発展と住民の生活の質をどう両立させるかが、今後の大きな課題だ」と書いてあります。"
+      }
+    ],
+    "difficulty": "sedang",
+    "theme": "ryokou",
+    "translation_en": "Recently, at popular tourist spots, so-called \"tourism pollution\" or \"overtourism\" has come to be seen as a problem.\nBecause too many tourists gather, traffic congestion, an increase in garbage, and deterioration of the living environment of residents occur.\nSome local governments are trying to deal with this problem by limiting the number of tourists or raising admission fees.\nHow to balance the development of the tourism industry with the quality of life of residents will be a major challenge going forward."
+  },
+  {
+    "id": "N2_S03",
+    "title": "終身{しゅうしん}雇用{こよう}制度{せいど}の 変{へん}容{よう}",
+    "text": "戦後{せんご}の 日本{にほん}経済{けいざい}を 支{ささ}えて きた「終身{しゅうしん}雇用{こよう}」制度{せいど}は、\n一つの 企業{きぎょう}で 定年{ていねん}まで 働{はたら}き続{つづ}ける ことを 前提{ぜんてい}と して きた。\nこの 制度{せいど}は、従業員{じゅうぎょういん}に 安定{あんてい}を もたらす 一方{いっぽう}で、企業{きぎょう}側{がわ}には\n人件費{じんけんひ}の 負担{ふたん}や、組織{そしき}の 硬直{こうちょく}化{か}と いう 課題{かだい}を もたらして きた。\n近年{きんねん}、経済{けいざい}の グローバル化{か}や 技術{ぎじゅつ}革新{かくしん}の 加速{かそく}に 伴{ともな}い、\n終身{しゅうしん}雇用{こよう}を 前提{ぜんてい}と しない 働{はたら}き方{かた}を 選択{せんたく}する 人{ひと}が 増{ふ}えて いる。\n転職{てんしょく}や 副業{ふくぎょう}が 一般{いっぱん}的{てき}に なりつつ ある 中{なか}で、\n終身{しゅうしん}雇用{こよう}と いう 概念{がいねん}自体{じたい}が、過去{かこ}の ものに なりつつ あるのかも しれない。",
+    "translation": "Sistem \"pekerjaan seumur hidup\" yang telah mendukung ekonomi Jepang pasca perang, mengasumsikan bekerja terus di satu perusahaan sampai pensiun.\nSistem ini, sambil membawa stabilitas bagi karyawan, di sisi perusahaan membawa tantangan berupa beban biaya tenaga kerja dan kekakuan organisasi.\nBelakangan ini, seiring globalisasi ekonomi dan percepatan inovasi teknologi, semakin banyak orang yang memilih cara kerja yang tidak mengasumsikan pekerjaan seumur hidup.\nDi tengah pindah kerja dan pekerjaan sampingan yang mulai menjadi umum, konsep pekerjaan seumur hidup itu sendiri mungkin sedang menjadi sesuatu dari masa lalu.",
+    "vocab": [
+      {
+        "word": "硬直化",
+        "reading": "こうちょくか",
+        "meaning": "kekakuan",
+        "meaning_en": "rigidity, stiffening"
+      },
+      {
+        "word": "前提",
+        "reading": "ぜんてい",
+        "meaning": "prasyarat/asumsi dasar",
+        "meaning_en": "premise, assumption"
+      },
+      {
+        "word": "転職",
+        "reading": "てんしょく",
+        "meaning": "pindah kerja",
+        "meaning_en": "changing jobs"
+      }
+    ],
+    "questions": [
+      {
+        "question": "終身{しゅうしん}雇用{こよう}制度{せいど}が 企業{きぎょう}側{がわ}に もたらした 課題{かだい}は 何{なに}か。",
+        "choices": [
+          "従業員{じゅうぎょういん}の 不満{ふまん}",
+          "人件費{じんけんひ}の 負担{ふたん}と 組織{そしき}の 硬直{こうちょく}化{か}",
+          "利益{りえき}の 減少{げんしょう}だけ"
+        ],
+        "answer": 1,
+        "explanation": "「企業側には人件費の負担や、組織の硬直化という課題をもたらしてきた」と書いてあります。"
+      },
+      {
+        "question": "近年{きんねん}の 変化{へんか}として 述{の}べられて いるのは 何{なに}か。",
+        "choices": [
+          "終身{しゅうしん}雇用{こよう}を 選{えら}ぶ 人{ひと}が 増{ふ}えて いる",
+          "終身{しゅうしん}雇用{こよう}を 前提{ぜんてい}と しない 働{はたら}き方{かた}を 選択{せんたく}する 人{ひと}が 増{ふ}えて いる",
+          "全{すべ}ての 会社{かいしゃ}が 終身{しゅうしん}雇用{こよう}を 廃止{はいし}した"
+        ],
+        "answer": 1,
+        "explanation": "「終身雇用を前提としない働き方を選択する人が増えている」と書いてあります。"
+      },
+      {
+        "question": "筆者{ひっしゃ}は 終身{しゅうしん}雇用{こよう}という 概念{がいねん}を どう 見{み}て いるか。",
+        "choices": [
+          "これからも 続{つづ}く だろう",
+          "過去{かこ}の ものに なりつつ あるかも しれない",
+          "もっと 広{ひろ}がる だろう"
+        ],
+        "answer": 1,
+        "explanation": "「終身雇用という概念自体が、過去のものになりつつあるのかもしれない」と述べています。"
+      },
+      {
+        "question": "終身{しゅうしん}雇用{こよう}制度{せいど}は 何{なに}を 前提{ぜんてい}と して きたか。",
+        "choices": [
+          "1年{ねん}ごとに 会社{かいしゃ}を 変{か}える こと",
+          "一{ひと}つの 企業{きぎょう}で 定年{ていねん}まで 働{はたら}き続{つづ}ける こと",
+          "副業{ふくぎょう}を する こと"
+        ],
+        "answer": 1,
+        "explanation": "「一つの企業で定年まで働き続けることを前提としてきた」と書いてあります。"
+      },
+      {
+        "question": "近年{きんねん}、増{ふ}えて いる 働{はたら}き方{かた}は どんな ものか。",
+        "choices": [
+          "終身{しゅうしん}雇用{こよう}を 前提{ぜんてい}と しない 働{はたら}き方{かた}",
+          "全員{ぜんいん}が 同{おな}じ 会社{かいしゃ}に 残{のこ}る 働{はたら}き方{かた}",
+          "終身{しゅうしん}雇用{こよう}を 前提{ぜんてい}と する 働{はたら}き方{かた}"
+        ],
+        "answer": 0,
+        "explanation": "「終身雇用を前提としない働き方を選択する人が増えている」と書いてあります。"
+      }
+    ],
+    "difficulty": "sulit",
+    "theme": "shigoto",
+    "translation_en": "The \"lifetime employment\" system, which supported the postwar Japanese economy, assumes that a person keeps working at one company until retirement.\nWhile this system brought stability to employees, it brought challenges to companies in the form of labor cost burdens and organizational rigidity.\nRecently, with economic globalization and the acceleration of technological innovation, more and more people are choosing ways of working that do not assume lifetime employment.\nAs job changes and side jobs become common, the very idea of lifetime employment may be becoming a thing of the past."
+  },
+  {
+    "id": "N2_S04",
+    "title": "デジタル格差{かくさ}の 拡大{かくだい}",
+    "text": "デジタル技術{ぎじゅつ}の 発展{はってん}は、私{わたし}たちの 生活{せいかつ}を 便利{べんり}に した 一方{いっぽう}で、\n新{あたら}たな 格差{かくさ}を 生{う}み出{だ}して いる。いわゆる「デジタル・デバイド」である。\n高齢者{こうれいしゃ}や 経済{けいざい}的{てき}に 恵{めぐ}まれない 層{そう}は、インターネットや スマートフォンを\n使{つか}いこなす ことが 難{むずか}しく、行政{ぎょうせい}サービスの オンライン化{か}が 進{すす}む に つれて、\n取{と}り残{のこ}される 危険性{きけんせい}が 高{たか}まって いる。\nこの 問題{もんだい}を 解決{かいけつ}する ためには、単{たん}に 機器{きき}を 配布{はいふ}するだけでは 不十分{ふじゅうぶん}であり、\n使{つか}い方{かた}を 丁寧{ていねい}に 教{おし}える 支援{しえん}体制{たいせい}や、オンラインと オフラインの\n両方{りょうほう}の 選択肢{せんたくし}を 残{のこ}す 配慮{はいりょ}が 求{もと}められる。",
+    "translation": "Perkembangan teknologi digital membuat hidup kita lebih praktis, tapi di sisi lain, juga menciptakan kesenjangan baru.\nItulah yang disebut \"digital divide\".\nBagi lansia atau kelompok yang kurang beruntung secara ekonomi, sulit untuk menggunakan internet atau smartphone dengan baik, dan seiring layanan pemerintahan yang semakin online, bahaya tertinggal semakin meningkat.\nUntuk menyelesaikan masalah ini, sekadar membagikan perangkat saja tidaklah cukup; diperlukan sistem dukungan yang mengajarkan cara pakai dengan teliti, dan kepedulian untuk menyisakan pilihan baik online maupun offline.",
+    "vocab": [
+      {
+        "word": "格差",
+        "reading": "かくさ",
+        "meaning": "kesenjangan",
+        "meaning_en": "disparity, gap"
+      },
+      {
+        "word": "取り残される",
+        "reading": "とりのこされる",
+        "meaning": "tertinggal",
+        "meaning_en": "to be left behind"
+      },
+      {
+        "word": "配慮",
+        "reading": "はいりょ",
+        "meaning": "kepedulian/pertimbangan",
+        "meaning_en": "consideration, care"
+      }
+    ],
+    "questions": [
+      {
+        "question": "デジタル・デバイドとは 何{なに}か。",
+        "choices": [
+          "インターネットの 速{はや}さの 違{ちが}い",
+          "デジタル技術{ぎじゅつ}を 使{つか}いこなせる 人{ひと}と そうでない 人{ひと}の 格差{かくさ}",
+          "スマートフォンの 値段{ねだん}の 違{ちが}い"
+        ],
+        "answer": 1,
+        "explanation": "「新たな格差を生み出している。いわゆる『デジタル・デバイド』である」という文脈から分かります。"
+      },
+      {
+        "question": "行政{ぎょうせい}サービスの オンライン化{か}に よって、どんな 危険性{きけんせい}が 高{たか}まって いるか。",
+        "choices": [
+          "高齢者{こうれいしゃ}などが 取{と}り残{のこ}される 危険性{きけんせい}",
+          "犯罪{はんざい}が 増{ふ}える 危険性{きけんせい}",
+          "コストが 上{あ}がる 危険性{きけんせい}"
+        ],
+        "answer": 0,
+        "explanation": "「取り残される危険性が高まっている」と書いてあります。"
+      },
+      {
+        "question": "この 問題{もんだい}を 解決{かいけつ}する ために 何{なに}が 求{もと}められるか。",
+        "choices": [
+          "機器{きき}を 配布{はいふ}するだけで 十分{じゅうぶん}だ",
+          "使{つか}い方{かた}を 教{おし}える 支援{しえん}体制{たいせい}や オンラインと オフライン 両方{りょうほう}の 選択肢{せんたくし}",
+          "デジタル化{か}を やめる こと"
+        ],
+        "answer": 1,
+        "explanation": "「使い方を丁寧に教える支援体制や、オンラインとオフラインの両方の選択肢を残す配慮が求められる」と書いてあります。"
+      },
+      {
+        "question": "デジタル・デバイドの 影響{えいきょう}を 受{う}けやすいのは だれか。",
+        "choices": [
+          "若{わか}い 会社員{かいしゃいん}",
+          "高齢者{こうれいしゃ}や 経済{けいざい}的{てき}に 恵{めぐ}まれない 層{そう}",
+          "学生{がくせい}"
+        ],
+        "answer": 1,
+        "explanation": "「高齢者や経済的に恵まれない層は…取り残される危険性が高まっている」と書いてあります。"
+      },
+      {
+        "question": "解決{かいけつ}の ために 単{たん}なる 機器{きき}配布{はいふ}だけでは なぜ 不十分{ふじゅうぶん}か。",
+        "choices": [
+          "機器{きき}が 高{たか}すぎるから",
+          "使{つか}い方{かた}を 教{おし}える 支援{しえん}体制{たいせい}も 必要{ひつよう}だから",
+          "機器{きき}が 足{た}りないから"
+        ],
+        "answer": 1,
+        "explanation": "「使い方を丁寧に教える支援体制や…配慮が求められる」と書いてあります。"
+      }
+    ],
+    "difficulty": "sulit",
+    "theme": "shakai",
+    "translation_en": "The development of digital technology makes our lives more convenient, but on the other hand, it also creates new disparities.\nThis is what is called the \"digital divide.\"\nFor elderly people and economically disadvantaged groups, it is difficult to use the internet and smartphones well, and as government services move online, the risk of being left behind grows.\nTo solve this problem, simply distributing devices is not enough; it requires a support system that carefully teaches how to use them, and consideration to keep both online and offline options available."
+  }
+]

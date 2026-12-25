@@ -1,0 +1,13 @@
+{
+  "name": "mnn-learning",
+  "private": true,
+  "version": "3.7.3",
+  "description": "MNN Learning \u2014 \u307f\u3093\u306a\u306e\u65e5\u672c\u8a9e Learning PWA (Rawliet.ID)",
+  "engines": {
+    "node": "24.x"
+  },
+  "dependencies": {
+    "firebase-admin": "^12.1.0",
+    "undici": "^6.19.0"
+  }
+}

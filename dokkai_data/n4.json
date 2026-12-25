@@ -1,0 +1,933 @@
+[
+  {
+    "id": "N4_01",
+    "title": "週末{しゅうまつ}の 旅行{りょこう}",
+    "text": "先週{せんしゅう}の 週末{しゅうまつ}、友達{ともだち}と 京都{きょうと}へ 旅行{りょこう}に 行{い}きました。\n電車{でんしゃ}で 2時間{じかん}半{はん}ぐらい かかりましたが、景色{けしき}が きれいで、ぜんぜん あきませんでした。\n京都{きょうと}では、古{ふる}い お寺{てら}を たくさん 見{み}ました。特{とく}に 金閣寺{きんかくじ}が すばらしかったです。\n夜{よる}は おいしい ラーメンを 食{た}べて、ホテルに 泊{と}まりました。\nまた 京都{きょうと}に 行{い}きたいと 思{おも}います。",
+    "translation": "Akhir pekan minggu lalu, saya pergi liburan ke Kyoto bersama teman.\nNaik kereta memakan waktu sekitar 2,5 jam, tapi karena pemandangannya indah, sama sekali tidak bosan.\nDi Kyoto, kami melihat banyak kuil tua. Terutama Kinkaku-ji yang luar biasa.\nMalamnya makan ramen enak, lalu menginap di hotel.\nSaya ingin pergi ke Kyoto lagi.",
+    "vocab": [
+      {
+        "word": "景色",
+        "reading": "けしき",
+        "meaning": "pemandangan",
+        "meaning_en": "scenery"
+      },
+      {
+        "word": "あきる",
+        "reading": "あきる",
+        "meaning": "bosan",
+        "meaning_en": "to get bored"
+      },
+      {
+        "word": "泊まる",
+        "reading": "とまる",
+        "meaning": "menginap",
+        "meaning_en": "to stay overnight"
+      }
+    ],
+    "questions": [
+      {
+        "question": "京都{きょうと}まで どうやって 行{い}きましたか。",
+        "choices": [
+          "バス",
+          "電車{でんしゃ}",
+          "飛行機{ひこうき}"
+        ],
+        "answer": 1,
+        "explanation": "「電車で2時間半ぐらいかかりました」と書いてあります。"
+      },
+      {
+        "question": "この 人{ひと}は 京都{きょうと}の 旅行{りょこう}を どう 思{おも}っていますか。",
+        "choices": [
+          "もう 行{い}きたくない",
+          "また 行{い}きたい",
+          "つまらなかった"
+        ],
+        "answer": 1,
+        "explanation": "最後に「また京都に行きたいと思います」と書いてあるので、また行きたいと思っています。"
+      },
+      {
+        "question": "京都{きょうと}で 特{とく}に すばらしかった 場所{ばしょ}は どこですか。",
+        "choices": [
+          "清水寺{きよみずでら}",
+          "金閣寺{きんかくじ}",
+          "銀閣寺{ぎんかくじ}"
+        ],
+        "answer": 1,
+        "explanation": "「特に金閣寺がすばらしかったです」と書いてあります。"
+      }
+    ],
+    "difficulty": "sedang",
+    "theme": "ryokou",
+    "translation_en": "Last weekend, I went on a trip to Kyoto with a friend.\nThe train ride took about 2.5 hours, but the scenery was beautiful, so I was not bored at all.\nIn Kyoto, we saw many old temples. Kinkaku-ji was especially wonderful.\nIn the evening, we ate delicious ramen and stayed at a hotel.\nI want to go to Kyoto again."
+  },
+  {
+    "id": "N4_02",
+    "title": "アパートの お知{し}らせ",
+    "text": "住民{じゅうみん}の みなさまへ\n来週{らいしゅう}の 水曜日{すいようび}、午前{ごぜん}9時{じ}から 午後{ごご}3時{じ}まで、\n水道{すいどう}の 工事{こうじ}が あります。この 時間{じかん}は 水{みず}が 使{つか}えません。\nご不便{ふべん}を おかけしますが、よろしく お願{ねが}いします。\n何{なに}か 質問{しつもん}が あれば、管理人{かんりにん}まで 連絡{れんらく}して ください。",
+    "translation": "Kepada seluruh penghuni,\nHari Rabu minggu depan, dari jam 9 pagi sampai jam 3 sore,\nakan ada perbaikan saluran air. Selama waktu itu air tidak bisa dipakai.\nMohon maaf atas ketidaknyamanannya, terima kasih atas pengertiannya.\nJika ada pertanyaan, silakan hubungi pengelola.",
+    "vocab": [
+      {
+        "word": "住民",
+        "reading": "じゅうみん",
+        "meaning": "penghuni/warga",
+        "meaning_en": "resident"
+      },
+      {
+        "word": "工事",
+        "reading": "こうじ",
+        "meaning": "pekerjaan konstruksi/perbaikan",
+        "meaning_en": "construction work, repairs"
+      },
+      {
+        "word": "不便",
+        "reading": "ふべん",
+        "meaning": "tidak nyaman/merepotkan",
+        "meaning_en": "inconvenience"
+      }
+    ],
+    "questions": [
+      {
+        "question": "水{みず}が 使{つか}えないのは いつですか。",
+        "choices": [
+          "来週{らいしゅう}の 月{げつ}よう日{び}",
+          "来週{らいしゅう}の 水{すい}よう日{び}",
+          "毎週{まいしゅう}の 水{すい}よう日{び}"
+        ],
+        "answer": 1,
+        "explanation": "「来週の水曜日、午前9時から午後3時まで」工事があると書いてあります。"
+      },
+      {
+        "question": "質問{しつもん}が ある 人{ひと}は どうしますか。",
+        "choices": [
+          "水道{すいどう}会社{がいしゃ}に 電話{でんわ}する",
+          "管理人{かんりにん}に 連絡{れんらく}する",
+          "何{なに}も しない"
+        ],
+        "answer": 1,
+        "explanation": "「管理人まで連絡してください」と書いてあります。"
+      },
+      {
+        "question": "水道{すいどう}工事{こうじ}は 何{なん}じから 何{なん}じまでですか。",
+        "choices": [
+          "午前{ごぜん}9時{じ}から 午後{ごご}3時{じ}",
+          "午前{ごぜん}8時{じ}から 午後{ごご}5時{じ}",
+          "終日{しゅうじつ}"
+        ],
+        "answer": 0,
+        "explanation": "「午前9時から午後3時まで、水道の工事があります」と書いてあります。"
+      }
+    ],
+    "difficulty": "sedang",
+    "theme": "nichijou",
+    "translation_en": "To all residents,\nNext Wednesday, from 9 a.m. to 3 p.m.,\nthere will be water pipe repair work. The water cannot be used during that time.\nWe apologize for the inconvenience and thank you for your understanding.\nIf you have any questions, please contact the manager."
+  },
+  {
+    "id": "N4_03",
+    "title": "新{あたら}しい 仕事{しごと}",
+    "text": "山田{やまだ}さん\nお元気{げんき}ですか。私{わたし}は 先月{せんげつ}から 新{あたら}しい 会社{かいしゃ}で 働{はたら}いて います。\n前{まえ}の 仕事{しごと}より 忙{いそが}しいですが、いろいろな ことを 学{まな}べて、とても 楽{たの}しいです。\n同僚{どうりょう}も みんな 親切{しんせつ}で、まだ 慣{な}れて いませんが、少{すこ}しずつ 頑張{がんば}りたいと 思{おも}います。\n今度{こんど}、時間{じかん}が あったら、ぜひ 食事{しょくじ}でも しませんか。\nアリより",
+    "translation": "Yamada-san,\nApa kabar? Saya sejak bulan lalu bekerja di perusahaan baru.\nLebih sibuk dari pekerjaan sebelumnya, tapi bisa belajar banyak hal, jadi sangat menyenangkan.\nRekan kerja juga semua baik, meski belum terbiasa, saya ingin berusaha sedikit demi sedikit.\nLain kali, kalau ada waktu, bagaimana kalau kita makan bersama?\nDari Ali",
+    "vocab": [
+      {
+        "word": "同僚",
+        "reading": "どうりょう",
+        "meaning": "rekan kerja",
+        "meaning_en": "coworker"
+      },
+      {
+        "word": "慣れる",
+        "reading": "なれる",
+        "meaning": "terbiasa",
+        "meaning_en": "to get used to"
+      },
+      {
+        "word": "頑張る",
+        "reading": "がんばる",
+        "meaning": "berusaha/berjuang",
+        "meaning_en": "to do one's best"
+      }
+    ],
+    "questions": [
+      {
+        "question": "アリさんの 新{あたら}しい 仕事{しごと}は 前{まえ}の 仕事{しごと}より どうですか。",
+        "choices": [
+          "ひまです",
+          "忙{いそが}しいです",
+          "簡単{かんたん}です"
+        ],
+        "answer": 1,
+        "explanation": "「前の仕事より忙しいですが」と書いてあります。"
+      },
+      {
+        "question": "アリさんは 同僚{どうりょう}に ついて どう 思{おも}って いますか。",
+        "choices": [
+          "きびしい",
+          "親切{しんせつ}だ",
+          "こわい"
+        ],
+        "answer": 1,
+        "explanation": "「同僚もみんな親切で」と書いてあります。"
+      },
+      {
+        "question": "アリさんは 何{なに}を さそって いますか。",
+        "choices": [
+          "旅行{りょこう}",
+          "食事{しょくじ}",
+          "映画{えいが}"
+        ],
+        "answer": 1,
+        "explanation": "「時間があったら、ぜひ食事でもしませんか」と書いてあります。"
+      }
+    ],
+    "difficulty": "sedang",
+    "theme": "shigoto",
+    "translation_en": "Yamada,\nHow are you? I have been working at a new company since last month.\nIt is busier than my previous job, but I can learn many things, so it is very enjoyable.\nMy coworkers are all kind, too. I'm not used to it yet, but I want to do my best little by little.\nNext time, if you have time, how about we eat together?\nFrom John"
+  },
+  {
+    "id": "N4_04",
+    "title": "駅{えき}で",
+    "text": "きのう、駅{えき}で 財布{さいふ}を 落{お}として しまいました。\nとても こまって、駅員{えきいん}に 聞{き}きに 行{い}きました。\nそうしたら、だれかが 拾{ひろ}って、駅員{えきいん}に 渡{わた}して くれて いました。\nお金{かね}も 全部{ぜんぶ}、そのまま 入{はい}って いました。\n日本{にほん}の 人{ひと}は 本当{ほんとう}に 親切{しんせつ}だと 思{おも}いました。",
+    "translation": "Kemarin, saya menjatuhkan dompet di stasiun.\nSaya sangat panik, lalu pergi bertanya ke petugas stasiun.\nTernyata, ada seseorang yang memungutnya dan sudah menyerahkannya ke petugas stasiun.\nUangnya pun semua masih utuh di dalamnya.\nSaya berpikir orang Jepang benar-benar baik hati.",
+    "vocab": [
+      {
+        "word": "落とす",
+        "reading": "おとす",
+        "meaning": "menjatuhkan",
+        "meaning_en": "to drop"
+      },
+      {
+        "word": "拾う",
+        "reading": "ひろう",
+        "meaning": "memungut",
+        "meaning_en": "to pick up"
+      },
+      {
+        "word": "渡す",
+        "reading": "わたす",
+        "meaning": "menyerahkan",
+        "meaning_en": "to hand over"
+      }
+    ],
+    "questions": [
+      {
+        "question": "この 人{ひと}は 駅{えき}で 何{なに}を なくしましたか。",
+        "choices": [
+          "かばん",
+          "財布{さいふ}",
+          "けいたい"
+        ],
+        "answer": 1,
+        "explanation": "「駅で財布を落としてしまいました」と書いてあります。"
+      },
+      {
+        "question": "財布{さいふ}の 中{なか}の お金{かね}は どうなって いましたか。",
+        "choices": [
+          "全部{ぜんぶ} なくなって いた",
+          "全部{ぜんぶ} そのまま あった",
+          "少{すこ}し なくなって いた"
+        ],
+        "answer": 1,
+        "explanation": "「お金も全部、そのまま入っていました」と書いてあります。"
+      },
+      {
+        "question": "財布{さいふ}を 拾{ひろ}った 人{ひと}は だれに 渡{わた}しましたか。",
+        "choices": [
+          "警察{けいさつ}",
+          "駅員{えきいん}",
+          "この 人{ひと}に 直接{ちょくせつ}"
+        ],
+        "answer": 1,
+        "explanation": "「だれかが拾って、駅員に渡してくれていました」と書いてあります。"
+      }
+    ],
+    "difficulty": "sedang",
+    "theme": "nichijou",
+    "translation_en": "Yesterday, I dropped my wallet at the station.\nI panicked and went to ask the station staff.\nIt turned out that someone had picked it up and handed it in to the station staff.\nAll the money was still inside, too.\nI thought that Japanese people are truly kind."
+  },
+  {
+    "id": "N4_05",
+    "title": "友達{ともだち}への メール",
+    "text": "けんさん\n来週{らいしゅう}の 土曜日{どようび}、時間{じかん}が あったら いっしょに 映画{えいが}を 見{み}に 行{い}きませんか。\n新{あたら}しい アニメ映画{えいが}が 公開{こうかい}されたそうです。とても 評判{ひょうばん}が いいらしいです。\nもし 都合{つごう}が 悪{わる}かったら、別{べつ}の 日{ひ}でも 大丈夫{だいじょうぶ}です。\n返事{へんじ}を 待{ま}って います。\nアリより",
+    "translation": "Ken-san,\nSabtu depan, kalau ada waktu, mau tidak pergi nonton film bersama?\nKatanya film animasi baru sudah tayang. Katanya reputasinya bagus sekali.\nKalau waktunya tidak cocok, hari lain juga tidak apa-apa.\nSaya tunggu balasannya.\nDari Ali",
+    "vocab": [
+      {
+        "word": "公開",
+        "reading": "こうかい",
+        "meaning": "penayangan/perilisan",
+        "meaning_en": "release (of a film)"
+      },
+      {
+        "word": "評判",
+        "reading": "ひょうばん",
+        "meaning": "reputasi/kabar baik",
+        "meaning_en": "reputation"
+      },
+      {
+        "word": "都合",
+        "reading": "つごう",
+        "meaning": "kondisi/kecocokan waktu",
+        "meaning_en": "convenience, schedule"
+      }
+    ],
+    "questions": [
+      {
+        "question": "アリさんは 何{なに}に さそって いますか。",
+        "choices": [
+          "食事{しょくじ}",
+          "映画{えいが}",
+          "旅行{りょこう}"
+        ],
+        "answer": 1,
+        "explanation": "「いっしょに映画を見に行きませんか」と書いてあります。"
+      },
+      {
+        "question": "けんさんの 都合{つごう}が 悪{わる}かったら どうしますか。",
+        "choices": [
+          "やめる",
+          "別{べつ}の 日{ひ}に する",
+          "一人{ひとり}で 行{い}く"
+        ],
+        "answer": 1,
+        "explanation": "「もし都合が悪かったら、別の日でも大丈夫です」と書いてあります。"
+      },
+      {
+        "question": "アリさんが 見{み}たい 映画{えいが}は どんな 映画{えいが}ですか。",
+        "choices": [
+          "新{あたら}しい アニメ映画{えいが}",
+          "古{ふる}い 外国{がいこく}の 映画{えいが}",
+          "こわい 映画{えいが}"
+        ],
+        "answer": 0,
+        "explanation": "「新しいアニメ映画が公開された」と書いてあります。"
+      }
+    ],
+    "difficulty": "sedang",
+    "theme": "nichijou",
+    "translation_en": "Ken,\nNext Saturday, if you have time, would you like to go see a movie together?\nI heard a new animated film has just been released. They say it has a very good reputation.\nIf the timing doesn't work, another day is fine too.\nI'll wait for your reply.\nFrom John"
+  },
+  {
+    "id": "N4_M01",
+    "title": "図書館{としょかん}の 利用{りよう}時間{じかん}",
+    "text": "この 図書館{としょかん}は 火{か}よう日{び}から 日{にち}よう日{び}まで 利用{りよう}できます。\n時間{じかん}は 朝{あさ}9時{じ}から 夜{よる}6時{じ}までです。月{げつ}よう日{び}は 休{やす}みなので、気{き}を つけて ください。",
+    "translation": "Perpustakaan ini bisa digunakan mulai Selasa sampai Minggu.\nWaktunya dari jam 9 pagi sampai jam 6 sore. Hari Senin libur, jadi tolong diperhatikan.",
+    "vocab": [
+      {
+        "word": "利用",
+        "reading": "りよう",
+        "meaning": "penggunaan",
+        "meaning_en": "use"
+      },
+      {
+        "word": "気をつける",
+        "reading": "きをつける",
+        "meaning": "berhati-hati/memperhatikan",
+        "meaning_en": "to be careful, to pay attention"
+      }
+    ],
+    "questions": [
+      {
+        "question": "図書館{としょかん}は 何{なに}よう日{び}が 休{やす}みですか。",
+        "choices": [
+          "火{か}よう日{び}",
+          "月{げつ}よう日{び}",
+          "日{にち}よう日{び}"
+        ],
+        "answer": 1,
+        "explanation": "「月曜日は休みなので」と書いてあります。"
+      },
+      {
+        "question": "図書館{としょかん}の 利用{りよう}時間{じかん}は 何{なん}じから 何{なん}じまでですか。",
+        "choices": [
+          "9時{じ}から 5時{じ}",
+          "9時{じ}から 6時{じ}",
+          "10時{じ}から 7時{じ}"
+        ],
+        "answer": 1,
+        "explanation": "「時間は朝9時から夜6時までです」と書いてあります。"
+      }
+    ],
+    "difficulty": "mudah",
+    "theme": "nichijou",
+    "translation_en": "This library can be used from Tuesday to Sunday.\nThe hours are from 9 a.m. to 6 p.m. It is closed on Mondays, so please be careful."
+  },
+  {
+    "id": "N4_M02",
+    "title": "上司{じょうし}からの メッセージ",
+    "text": "田中{たなか}さん\n明日{あした}の 会議{かいぎ}は 午後{ごご}2時{じ}からに 変{か}わりました。\n資料{しりょう}は もう 準備{じゅんび}できて いますか。まだなら、今日中{きょうじゅう}に お願{ねが}いします。",
+    "translation": "Tanaka-san,\nRapat besok berubah menjadi mulai jam 2 siang.\nApakah materinya sudah siap? Kalau belum, tolong selesaikan hari ini.",
+    "vocab": [
+      {
+        "word": "資料",
+        "reading": "しりょう",
+        "meaning": "materi/dokumen",
+        "meaning_en": "materials, documents"
+      },
+      {
+        "word": "今日中",
+        "reading": "きょうじゅう",
+        "meaning": "hari ini juga (sebelum berakhir)",
+        "meaning_en": "by the end of today"
+      }
+    ],
+    "questions": [
+      {
+        "question": "会議{かいぎ}は 何{なん}じからですか。",
+        "choices": [
+          "午前{ごぜん}2時{じ}",
+          "午後{ごご}2時{じ}",
+          "午後{ごご}4時{じ}"
+        ],
+        "answer": 1,
+        "explanation": "「午後2時からに変わりました」と書いてあります。"
+      },
+      {
+        "question": "資料{しりょう}が まだ できて いなければ、いつまでに 準備{じゅんび}しますか。",
+        "choices": [
+          "明日{あした}の 会議{かいぎ}の あと",
+          "今日中{きょうじゅう}",
+          "来週{らいしゅう}"
+        ],
+        "answer": 1,
+        "explanation": "「まだなら、今日中にお願いします」と書いてあります。"
+      }
+    ],
+    "difficulty": "mudah",
+    "theme": "shigoto",
+    "translation_en": "Tanaka,\nTomorrow's meeting has been changed to start at 2 p.m.\nAre the materials ready? If not, please finish them today."
+  },
+  {
+    "id": "N4_S01",
+    "title": "初{はじ}めての アルバイト",
+    "text": "私{わたし}は 先週{せんしゅう}から カフェで アルバイトを 始{はじ}めました。\n初{はじ}めは コーヒーの 入{い}れ方{かた}も 分{わ}からず、何度{なんど}も 店長{てんちょう}に 聞{き}きました。\nお客{きゃく}さんに 注文{ちゅうもん}を 間違{まちが}えて 言{い}われた ときは、とても 恥{は}ずかしかったです。\nでも、店{みせ}の 人{ひと}たちは みんな 優{やさ}しくて、少{すこ}しずつ 仕事{しごと}に 慣{な}れて きました。\n来月{らいげつ}からは 新{あたら}しい アルバイトの 人{ひと}に 仕事{しごと}を 教{おし}える ことに なりました。",
+    "translation": "Saya mulai kerja paruh waktu di kafe sejak minggu lalu.\nAwalnya saya tidak tahu cara membuat kopi, jadi berkali-kali bertanya ke manajer toko.\nSaat ditegur pelanggan karena salah memberikan pesanan, saya sangat malu.\nTapi, orang-orang di toko semuanya baik, jadi sedikit demi sedikit saya mulai terbiasa dengan pekerjaan.\nMulai bulan depan, saya akan mengajari pekerjaan ke orang yang kerja paruh waktu baru.",
+    "vocab": [
+      {
+        "word": "店長",
+        "reading": "てんちょう",
+        "meaning": "manajer toko",
+        "meaning_en": "store manager"
+      },
+      {
+        "word": "恥ずかしい",
+        "reading": "はずかしい",
+        "meaning": "malu",
+        "meaning_en": "embarrassed"
+      },
+      {
+        "word": "慣れる",
+        "reading": "なれる",
+        "meaning": "terbiasa",
+        "meaning_en": "to get used to"
+      }
+    ],
+    "questions": [
+      {
+        "question": "この 人{ひと}は どこで アルバイトを して いますか。",
+        "choices": [
+          "レストラン",
+          "カフェ",
+          "本屋{ほんや}"
+        ],
+        "answer": 1,
+        "explanation": "「カフェでアルバイトを始めました」と書いてあります。"
+      },
+      {
+        "question": "どうして 恥{は}ずかしかったですか。",
+        "choices": [
+          "コーヒーを こぼしたから",
+          "注文{ちゅうもん}を 間違{まちが}えたから",
+          "ちこくしたから"
+        ],
+        "answer": 1,
+        "explanation": "「お客さんに注文を間違えて言われたときは、とても恥ずかしかった」と書いてあります。"
+      },
+      {
+        "question": "来月{らいげつ}から この 人{ひと}は 何{なに}を しますか。",
+        "choices": [
+          "アルバイトを やめる",
+          "新{あたら}しい 人{ひと}に 教{おし}える",
+          "べつの 店{みせ}で 働{はたら}く"
+        ],
+        "answer": 1,
+        "explanation": "「新しいアルバイトの人に仕事を教えることになりました」と書いてあります。"
+      },
+      {
+        "question": "この 人{ひと}は 何{なに}を 何度{なんど}も 店長{てんちょう}に 聞{き}きましたか。",
+        "choices": [
+          "コーヒーの 入{い}れ方{かた}",
+          "レジの 使{つか}い方{かた}",
+          "お客{きゃく}さんの 名前{なまえ}"
+        ],
+        "answer": 0,
+        "explanation": "「初めはコーヒーの入れ方も分からず、何度も店長に聞きました」と書いてあります。"
+      },
+      {
+        "question": "この 人{ひと}は 店{みせ}の 人{ひと}たちを どう 感{かん}じて いますか。",
+        "choices": [
+          "きびしい",
+          "優{やさ}しい",
+          "こわい"
+        ],
+        "answer": 1,
+        "explanation": "「店の人たちはみんな優しくて」と書いてあります。"
+      }
+    ],
+    "difficulty": "sulit",
+    "theme": "shigoto",
+    "translation_en": "I started a part-time job at a café last week.\nAt first I didn't know how to make coffee, so I asked the store manager many times.\nWhen a customer pointed out that I had given the wrong order, I was very embarrassed.\nBut everyone at the shop is kind, so little by little I got used to the work.\nFrom next month, I will teach the work to a new part-timer."
+  },
+  {
+    "id": "N4_S02",
+    "title": "台風{たいふう}の 後{あと}",
+    "text": "先週{せんしゅう}、大{おお}きな 台風{たいふう}が 来{き}て、電車{でんしゃ}が 1日中{いちにちじゅう} 止{と}まりました。\n会社{かいしゃ}に 行{い}けなかった 人{ひと}も 多{おお}く、私{わたし}の 会社{かいしゃ}でも 半分{はんぶん}の 人{ひと}が 休{やす}みました。\n近{ちか}くの 公園{こうえん}では、大{おお}きな 木{き}が たおれて、道{みち}が ふさがって しまいました。\n次{つぎ}の 日{ひ}、町{まち}の 人{ひと}たちが 集{あつ}まって、いっしょに 片付{かたづ}けを しました。\n大変{たいへん}な 台風{たいふう}でしたが、みんなで 協力{きょうりょく}した ことで、思{おも}ったより 早{はや}く\n元{もと}の 生活{せいかつ}に 戻{もど}る ことが できました。",
+    "translation": "Minggu lalu, ada topan besar datang, dan kereta berhenti seharian.\nBanyak orang yang tidak bisa pergi ke kantor, dan di kantor saya juga setengah orang libur.\nDi taman dekat rumah, pohon besar tumbang, sehingga jalan tertutup.\nKeesokan harinya, warga kota berkumpul dan bersama-sama membersihkan.\nTopan yang berat, tapi karena semua orang bekerja sama, kami bisa kembali ke kehidupan normal lebih cepat dari yang diperkirakan.",
+    "vocab": [
+      {
+        "word": "台風",
+        "reading": "たいふう",
+        "meaning": "topan",
+        "meaning_en": "typhoon"
+      },
+      {
+        "word": "たおれる",
+        "reading": "たおれる",
+        "meaning": "tumbang/roboh",
+        "meaning_en": "to fall over, to collapse"
+      },
+      {
+        "word": "協力",
+        "reading": "きょうりょく",
+        "meaning": "kerja sama",
+        "meaning_en": "cooperation"
+      }
+    ],
+    "questions": [
+      {
+        "question": "台風{たいふう}の 日{ひ}、電車{でんしゃ}は どうでしたか。",
+        "choices": [
+          "少{すこ}し 遅{おく}れた",
+          "1日中{いちにちじゅう} 止{と}まった",
+          "いつも通{どお}りだった"
+        ],
+        "answer": 1,
+        "explanation": "「電車が1日中止まりました」と書いてあります。"
+      },
+      {
+        "question": "公園{こうえん}で 何{なに}が ありましたか。",
+        "choices": [
+          "木{き}が たおれた",
+          "花{はな}が さいた",
+          "人{ひと}が あつまった"
+        ],
+        "answer": 0,
+        "explanation": "「大きな木がたおれて、道がふさがってしまいました」と書いてあります。"
+      },
+      {
+        "question": "町{まち}の 生活{せいかつ}は どのように 戻{もど}りましたか。",
+        "choices": [
+          "なかなか 戻{もど}らなかった",
+          "思{おも}ったより 早{はや}く 戻{もど}った",
+          "戻{もど}らなかった"
+        ],
+        "answer": 1,
+        "explanation": "「みんなで協力したことで、思ったより早く元の生活に戻ることができました」と書いてあります。"
+      },
+      {
+        "question": "台風{たいふう}の 日{ひ}、この 人{ひと}の 会社{かいしゃ}は どうでしたか。",
+        "choices": [
+          "全員{ぜんいん} 来{き}た",
+          "半分{はんぶん}の 人{ひと}が 休{やす}んだ",
+          "だれも 来{こ}なかった"
+        ],
+        "answer": 1,
+        "explanation": "「私の会社でも半分の人が休みました」と書いてあります。"
+      },
+      {
+        "question": "次{つぎ}の 日{ひ}、町{まち}の 人{ひと}たちは 何{なに}を しましたか。",
+        "choices": [
+          "何{なに}も しなかった",
+          "いっしょに 片付{かたづ}けを した",
+          "旅行{りょこう}に 行{い}った"
+        ],
+        "answer": 1,
+        "explanation": "「町の人たちが集まって、いっしょに片付けをしました」と書いてあります。"
+      }
+    ],
+    "difficulty": "sulit",
+    "theme": "shakai",
+    "translation_en": "Last week, a big typhoon came and the trains stopped all day.\nMany people couldn't go to work, and at my office too, half the staff were absent.\nIn the park near my house, a big tree fell and blocked the road.\nThe next day, the townspeople gathered and cleaned up together.\nIt was a severe typhoon, but because everyone cooperated, we were able to return to normal life faster than expected."
+  },
+  {
+    "id": "N4_M03",
+    "title": "忘{わす}れ物{もの}の お知{し}らせ",
+    "text": "昨日{きのう}、教室{きょうしつ}に 黒{くろ}い かさが 忘{わす}れて ありました。\n心当{こころあた}りの ある 方{かた}は、事務室{じむしつ}まで 取{と}りに 来{き}て ください。",
+    "translation": "Kemarin, ada payung hitam yang tertinggal di ruang kelas.\nBagi yang merasa memilikinya, silakan datang ke kantor administrasi untuk mengambilnya.",
+    "vocab": [
+      {
+        "word": "心当たり",
+        "reading": "こころあたり",
+        "meaning": "merasa memiliki/ingat",
+        "meaning_en": "to think something is one's own, to recall"
+      },
+      {
+        "word": "事務室",
+        "reading": "じむしつ",
+        "meaning": "kantor administrasi",
+        "meaning_en": "administration office"
+      }
+    ],
+    "questions": [
+      {
+        "question": "何{なに}が 忘{わす}れて ありましたか。",
+        "choices": [
+          "黒{くろ}い かさ",
+          "白{しろ}い かばん",
+          "赤{あか}い 本{ほん}"
+        ],
+        "answer": 0,
+        "explanation": "「教室に黒いかさが忘れてありました」と書いてあります。"
+      },
+      {
+        "question": "忘{わす}れ物{もの}を 取{と}りに 行{い}く 場所{ばしょ}は どこですか。",
+        "choices": [
+          "教室{きょうしつ}",
+          "事務室{じむしつ}",
+          "図書館{としょかん}"
+        ],
+        "answer": 1,
+        "explanation": "「事務室まで取りに来てください」と書いてあります。"
+      }
+    ],
+    "difficulty": "mudah",
+    "theme": "shigoto",
+    "translation_en": "Yesterday, a black umbrella was left behind in the classroom.\nIf you think it is yours, please come to the administration office to pick it up."
+  },
+  {
+    "id": "N4_M04",
+    "title": "今週{こんしゅう}の 天気{てんき}予報{よほう}",
+    "text": "今週{こんしゅう}は 前半{ぜんはん}が 晴{は}れ、後半{こうはん}は 雨{あめ}に なる 予定{よてい}です。\n特{とく}に 金曜日{きんようび}は 強{つよ}い 雨{あめ}が ふる ので、傘{かさ}を 忘{わす}れずに お持{も}ちください。",
+    "translation": "Minggu ini, paruh pertama cerah, paruh kedua diperkirakan hujan.\nTerutama hari Jumat akan turun hujan deras, jadi jangan lupa membawa payung.",
+    "vocab": [
+      {
+        "word": "前半",
+        "reading": "ぜんはん",
+        "meaning": "paruh pertama",
+        "meaning_en": "first half"
+      },
+      {
+        "word": "後半",
+        "reading": "こうはん",
+        "meaning": "paruh kedua",
+        "meaning_en": "second half"
+      }
+    ],
+    "questions": [
+      {
+        "question": "金曜日{きんようび}の 天気{てんき}は どうですか。",
+        "choices": [
+          "晴{は}れ",
+          "強{つよ}い 雨{あめ}",
+          "くもり"
+        ],
+        "answer": 1,
+        "explanation": "「特に金曜日は強い雨がふるので」と書いてあります。"
+      },
+      {
+        "question": "今週{こんしゅう}の 前半{ぜんはん}の 天気{てんき}は どうですか。",
+        "choices": [
+          "晴{は}れ",
+          "雨{あめ}",
+          "雪{ゆき}"
+        ],
+        "answer": 0,
+        "explanation": "「今週は前半が晴れ」と書いてあります。"
+      }
+    ],
+    "difficulty": "mudah",
+    "theme": "nichijou",
+    "translation_en": "This week, the first half will be sunny and the second half is expected to be rainy.\nIt will rain heavily on Friday in particular, so don't forget to bring an umbrella."
+  },
+  {
+    "id": "N4_06",
+    "title": "引{ひ}っ越{こ}しの 手伝{てつだ}い",
+    "text": "先週{せんしゅう}、友達{ともだち}の 引{ひ}っ越{こ}しを 手伝{てつだ}いました。\n友達{ともだち}の 荷物{にもつ}は とても 多{おお}くて、朝{あさ}から 夕方{ゆうがた}まで かかりました。\n重{おも}い 箱{はこ}を 何度{なんど}も 運{はこ}んで、体{からだ}が とても 疲{つか}れました。\nでも、新{あたら}しい 部屋{へや}が きれいに なった とき、友達{ともだち}は とても 喜{よろこ}んで くれました。\n疲{つか}れましたが、手伝{てつだ}って よかったと 思{おも}いました。",
+    "translation": "Minggu lalu, saya membantu teman pindah rumah.\nBarang teman sangat banyak, dari pagi sampai sore memakan waktu.\nMemindahkan kotak berat berkali-kali, tubuh saya sangat lelah.\nTapi, saat kamar barunya jadi rapi, teman saya sangat senang.\nMeskipun lelah, saya berpikir bagus juga sudah membantu.",
+    "vocab": [
+      {
+        "word": "引っ越し",
+        "reading": "ひっこし",
+        "meaning": "pindah rumah",
+        "meaning_en": "moving house"
+      },
+      {
+        "word": "運ぶ",
+        "reading": "はこぶ",
+        "meaning": "memindahkan/membawa",
+        "meaning_en": "to carry, to transport"
+      },
+      {
+        "word": "喜ぶ",
+        "reading": "よろこぶ",
+        "meaning": "senang/gembira",
+        "meaning_en": "to be glad, to be delighted"
+      }
+    ],
+    "questions": [
+      {
+        "question": "引{ひ}っ越{こ}しの 手伝{てつだ}いは どのぐらい かかりましたか。",
+        "choices": [
+          "午前中{ごぜんちゅう}だけ",
+          "朝{あさ}から 夕方{ゆうがた}まで",
+          "1日{にち}中{じゅう} かかりませんでした"
+        ],
+        "answer": 1,
+        "explanation": "「朝から夕方までかかりました」と書いてあります。"
+      },
+      {
+        "question": "友達{ともだち}は どう 感{かん}じましたか。",
+        "choices": [
+          "怒{おこ}った",
+          "とても 喜{よろこ}んだ",
+          "何{なに}も 感{かん}じなかった"
+        ],
+        "answer": 1,
+        "explanation": "「友達はとても喜んでくれました」と書いてあります。"
+      },
+      {
+        "question": "友達{ともだち}が 喜{よろこ}んだのは いつですか。",
+        "choices": [
+          "荷物{にもつ}を 運{はこ}んで いる とき",
+          "新{あたら}しい 部屋{へや}が きれいに なった とき",
+          "疲{つか}れた とき"
+        ],
+        "answer": 1,
+        "explanation": "「新しい部屋がきれいになったとき、友達はとても喜んでくれました」と書いてあります。"
+      }
+    ],
+    "difficulty": "sedang",
+    "theme": "nichijou",
+    "translation_en": "Last week, I helped a friend move to a new home.\nMy friend had a lot of belongings, and it took from morning until evening.\nI carried heavy boxes many times, and my body was very tired.\nBut when the new room was all tidy, my friend was very happy.\nEven though I was tired, I thought it was good that I helped."
+  },
+  {
+    "id": "N4_07",
+    "title": "病気{びょうき}で 休{やす}む",
+    "text": "田中{たなか}課長{かちょう}\nお世話{せわ}に なって おります。今朝{けさ}から 熱{ねつ}が 高{たか}く、体{からだ}の 調子{ちょうし}が 悪{わる}いため、\n本日{ほんじつ}は 休{やす}ませて いただきたいと 思{おも}います。\n午後{ごご}の 会議{かいぎ}の 資料{しりょう}は、メールで 添付{てんぷ}して あります。ご確認{かくにん}ください。\nご迷惑{めいわく}を おかけして 申{もう}し訳{わけ}ございません。",
+    "translation": "Tanaka Kacho,\nTerima kasih atas bantuannya selama ini. Sejak pagi ini demam saya tinggi dan kondisi badan tidak enak, jadi hari ini saya ingin izin tidak masuk kerja.\nMateri rapat sore sudah saya lampirkan lewat email. Mohon dicek.\nMohon maaf atas ketidaknyamanannya.",
+    "vocab": [
+      {
+        "word": "課長",
+        "reading": "かちょう",
+        "meaning": "kepala bagian",
+        "meaning_en": "section chief"
+      },
+      {
+        "word": "添付",
+        "reading": "てんぷ",
+        "meaning": "lampiran",
+        "meaning_en": "attachment"
+      },
+      {
+        "word": "迷惑",
+        "reading": "めいわく",
+        "meaning": "gangguan/ketidaknyamanan",
+        "meaning_en": "trouble, inconvenience"
+      }
+    ],
+    "questions": [
+      {
+        "question": "この 人{ひと}は どうして 休{やす}みますか。",
+        "choices": [
+          "旅行{りょこう}に 行{い}くから",
+          "熱{ねつ}が 高{たか}くて 体{からだ}の 調子{ちょうし}が 悪{わる}いから",
+          "会議{かいぎ}が ないから"
+        ],
+        "answer": 1,
+        "explanation": "「今朝から熱が高く、体の調子が悪いため」と書いてあります。"
+      },
+      {
+        "question": "会議{かいぎ}の 資料{しりょう}は どう しましたか。",
+        "choices": [
+          "まだ 準備{じゅんび}して いない",
+          "メールで 送{おく}った",
+          "だれかに わたした"
+        ],
+        "answer": 1,
+        "explanation": "「メールで添付してあります」と書いてあります。"
+      },
+      {
+        "question": "この 人{ひと}は 何{なに}で 会議{かいぎ}の 資料{しりょう}を 送{おく}りましたか。",
+        "choices": [
+          "直接{ちょくせつ} 渡{わた}した",
+          "メールで 添付{てんぷ}した",
+          "電話{でんわ}で 伝{つた}えた"
+        ],
+        "answer": 1,
+        "explanation": "「メールで添付してあります」と書いてあります。"
+      }
+    ],
+    "difficulty": "sedang",
+    "theme": "shigoto",
+    "translation_en": "Section Chief Tanaka,\nThank you for always helping me. I have had a high fever since this morning and don't feel well, so I would like to take the day off today.\nI have attached the materials for the afternoon meeting to this email. Please check them.\nI apologize for the inconvenience."
+  },
+  {
+    "id": "N4_S03",
+    "title": "地域{ちいき}の お祭{まつ}り",
+    "text": "先週{せんしゅう}の 土曜日{どようび}、私{わたし}が 住{す}んで いる 町{まち}で お祭{まつ}りが ありました。\n町{まち}の 人{ひと}たちが 何{なん}か月{げつ}も 前{まえ}から 準備{じゅんび}を して いたそうで、\n夜店{よみせ}が たくさん 出{で}て、たいこの 音{おと}が 町中{まちじゅう}に 響{ひび}いて いました。\n私{わたし}も ゆかたを 着{き}て、友達{ともだち}と いっしょに お祭{まつ}りを 楽{たの}しみました。\nたこ焼{や}きや りんごあめを 食{た}べながら、花火{はなび}を 見{み}る のは、とても すてきな 経験{けいけん}でした。\n日本{にほん}の お祭{まつ}りは、地域{ちいき}の 人{ひと}たちが 集{あつ}まる いい 機会{きかい}だと 思{おも}いました。",
+    "translation": "Sabtu minggu lalu, ada festival di kota tempat saya tinggal.\nKatanya warga kota sudah mempersiapkannya sejak berbulan-bulan sebelumnya, banyak warung malam yang berjualan, dan suara taiko bergema di seluruh kota.\nSaya juga memakai yukata, dan menikmati festival bersama teman.\nMakan takoyaki dan permen apel sambil melihat kembang api adalah pengalaman yang sangat indah.\nSaya berpikir festival Jepang adalah kesempatan bagus bagi warga daerah untuk berkumpul.",
+    "vocab": [
+      {
+        "word": "夜店",
+        "reading": "よみせ",
+        "meaning": "warung/kios malam",
+        "meaning_en": "night stall"
+      },
+      {
+        "word": "響く",
+        "reading": "ひびく",
+        "meaning": "bergema",
+        "meaning_en": "to echo, to resound"
+      },
+      {
+        "word": "機会",
+        "reading": "きかい",
+        "meaning": "kesempatan",
+        "meaning_en": "opportunity, chance"
+      }
+    ],
+    "questions": [
+      {
+        "question": "お祭{まつ}りの 準備{じゅんび}は いつから して いましたか。",
+        "choices": [
+          "1しゅうかんまえ",
+          "何{なん}か月{げつ}も まえ",
+          "当日{とうじつ}"
+        ],
+        "answer": 1,
+        "explanation": "「何か月も前から準備をしていたそうで」と書いてあります。"
+      },
+      {
+        "question": "この 人{ひと}は お祭{まつ}りで 何{なに}を 着{き}ましたか。",
+        "choices": [
+          "ふだんの 服{ふく}",
+          "ゆかた",
+          "スーツ"
+        ],
+        "answer": 1,
+        "explanation": "「私もゆかたを着て」と書いてあります。"
+      },
+      {
+        "question": "この 人{ひと}は お祭{まつ}りを どう 思{おも}いましたか。",
+        "choices": [
+          "つまらなかった",
+          "地域{ちいき}の 人{ひと}が 集{あつ}まる いい 機会{きかい}だ",
+          "うるさかった"
+        ],
+        "answer": 1,
+        "explanation": "「地域の人たちが集まるいい機会だと思いました」と書いてあります。"
+      },
+      {
+        "question": "お祭{まつ}りで たいこの 音{おと}は どうでしたか。",
+        "choices": [
+          "ぜんぜん 聞{き}こえなかった",
+          "町中{まちじゅう}に 響{ひび}いて いた",
+          "小{ちい}さくて 聞{き}こえにくかった"
+        ],
+        "answer": 1,
+        "explanation": "「たいこの音が町中に響いていました」と書いてあります。"
+      },
+      {
+        "question": "この 人{ひと}は お祭{まつ}りで 何{なに}を 食{た}べましたか。",
+        "choices": [
+          "すしと てんぷら",
+          "たこ焼{や}きと りんごあめ",
+          "ラーメンと ぎょうざ"
+        ],
+        "answer": 1,
+        "explanation": "「たこ焼きやりんごあめを食べながら」と書いてあります。"
+      }
+    ],
+    "difficulty": "sulit",
+    "theme": "ryokou",
+    "translation_en": "Last Saturday, there was a festival in the town where I live.\nI heard that the townspeople had been preparing for it for months. Many night stalls were selling food, and the sound of taiko drums echoed through the whole town.\nI also wore a yukata and enjoyed the festival with my friends.\nEating takoyaki and candied apples while watching the fireworks was a wonderful experience.\nI think Japanese festivals are a great chance for local residents to come together."
+  },
+  {
+    "id": "N4_S04",
+    "title": "日本語{にほんご}能力{のうりょく}試験{しけん}を 受{う}けた",
+    "text": "先月{せんげつ}、日本語{にほんご}能力{のうりょく}試験{しけん}の N4を 受{う}けました。\n半年{はんとし}かけて 毎日{まいにち} 勉強{べんきょう}して きたので、試験{しけん}の 前{まえ}は とても 緊張{きんちょう}しました。\n試験{しけん}は 文字{もじ}・語彙{ごい}、文法{ぶんぽう}・読解{どっかい}、聴解{ちょうかい}の 三{さん}つの 部分{ぶぶん}に 分{わ}かれて いて、\n特{とく}に 聴解{ちょうかい}が 難{むずか}しく、何度{なんど}も 聞{き}き直{なお}したく なりました。\n結果{けっか}は 来月{らいげつ}に 分{わ}かりますが、自分{じぶん}なりに 頑張{がんば}ったので、\n結果{けっか}が どうでも、後悔{こうかい}は して いません。",
+    "translation": "Bulan lalu, saya mengikuti ujian JLPT N4.\nKarena sudah belajar setiap hari selama setengah tahun, sebelum ujian saya sangat gugup.\nUjiannya terbagi menjadi 3 bagian: kosakata-huruf, tata bahasa-membaca, dan mendengarkan, terutama bagian mendengarkan yang sulit, saya ingin mendengarkannya berkali-kali lagi.\nHasilnya akan diketahui bulan depan, tapi karena saya sudah berusaha semampu saya, apapun hasilnya, saya tidak menyesal.",
+    "vocab": [
+      {
+        "word": "緊張",
+        "reading": "きんちょう",
+        "meaning": "gugup/tegang",
+        "meaning_en": "nervous, tense"
+      },
+      {
+        "word": "聴解",
+        "reading": "ちょうかい",
+        "meaning": "mendengarkan (bagian ujian)",
+        "meaning_en": "listening (exam section)"
+      },
+      {
+        "word": "後悔",
+        "reading": "こうかい",
+        "meaning": "penyesalan",
+        "meaning_en": "regret"
+      }
+    ],
+    "questions": [
+      {
+        "question": "試験{しけん}の まえ、どんな 気持{きも}ちでしたか。",
+        "choices": [
+          "リラックス して いた",
+          "とても 緊張{きんちょう}した",
+          "ぜんぜん 心配{しんぱい}しなかった"
+        ],
+        "answer": 1,
+        "explanation": "「試験の前はとても緊張しました」と書いてあります。"
+      },
+      {
+        "question": "どの 部分{ぶぶん}が 特{とく}に 難{むずか}しかったですか。",
+        "choices": [
+          "文字{もじ}・語彙{ごい}",
+          "文法{ぶんぽう}・読解{どっかい}",
+          "聴解{ちょうかい}"
+        ],
+        "answer": 2,
+        "explanation": "「特に聴解が難しく」と書いてあります。"
+      },
+      {
+        "question": "この 人{ひと}は 結果{けっか}に ついて どう 思{おも}って いますか。",
+        "choices": [
+          "結果{けっか}が どうでも 後悔{こうかい}して いない",
+          "とても 心配{しんぱい}して いる",
+          "もう どうでも いい"
+        ],
+        "answer": 0,
+        "explanation": "「結果がどうでも、後悔はしていません」と書いてあります。"
+      },
+      {
+        "question": "この 人{ひと}は どのぐらい 勉強{べんきょう}して きましたか。",
+        "choices": [
+          "1か月{げつ}",
+          "半年{はんとし}",
+          "1年{ねん}"
+        ],
+        "answer": 1,
+        "explanation": "「半年かけて毎日勉強してきた」と書いてあります。"
+      },
+      {
+        "question": "試験{しけん}は いくつの 部分{ぶぶん}に 分{わ}かれて いますか。",
+        "choices": [
+          "2つ",
+          "3つ",
+          "4つ"
+        ],
+        "answer": 1,
+        "explanation": "「文字・語彙、文法・読解、聴解の三つの部分に分かれていて」と書いてあります。"
+      }
+    ],
+    "difficulty": "sulit",
+    "theme": "shigoto",
+    "translation_en": "Last month, I took the JLPT N4 exam.\nI had studied every day for half a year, but I was very nervous before the exam.\nThe exam is divided into 3 parts: vocabulary and characters, grammar and reading, and listening. The listening part was especially hard, and I wish I could listen to it many more times.\nI will find out the result next month, but since I did my best, I won't regret it whatever the result is."
+  }
+]

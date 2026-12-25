@@ -1,0 +1,911 @@
+[
+  {
+    "id": "N1_01",
+    "title": "情報{じょうほう}社会{しゃかい}における プライバシー",
+    "text": "インターネットが 生活{せいかつ}の あらゆる 場面{ばめん}に 浸透{しんとう}した 現代{げんだい}に おいて、\n個人{こじん}の プライバシーを どこまで 守{まも}る べきかという 議論{ぎろん}が、かつて ないほど\n重要性{じゅうようせい}を 増{ま}している。企業{きぎょう}は 消費者{しょうひしゃ}の 行動{こうどう}データを\n収集{しゅうしゅう}し、より 精緻{せいち}な マーケティングを 行{おこな}う ことで 利益{りえき}を 上{あ}げる 一方{いっぽう}、\n当{とう}の 消費者{しょうひしゃ}は 自{みずか}らの 情報{じょうほう}が どのように 利用{りよう}されて いるかを\n十分{じゅうぶん}に 把握{はあく}できて いない ケースが 大半{たいはん}を 占{し}める。\n利便性{りべんせい}の 追求{ついきゅう}と プライバシーの 保護{ほご}は、しばしば 二律背反{にりつはいはん}の\n関係{かんけい}に 陥{おちい}りがちである。この 難題{なんだい}に 対{たい}し、単{たん}に 法規制{ほうきせい}を\n強化{きょうか}する だけでは 不十分{ふじゅうぶん}であり、企業{きぎょう}倫理{りんり}の 確立{かくりつ}と、\n利用者{りようしゃ}自身{じしん}の リテラシー向上{こうじょう}が、両輪{りょうりん}として 求{もと}められて いよう。",
+    "translation": "Di era modern di mana internet telah meresap ke setiap aspek kehidupan, perdebatan tentang sejauh mana privasi pribadi harus dilindungi menjadi semakin penting seperti tidak pernah sebelumnya.\nPerusahaan mengumpulkan data perilaku konsumen dan meningkatkan keuntungan melalui pemasaran yang lebih presisi, sementara di sisi lain, sebagian besar konsumen sendiri tidak sepenuhnya memahami bagaimana informasi mereka digunakan.\nMengejar kenyamanan dan melindungi privasi seringkali cenderung jatuh ke dalam hubungan yang saling bertentangan (dilema).\nUntuk masalah rumit ini, sekadar memperkuat regulasi hukum saja tidaklah cukup; membangun etika perusahaan dan meningkatkan literasi pengguna itu sendiri, keduanya sama-sama dibutuhkan sebagai dua roda yang berjalan bersama.",
+    "vocab": [
+      {
+        "word": "浸透",
+        "reading": "しんとう",
+        "meaning": "peresapan/penetrasi",
+        "meaning_en": "permeation, penetration"
+      },
+      {
+        "word": "二律背反",
+        "reading": "にりつはいはん",
+        "meaning": "antinomi/dilema yang saling bertentangan",
+        "meaning_en": "antinomy, mutually contradictory dilemma"
+      },
+      {
+        "word": "両輪",
+        "reading": "りょうりん",
+        "meaning": "dua roda (dua hal yang harus berjalan bersama)",
+        "meaning_en": "two wheels (two things that must move together)"
+      }
+    ],
+    "questions": [
+      {
+        "question": "多{おお}くの 消費者{しょうひしゃ}に 共通{きょうつう}する 状況{じょうきょう}として 述{の}べられて いるのは 何{なに}か。",
+        "choices": [
+          "自{じ}分{ぶん}の データが どう 使{つか}われて いるか 十分{じゅうぶん}に 分{わ}かって いない こと",
+          "企業{きぎょう}を 全{まった}く 信用{しんよう}して いない こと",
+          "インターネットを 使{つか}わない ように して いる こと"
+        ],
+        "answer": 0,
+        "explanation": "「自らの情報がどのように利用されているかを十分に把握できていないケースが大半を占める」と書いてあります。"
+      },
+      {
+        "question": "筆者{ひっしゃ}は プライバシー問題{もんだい}の 解決{かいけつ}に 何{なに}が 必要{ひつよう}だと 述{の}べて いるか。",
+        "choices": [
+          "法規制{ほうきせい}の 強化{きょうか}だけで 十分{じゅうぶん}だ",
+          "企業{きぎょう}倫理{りんり}の 確立{かくりつ}と 利用者{りようしゃ}の リテラシー向上{こうじょう}の 両方{りょうほう}",
+          "インターネットの 利用{りよう}を 制限{せいげん}する こと"
+        ],
+        "answer": 1,
+        "explanation": "「企業倫理の確立と、利用者自身のリテラシー向上が、両輪として求められていよう」と述べています。"
+      },
+      {
+        "question": "消費者{しょうひしゃ}の 多{おお}くが おかれて いる 状況{じょうきょう}は 何{なに}か。",
+        "choices": [
+          "自{じ}分{ぶん}の 情報{じょうほう}の 利用{りよう}のされ方{かた}を 十分{じゅうぶん}に 把握{はあく}できて いない",
+          "企業{きぎょう}を 完全{かんぜん}に 信頼{しんらい}して いる",
+          "個人{こじん}情報{じょうほう}を 全{まった}く 提供{ていきょう}して いない"
+        ],
+        "answer": 0,
+        "explanation": "「自らの情報がどのように利用されているかを十分に把握できていないケースが大半を占める」と書いてあります。"
+      }
+    ],
+    "difficulty": "sedang",
+    "theme": "shakai",
+    "translation_en": "In the modern era, when the internet has permeated every aspect of life, the debate over how far personal privacy should be protected has become more important than ever.\nCompanies collect consumer behavior data and increase profits through more precise marketing, while on the other hand, most consumers themselves do not fully understand how their information is used.\nPursuing convenience and protecting privacy often tend to fall into a mutually contradictory relationship (a dilemma).\nFor this complex problem, merely strengthening legal regulation is not enough; both building corporate ethics and improving users' own literacy are needed as two wheels moving together."
+  },
+  {
+    "id": "N1_02",
+    "title": "「間{ま}」の 美学{びがく}",
+    "text": "日本{にほん}の 伝統{でんとう}芸術{げいじゅつ}を 語{かた}る 上{うえ}で、しばしば 引{ひ}き合{あ}いに 出{だ}される\n概念{がいねん}に「間{ま}」が ある。これは 単{たん}なる 空白{くうはく}や 沈黙{ちんもく}を 指{さ}すのでは なく、\nむしろ 何{なに}も ない ことによって 意味{いみ}が 生{う}まれる、積極的{せっきょくてき}な 「余白{よはく}」だと\n捉{とら}える ことが できる。能{のう}に おける 一瞬{いっしゅん}の 静止{せいし}、あるいは 水墨画{すいぼくが}に\nおける 描{えが}かれない 部分{ぶぶん}は、いずれも 見{み}る 者{もの}の 想像力{そうぞうりょく}を 喚起{かんき}し、\n作品{さくひん}を 完成{かんせい}させる 役割{やくわり}を 担{にな}って いる。\n西洋{せいよう}の 芸術{げいじゅつ}が しばしば「埋{う}める」ことを 志向{しこう}するのに 対{たい}し、\n日本{にほん}の 美意識{びいしき}は「あえて 埋{う}めない」ことに 価値{かち}を 見出{みいだ}してきた。\nこの 対照{たいしょう}は、文化{ぶんか}の 根底{こんてい}に ある 世界{せかい}観{かん}の 違{ちが}いを、\n如実{にょじつ}に 物語{ものがた}って いる と 言{い}えよう。",
+    "translation": "Dalam membahas seni tradisional Jepang, konsep yang sering dikemukakan adalah \"ma\" (間, jeda/ruang kosong).\nIni bukan sekadar merujuk pada kekosongan atau keheningan, melainkan dapat dipahami sebagai \"ruang kosong\" yang aktif, di mana makna justru lahir dari ketiadaan sesuatu.\nBaik itu keheningan sesaat dalam pertunjukan Noh, atau bagian yang tidak digambar dalam lukisan tinta (suiboku-ga), keduanya berperan membangkitkan imajinasi penonton dan menyempurnakan karya tersebut.\nSementara seni Barat sering berorientasi untuk \"mengisi penuh\", kesadaran estetika Jepang menemukan nilai justru dalam \"sengaja tidak mengisi\".\nKontras ini bisa dikatakan menggambarkan dengan jelas perbedaan pandangan dunia yang mendasari kedua budaya tersebut.",
+    "vocab": [
+      {
+        "word": "余白",
+        "reading": "よはく",
+        "meaning": "ruang kosong/celah bermakna",
+        "meaning_en": "blank space, meaningful gap"
+      },
+      {
+        "word": "喚起する",
+        "reading": "かんきする",
+        "meaning": "membangkitkan",
+        "meaning_en": "to evoke, to arouse"
+      },
+      {
+        "word": "如実に",
+        "reading": "にょじつに",
+        "meaning": "dengan jelas/nyata sebagaimana adanya",
+        "meaning_en": "vividly, as it truly is"
+      }
+    ],
+    "questions": [
+      {
+        "question": "文章{ぶんしょう}に よると、「間{ま}」とは どのような ものか。",
+        "choices": [
+          "単{たん}なる 空白{くうはく}や 沈黙{ちんもく}",
+          "何{なに}も ない ことで 意味{いみ}が 生{う}まれる 積極的{せっきょくてき}な 余白{よはく}",
+          "作品{さくひん}の 失敗{しっぱい}した 部分{ぶぶん}"
+        ],
+        "answer": 1,
+        "explanation": "「何もないことによって意味が生まれる、積極的な『余白』だと捉えることができる」と書いてあります。"
+      },
+      {
+        "question": "西洋{せいよう}の 芸術{げいじゅつ}と 日本{にほん}の 美意識{びいしき}の 違{ちが}いは 何{なに}か。",
+        "choices": [
+          "西洋{せいよう}は 埋{う}めることを 志向{しこう}し、日本{にほん}は あえて 埋{う}めない ことに 価値{かち}を 見出{みいだ}す",
+          "西洋{せいよう}も 日本{にほん}も 同{おな}じ 考{かんが}え方{かた}を している",
+          "日本{にほん}の 芸術{げいじゅつ}の ほうが 常{つね}に 優{すぐ}れて いる"
+        ],
+        "answer": 0,
+        "explanation": "「西洋の芸術がしばしば『埋める』ことを志向するのに対し、日本の美意識は『あえて埋めない』ことに価値を見出してきた」と書いてあります。"
+      },
+      {
+        "question": "「間{ま}」は 見{み}る 者{もの}に どのような 働{はたら}きを するか。",
+        "choices": [
+          "何{なに}も 感{かん}じさせない",
+          "想像力{そうぞうりょく}を 喚起{かんき}し 作品{さくひん}を 完成{かんせい}させる",
+          "作品{さくひん}を つまらなく する"
+        ],
+        "answer": 1,
+        "explanation": "「見る者の想像力を喚起し、作品を完成させる役割を担っている」と書いてあります。"
+      }
+    ],
+    "difficulty": "sedang",
+    "theme": "ryokou",
+    "translation_en": "When discussing traditional Japanese art, a concept that is often raised is \"ma\" (間, pause / empty space).\nThis does not merely refer to emptiness or silence, but can be understood as an active \"blank space\" in which meaning is born precisely from the absence of something.\nWhether it is a moment of silence in a Noh performance or the part left undrawn in an ink painting (suiboku-ga), both serve to evoke the viewer's imagination and bring the work to completion.\nWhile Western art is often oriented toward \"filling in completely,\" the Japanese aesthetic finds value precisely in \"deliberately not filling in.\"\nThis contrast can be said to vividly show the difference in worldview underlying the two cultures."
+  },
+  {
+    "id": "N1_03",
+    "title": "AIと 創造性{そうぞうせい}",
+    "text": "近年{きんねん}、生成{せいせい}AIが 文章{ぶんしょう}や 絵画{かいが}、音楽{おんがく}までも 作{つく}り出{だ}す ように なり、\n「創造性{そうぞうせい}とは 人間{にんげん}だけの 特権{とっけん}なのか」という 問{と}いが、改{あらた}めて\n議論{ぎろん}の 的{まと}と なって いる。AIが 生{う}み出{だ}す 作品{さくひん}の 中{なか}には、\n一見{いっけん}、熟練{じゅくれん}の 職人{しょくにん}や 芸術家{げいじゅつか}の 手{て}に よる ものと 見紛{みまが}う ほど\n完成度{かんせいど}の 高{たか}い ものも 存在{そんざい}する。しかし、AIは 膨大{ぼうだい}な 既存{きそん}データを\n統計的{とうけいてき}に 処理{しょり}し、パターンを 抽出{ちゅうしゅつ}して いる に過{す}ぎず、\nそこに「意図{いと}」や「動機{どうき}」と 呼{よ}べる ものが 存在{そんざい}する わけでは ない、\nという 反論{はんろん}も 根強{ねづよ}い。真{しん}の 創造性{そうぞうせい}が 何{なに}に 由来{ゆらい}するのかを\n問{と}い直{なお}す ことは、皮肉{ひにく}にも、AIの 台頭{たいとう}に よって もたらされた\n人間{にんげん}自身{じしん}への 問{と}いかけだと も 言{い}えよう。",
+    "translation": "Belakangan ini, AI generatif mulai bisa menciptakan tulisan, lukisan, bahkan musik, sehingga pertanyaan \"apakah kreativitas hanya milik manusia?\" kembali menjadi topik perdebatan.\nDi antara karya yang dihasilkan AI, ada yang kualitasnya begitu tinggi hingga hampir bisa disalahartikan sebagai buatan pengrajin atau seniman mahir.\nNamun, argumen tandingan yang cukup kuat mengatakan bahwa AI hanyalah memproses data yang ada secara statistik dan mengekstrak pola, dan di dalamnya tidak ada yang bisa disebut \"niat\" atau \"motivasi\".\nMempertanyakan kembali dari mana sebenarnya kreativitas sejati berasal, secara ironis, bisa dikatakan sebagai pertanyaan terhadap diri manusia sendiri yang dibawa oleh kebangkitan AI.",
+    "vocab": [
+      {
+        "word": "特権",
+        "reading": "とっけん",
+        "meaning": "hak istimewa",
+        "meaning_en": "privilege, exclusive right"
+      },
+      {
+        "word": "見紛う",
+        "reading": "みまがう",
+        "meaning": "salah kira/tertukar",
+        "meaning_en": "to be mistaken for, to be confused with"
+      },
+      {
+        "word": "根強い",
+        "reading": "ねづよい",
+        "meaning": "kuat berakar/kokoh",
+        "meaning_en": "deeply rooted, persistent"
+      }
+    ],
+    "questions": [
+      {
+        "question": "AIの 創造性{そうぞうせい}に対する 反論{はんろん}の 内容{ないよう}は 何{なに}か。",
+        "choices": [
+          "AIは 人間{にんげん}より 優{すぐ}れた 芸術家{げいじゅつか}だ",
+          "AIは データを 統計的{とうけいてき}に 処理{しょり}して いる だけで、意図{いと}や 動機{どうき}は 存在{そんざい}しない",
+          "AIの 作品{さくひん}は 全{すべ}て 低{ひく}い 品質{ひんしつ}だ"
+        ],
+        "answer": 1,
+        "explanation": "「AIは…統計的に処理し、パターンを抽出しているに過ぎず、そこに『意図』や『動機』と呼べるものが存在するわけではない」と書いてあります。"
+      },
+      {
+        "question": "筆者{ひっしゃ}は AIの 台頭{たいとう}が 何{なに}を もたらしたと 述{の}べて いるか。",
+        "choices": [
+          "人間{にんげん}の 仕事{しごと}が 完全{かんぜん}に なくなる こと",
+          "真{しん}の 創造性{そうぞうせい}が 何{なに}に 由来{ゆらい}するのかという、人間{にんげん}自身{じしん}への 問{と}いかけ",
+          "芸術{げいじゅつ}が 不要{ふよう}に なる こと"
+        ],
+        "answer": 1,
+        "explanation": "「人間自身への問いかけだとも言えよう」と述べています。"
+      },
+      {
+        "question": "AIの 作品{さくひん}に ついて、どのような 記述{きじゅつ}が あるか。",
+        "choices": [
+          "すべて 低{ひく}い 完成度{かんせいど}だ",
+          "熟練{じゅくれん}の 職人{しょくにん}や 芸術家{げいじゅつか}の 作品{さくひん}と 見紛{みまが}うほど 完成度{かんせいど}が 高{たか}い ものも ある",
+          "全{すべ}て 同{おな}じ パターンだ"
+        ],
+        "answer": 1,
+        "explanation": "「一見、熟練の職人や芸術家の手によるものと見紛うほど完成度の高いものも存在する」と書いてあります。"
+      }
+    ],
+    "difficulty": "sedang",
+    "theme": "shakai",
+    "translation_en": "Recently, generative AI has begun to create writing, paintings, and even music, so the question \"is creativity exclusive to humans?\" has become a topic of debate again.\nAmong the works produced by AI, some are of such high quality that they could almost be mistaken for the work of craftspeople or skilled artists.\nHowever, there is a fairly strong counterargument that AI merely processes existing data statistically and extracts patterns, and that there is nothing in it that could be called \"intention\" or \"motivation.\"\nRe-examining where true creativity really comes from can, ironically, be called a question about human beings themselves brought by the rise of AI."
+  },
+  {
+    "id": "N1_04",
+    "title": "伝統{でんとう}と 革新{かくしん}の あいだで",
+    "text": "老舗{しにせ}企業{きぎょう}の 経営者{けいえいしゃ}に 話{はなし}を 聞{き}くと、しばしば「伝統{でんとう}を 守{まも}る ことと\n革新{かくしん}を 起{お}こす ことは 矛盾{むじゅん}しない」という 言葉{ことば}に 出{であ}う。\n一見{いっけん}すると 相反{あいはん}する ように 思{おも}える この 二{ふた}つの 姿勢{しせい}は、\n実{じつ}は 表裏一体{ひょうりいったい}の 関係{かんけい}に ある のかも しれない。すなわち、\n何{なに}を 守{まも}り、何{なに}を 変{か}える べきかを 見極{みきわ}める 力{ちから}こそが、\n老舗{しにせ}が 長年{ながねん} 生{い}き残{のこ}って きた 理由{りゆう}だと 考{かんが}えられる。\n変{か}わらない ことに こだわる あまり 時代{じだい}に 取{と}り残{のこ}される 企業{きぎょう}が ある 一方{いっぽう}で、\n変化{へんか}ばかりを 追{お}い求{もと}め、自{みずか}らの 中核{ちゅうかく}と なる 価値{かち}を 見失{みうしな}う\n企業{きぎょう}も 少{すく}なくない。両者{りょうしゃ}の バランスを 取{と}る ことこそが、\n持続{じぞく}可能{かのう}な 経営{けいえい}の 鍵{かぎ}だと 言{い}える だろう。",
+    "translation": "Jika berbicara dengan pemilik perusahaan lama (shinise), sering ditemui ungkapan \"menjaga tradisi dan melakukan inovasi tidaklah bertentangan\".\nDua sikap yang sekilas tampak bertolak belakang ini, sebenarnya mungkin memiliki hubungan dua sisi mata uang yang sama.\nDengan kata lain, kemampuan untuk membedakan apa yang harus dijaga dan apa yang harus diubah, itulah yang dianggap sebagai alasan mengapa perusahaan lama bisa bertahan lama.\nDi satu sisi ada perusahaan yang tertinggal zaman karena terlalu mempertahankan hal yang tidak berubah, di sisi lain tidak sedikit juga perusahaan yang terlalu mengejar perubahan hingga kehilangan nilai inti mereka sendiri.\nMenyeimbangkan keduanya itulah yang bisa dikatakan sebagai kunci manajemen yang berkelanjutan.",
+    "vocab": [
+      {
+        "word": "老舗",
+        "reading": "しにせ",
+        "meaning": "perusahaan/toko lama yang sudah lama berdiri",
+        "meaning_en": "long-established company or shop"
+      },
+      {
+        "word": "表裏一体",
+        "reading": "ひょうりいったい",
+        "meaning": "dua sisi dari satu keping yang sama",
+        "meaning_en": "two sides of the same coin, inseparable"
+      },
+      {
+        "word": "見極める",
+        "reading": "みきわめる",
+        "meaning": "membedakan dengan cermat/menilai secara jeli",
+        "meaning_en": "to discern carefully, to judge keenly"
+      }
+    ],
+    "questions": [
+      {
+        "question": "老舗{しにせ}企業{きぎょう}が 長{なが}く 生{い}き残{のこ}る 理由{りゆう}として 挙{あ}げられて いるのは 何{なに}か。",
+        "choices": [
+          "常{つね}に 変化{へんか}し 続{つづ}ける こと",
+          "何{なに}も 変{か}えない こと",
+          "何{なに}を 守{まも}り 何{なに}を 変{か}える べきかを 見極{みきわ}める 力{ちから}"
+        ],
+        "answer": 2,
+        "explanation": "「何を守り、何を変えるべきかを見極める力こそが…理由だと考えられる」と書いてあります。"
+      },
+      {
+        "question": "持続{じぞく}可能{かのう}な 経営{けいえい}の 鍵{かぎ}は 何{なに}だと 述{の}べられて いるか。",
+        "choices": [
+          "伝統{でんとう}を 守{まも}る ことと 革新{かくしん}の バランスを 取{と}る こと",
+          "できるだけ 早{はや}く 変化{へんか}する こと",
+          "伝統{でんとう}だけを 大切{たいせつ}に する こと"
+        ],
+        "answer": 0,
+        "explanation": "「両者のバランスを取ることこそが、持続可能な経営の鍵だと言えるだろう」と述べています。"
+      },
+      {
+        "question": "老舗{しにせ}企業{きぎょう}が 経営{けいえい}で 陥{おちい}りやすい 失敗{しっぱい}は 何{なに}か。",
+        "choices": [
+          "変{か}わらない ことに こだわりすぎて 取{と}り残{のこ}される、または 中核{ちゅうかく}の 価値{かち}を 見失{みうしな}う",
+          "経営{けいえい}者{しゃ}を 変{か}えすぎる こと",
+          "利益{りえき}を 追{お}い求{もと}めない こと"
+        ],
+        "answer": 0,
+        "explanation": "「変わらないことにこだわるあまり時代に取り残される企業がある一方で、変化ばかりを追い求め、自らの中核となる価値を見失う企業も少なくない」と書いてあります。"
+      }
+    ],
+    "difficulty": "sedang",
+    "theme": "shigoto",
+    "translation_en": "When talking with owners of long-established companies (shinise), one often encounters the expression \"preserving tradition and pursuing innovation are not contradictory.\"\nThese two attitudes, which seem opposed at first glance, may actually be two sides of the same coin.\nIn other words, the ability to discern what should be preserved and what should be changed is considered the reason why old companies can last a long time.\nOn one hand, there are companies that fall behind the times by holding too tightly to what does not change; on the other, not a few companies chase change so much that they lose their own core value.\nBalancing the two can be called the key to sustainable management."
+  },
+  {
+    "id": "N1_05",
+    "title": "言葉{ことば}が 思考{しこう}を 規定{きてい}する か",
+    "text": "「言語{げんご}が 異{こと}なれば、思考{しこう}の 仕方{しかた}も 異{こと}なる のではないか」という 仮説{かせつ}は、\n言語学{げんごがく}の 世界{せかい}で 長年{ながねん} 議論{ぎろん}されて きた テーマの 一{ひと}つである。\nたとえば、色{いろ}の 区別{くべつ}の 仕方{しかた}が 言語{げんご}に よって 異{こと}なる ことは よく 知{し}られて おり、\nある 言語{げんご}では 一{ひと}つの 単語{たんご}で 表{あらわ}される 色{いろ}が、別{べつ}の 言語{げんご}では\n複数{ふくすう}の 単語{たんご}に 分{わ}かれて いる ことも 珍{めずら}しくない。\nこの 事実{じじつ}を もって「言語{げんご}が 世界{せかい}の 認識{にんしき}を 決定{けってい}する」と\n結論{けつろん}づけるのは、いささか 早計{そうけい}であろう。近年{きんねん}の 研究{けんきゅう}では、\n言語{げんご}は 思考{しこう}を「決定{けってい}」する のでは なく、特定{とくてい}の 認識{にんしき}を\nしやすく する「傾向{けいこう}」を 与{あた}える に とどまる という 見解{けんかい}が 主流{しゅりゅう}に\nなりつつ ある。",
+    "translation": "Hipotesis bahwa \"jika bahasanya berbeda, cara berpikirnya pun mungkin berbeda\" adalah salah satu tema yang lama diperdebatkan dalam dunia linguistik.\nMisalnya, sudah diketahui secara luas bahwa cara membedakan warna berbeda-beda tergantung bahasa; ada bahasa yang mengekspresikan satu warna dengan satu kata, sementara di bahasa lain warna yang sama terbagi menjadi beberapa kata berbeda.\nMenyimpulkan dari fakta ini bahwa \"bahasa menentukan persepsi terhadap dunia\" mungkin agak terlalu terburu-buru.\nDalam penelitian belakangan ini, pandangan yang mulai menjadi arus utama adalah bahwa bahasa bukan \"menentukan\" pemikiran, melainkan hanya memberikan \"kecenderungan\" yang memudahkan persepsi tertentu.",
+    "vocab": [
+      {
+        "word": "仮説",
+        "reading": "かせつ",
+        "meaning": "hipotesis",
+        "meaning_en": "hypothesis"
+      },
+      {
+        "word": "早計",
+        "reading": "そうけい",
+        "meaning": "terburu-buru (dalam mengambil kesimpulan)",
+        "meaning_en": "hasty (in drawing conclusions)"
+      },
+      {
+        "word": "見解",
+        "reading": "けんかい",
+        "meaning": "pandangan/opini",
+        "meaning_en": "view, opinion"
+      }
+    ],
+    "questions": [
+      {
+        "question": "色{いろ}の 例{れい}は 何{なに}を 説明{せつめい}する ために 挙{あ}げられて いるか。",
+        "choices": [
+          "言語{げんご}によって 色{いろ}の 区別{くべつ}の 仕方{しかた}が 異{こと}なる こと",
+          "すべての 言語{げんご}は 同{おな}じ 色{いろ}の 数{かず}を 持{も}つ こと",
+          "色{いろ}は 言語{げんご}と 関係{かんけい}が ない こと"
+        ],
+        "answer": 0,
+        "explanation": "「色の区別の仕方が言語によって異なることはよく知られており」と書いてあります。"
+      },
+      {
+        "question": "近年{きんねん}の 研究{けんきゅう}で 主流{しゅりゅう}に なりつつ ある 見解{けんかい}は 何{なに}か。",
+        "choices": [
+          "言語{げんご}が 思考{しこう}を 完全{かんぜん}に 決定{けってい}する",
+          "言語{げんご}は 特定{とくてい}の 認識{にんしき}を しやすく する 傾向{けいこう}を 与{あた}える に とどまる",
+          "言語{げんご}と 思考{しこう}には 全{まった}く 関係{かんけい}が ない"
+        ],
+        "answer": 1,
+        "explanation": "「言語は思考を『決定』するのではなく…『傾向』を与えるにとどまるという見解が主流になりつつある」と書いてあります。"
+      },
+      {
+        "question": "近年{きんねん}の 研究{けんきゅう}以前{いぜん}に あった 結論{けつろん}は 何{なに}だったか。",
+        "choices": [
+          "言語{げんご}は 思考{しこう}に 全{まった}く 影響{えいきょう}しない",
+          "言語{げんご}が 世界{せかい}の 認識{にんしき}を 決定{けってい}する",
+          "全{すべ}ての 言語{げんご}は 同{おな}じだ"
+        ],
+        "answer": 1,
+        "explanation": "「言語が世界の認識を決定する」と結論づけるのはいささか早計であろう、という文脈から分かります。"
+      }
+    ],
+    "difficulty": "sedang",
+    "theme": "ryokou",
+    "translation_en": "The hypothesis that \"if the language is different, the way of thinking may also be different\" is one of the themes long debated in linguistics.\nFor example, it is widely known that the way colors are distinguished differs depending on the language; some languages express one color with a single word, while in other languages the same color is divided into several different words.\nConcluding from this fact that \"language determines the perception of the world\" may be somewhat premature.\nIn recent research, the view that is becoming mainstream is that language does not \"determine\" thought, but merely gives a \"tendency\" that makes certain perceptions easier."
+  },
+  {
+    "id": "N1_M01",
+    "title": "多数決{たすうけつ}の 限界{げんかい}",
+    "text": "民主{みんしゅ}主義{しゅぎ}社会{しゃかい}に おいて、多数決{たすうけつ}は 意思{いし}決定{けってい}の 基本{きほん}的{てき}な\n手段{しゅだん}と されて きた。しかし、多数派{たすうは}の 意見{いけん}が 常{つね}に 正{ただ}しいとは 限{かぎ}らず、\n少数派{しょうすうは}の 権利{けんり}が 軽視{けいし}される 危険性{きけんせい}も 内包{ないほう}して いる ことを\n忘{わす}れては ならない。",
+    "translation": "Dalam masyarakat demokratis, voting mayoritas telah dianggap sebagai cara dasar pengambilan keputusan.\nNamun, pendapat mayoritas tidak selalu benar, dan tidak boleh dilupakan bahwa ada juga bahaya tersembunyi berupa hak kelompok minoritas yang dianggap remeh.",
+    "vocab": [
+      {
+        "word": "多数決",
+        "reading": "たすうけつ",
+        "meaning": "voting mayoritas",
+        "meaning_en": "majority voting"
+      },
+      {
+        "word": "内包する",
+        "reading": "ないほうする",
+        "meaning": "mengandung/tersimpan di dalamnya",
+        "meaning_en": "to contain, to hold within"
+      }
+    ],
+    "questions": [
+      {
+        "question": "筆者{ひっしゃ}が 指摘{してき}する 多数決{たすうけつ}の 問題点{もんだいてん}は 何{なに}か。",
+        "choices": [
+          "時間{じかん}が かかる こと",
+          "少数派{しょうすうは}の 権利{けんり}が 軽視{けいし}される 危険性{きけんせい}",
+          "結果{けっか}が 分{わ}かりにくい こと"
+        ],
+        "answer": 1,
+        "explanation": "「少数派の権利が軽視される危険性も内包していることを忘れてはならない」と述べています。"
+      },
+      {
+        "question": "多数決{たすうけつ}に ついて 筆者{ひっしゃ}は 何{なに}を 忘{わす}れては ならないと 述{の}べて いるか。",
+        "choices": [
+          "少数派{しょうすうは}の 権利{けんり}が 軽視{けいし}される 危険性{きけんせい}",
+          "多数派{たすうは}の 意見{いけん}は いつも 正{ただ}しい こと",
+          "多数決{たすうけつ}は 完璧{かんぺき}な 制度{せいど}だ という こと"
+        ],
+        "answer": 0,
+        "explanation": "「少数派の権利が軽視される危険性も内包していることを忘れてはならない」と述べています。"
+      }
+    ],
+    "difficulty": "mudah",
+    "theme": "shakai",
+    "translation_en": "In a democratic society, majority voting has been regarded as the basic method of decision-making.\nHowever, the majority opinion is not always correct, and it must not be forgotten that there is also a hidden danger of the rights of minority groups being taken lightly."
+  },
+  {
+    "id": "N1_M02",
+    "title": "翻訳{ほんやく}という 営{いとな}み",
+    "text": "翻訳{ほんやく}とは、単{たん}に 単語{たんご}を 置{お}き換{か}える 作業{さぎょう}では ない。\n原文{げんぶん}の 背後{はいご}に ある 文化{ぶんか}的{てき}文脈{ぶんみゃく}を 理解{りかい}し、それを\n訳文{やくぶん}の 読者{どくしゃ}に 伝{つた}わる 形{かたち}で 再構築{さいこうちく}する、極{きわ}めて\n創造{そうぞう}的{てき}な 営{いとな}みだと 言{い}える。",
+    "translation": "Menerjemahkan bukan sekadar pekerjaan mengganti kata dengan kata lain.\nItu adalah kegiatan yang sangat kreatif, yaitu memahami konteks budaya di balik teks asli, dan merekonstruksinya dalam bentuk yang bisa tersampaikan kepada pembaca terjemahan.",
+    "vocab": [
+      {
+        "word": "文脈",
+        "reading": "ぶんみゃく",
+        "meaning": "konteks",
+        "meaning_en": "context"
+      },
+      {
+        "word": "営み",
+        "reading": "いとなみ",
+        "meaning": "kegiatan/aktivitas (bermakna dalam)",
+        "meaning_en": "activity, undertaking (with deeper meaning)"
+      }
+    ],
+    "questions": [
+      {
+        "question": "筆者{ひっしゃ}に よると、翻訳{ほんやく}とは どのような 作業{さぎょう}か。",
+        "choices": [
+          "単語{たんご}を 機械的{きかいてき}に 置{お}き換{か}える 作業{さぎょう}",
+          "文化{ぶんか}的{てき}文脈{ぶんみゃく}を 理解{りかい}し 再構築{さいこうちく}する 創造{そうぞう}的{てき}な 営{いとな}み",
+          "原文{げんぶん}を そのまま コピーする 作業{さぎょう}"
+        ],
+        "answer": 1,
+        "explanation": "「文化的文脈を理解し…再構築する、極めて創造的な営みだと言える」と述べています。"
+      },
+      {
+        "question": "筆者{ひっしゃ}に よると、翻訳{ほんやく}に 求{もと}められる ものは 何{なに}か。",
+        "choices": [
+          "単語{たんご}を 一{いち}対{たい}一{いち}で 置{お}き換{か}える こと",
+          "文化{ぶんか}的{てき}文脈{ぶんみゃく}を 理解{りかい}し 再構築{さいこうちく}する こと",
+          "できるだけ 早{はや}く 訳{やく}す こと"
+        ],
+        "answer": 1,
+        "explanation": "「原文の背後にある文化的文脈を理解し…再構築する」と書いてあります。"
+      }
+    ],
+    "difficulty": "mudah",
+    "theme": "ryokou",
+    "translation_en": "Translation is not merely the work of replacing one word with another.\nIt is a highly creative activity: understanding the cultural context behind the original text and reconstructing it in a form that can reach the readers of the translation."
+  },
+  {
+    "id": "N1_S01",
+    "title": "記憶{きおく}と 忘却{ぼうきゃく}の 意味{いみ}",
+    "text": "人間{にんげん}の 脳{のう}は、経験{けいけん}した ことの すべてを 記憶{きおく}して おく わけでは ない。\nむしろ、大半{たいはん}の 情報{じょうほう}は 時間{じかん}の 経過{けいか}と ともに 忘{わす}れ去{さ}られる。\n一見{いっけん}すると、忘却{ぼうきゃく}は 記憶{きおく}の 欠陥{けっかん}や 失敗{しっぱい}の ように 思{おも}われがちだが、\n近年{きんねん}の 脳{のう}科学{かがく}の 研究{けんきゅう}に よれば、忘却{ぼうきゃく}には 積極的{せっきょくてき}な\n意義{いぎ}が ある ことが 明{あき}らかに なりつつ ある。すなわち、不必要{ふひつよう}な 情報{じょうほう}を\n取捨{しゅしゃ}選択{せんたく}し、重要{じゅうよう}な 記憶{きおく}を より 際立{きわだ}たせる ために、\n脳{のう}は 意図的{いとてき}に 忘{わす}れる という 機能{きのう}を 備{そな}えて いるのだ。\nこの 視点{してん}に 立{た}てば、忘{わす}れっぽさを 単純{たんじゅん}に 否定{ひてい}的{てき}に\n捉{とら}える ことは、必{かなら}ずしも 適切{てきせつ}では ないのかも しれない。\nむしろ、何{なに}を 覚{おぼ}えて おき、何{なに}を 手放{てばな}すかを 選{えら}び取{と}る プロセス こそが、\n人間{にんげん}らしい 知性{ちせい}の 本質{ほんしつ}だと 言{い}える のではないだろうか。",
+    "translation": "Otak manusia tidak menyimpan seluruh pengalamannya dalam ingatan.\nJustru, sebagian besar informasi terlupakan seiring berjalannya waktu.\nSekilas, lupa cenderung dianggap sebagai cacat atau kegagalan ingatan, tapi menurut penelitian ilmu saraf belakangan ini, mulai terungkap bahwa melupakan memiliki makna yang aktif.\nDengan kata lain, otak memiliki fungsi untuk sengaja melupakan sesuatu, demi memilah informasi yang tidak perlu dan membuat ingatan yang penting lebih menonjol.\nJika berdiri dari sudut pandang ini, menganggap sifat pelupa secara sederhana sebagai hal negatif mungkin tidak selalu tepat.\nJustru, proses memilih apa yang harus diingat dan apa yang harus dilepaskan itulah yang bisa dikatakan sebagai esensi kecerdasan yang manusiawi.",
+    "vocab": [
+      {
+        "word": "忘却",
+        "reading": "ぼうきゃく",
+        "meaning": "kelupaan",
+        "meaning_en": "forgetting, oblivion"
+      },
+      {
+        "word": "取捨選択",
+        "reading": "しゅしゃせんたく",
+        "meaning": "memilah dan memilih",
+        "meaning_en": "sorting and choosing, selection"
+      },
+      {
+        "word": "際立たせる",
+        "reading": "きわだたせる",
+        "meaning": "membuat menonjol",
+        "meaning_en": "to make stand out"
+      }
+    ],
+    "questions": [
+      {
+        "question": "忘却{ぼうきゃく}は 一見{いっけん} どのように 思{おも}われがちか。",
+        "choices": [
+          "記憶{きおく}の 欠陥{けっかん}や 失敗{しっぱい}の よう",
+          "脳{のう}の 最{もっと}も 重要{じゅうよう}な 機能{きのう}",
+          "誰{だれ}にでも 役{やく}に 立{た}つ もの"
+        ],
+        "answer": 0,
+        "explanation": "「一見すると、忘却は記憶の欠陥や失敗のように思われがちだが」と書いてあります。"
+      },
+      {
+        "question": "脳{のう}科学{かがく}の 研究{けんきゅう}に よれば、忘却{ぼうきゃく}には どんな 意義{いぎ}が あるか。",
+        "choices": [
+          "何{なに}の 意味{いみ}も ない",
+          "不必要{ふひつよう}な 情報{じょうほう}を 取捨{しゅしゃ}選択{せんたく}し、重要{じゅうよう}な 記憶{きおく}を 際立{きわだ}たせる",
+          "記憶力{きおくりょく}を 悪化{あっか}させる だけ"
+        ],
+        "answer": 1,
+        "explanation": "「不必要な情報を取捨選択し、重要な記憶をより際立たせるために…忘れるという機能を備えている」と書いてあります。"
+      },
+      {
+        "question": "筆者{ひっしゃ}は 人間{にんげん}らしい 知性{ちせい}の 本質{ほんしつ}を 何{なに}だと 考{かんが}えて いるか。",
+        "choices": [
+          "すべてを 記憶{きおく}する 能力{のうりょく}",
+          "何{なに}を 覚{おぼ}え、何{なに}を 手放{てばな}すかを 選{えら}び取{と}る プロセス",
+          "忘{わす}れない ように 努力{どりょく}する こと"
+        ],
+        "answer": 1,
+        "explanation": "「何を覚えておき、何を手放すかを選び取るプロセスこそが、人間らしい知性の本質だと言えるのではないだろうか」と述べています。"
+      },
+      {
+        "question": "近年{きんねん}の 脳{のう}科学{かがく}研究{けんきゅう}が 明{あき}らかに した ことは 何{なに}か。",
+        "choices": [
+          "忘却{ぼうきゃく}は 単{たん}なる 失敗{しっぱい}だ",
+          "忘却{ぼうきゃく}には 積極的{せっきょくてき}な 意義{いぎ}が ある",
+          "人間{にんげん}は 何{なに}も 忘{わす}れない"
+        ],
+        "answer": 1,
+        "explanation": "「忘却には積極的な意義があることが明らかになりつつある」と書いてあります。"
+      },
+      {
+        "question": "脳{のう}が 意図{いと}的{てき}に 忘{わす}れる 機能{きのう}を 持{も}つ 目的{もくてき}は 何{なに}か。",
+        "choices": [
+          "エネルギーを 節約{せつやく}する ため",
+          "不必要{ふひつよう}な 情報{じょうほう}を 取捨{しゅしゃ}選択{せんたく}し 重要{じゅうよう}な 記憶{きおく}を 際立{きわだ}たせる ため",
+          "頭{あたま}を 悪{わる}く する ため"
+        ],
+        "answer": 1,
+        "explanation": "「不必要な情報を取捨選択し、重要な記憶をより際立たせるために」と書いてあります。"
+      }
+    ],
+    "difficulty": "sulit",
+    "theme": "kenkou",
+    "translation_en": "The human brain does not store all of its experiences in memory.\nOn the contrary, most information is forgotten as time passes.\nAt first glance, forgetting tends to be regarded as a defect or a failure of memory, but according to recent neuroscience research, it is becoming clear that forgetting has an active meaning.\nIn other words, the brain has a function of deliberately forgetting things, in order to sort out unnecessary information and make important memories stand out.\nFrom this point of view, simply regarding forgetfulness as negative may not always be appropriate.\nRather, the process of choosing what to remember and what to let go can be called the essence of human intelligence."
+  },
+  {
+    "id": "N1_S02",
+    "title": "都市{とし}の 匿名性{とくめいせい}が もたらす もの",
+    "text": "地方{ちほう}から 都市{とし}へ 移{うつ}り住{す}んだ 人{ひと}々{びと}が しばしば 口{くち}に する 感想{かんそう}に、\n「誰{だれ}も 自分{じぶん}を 知{し}らない ことの 気楽{きらく}さ」が ある。地方{ちほう}の 共同体{きょうどうたい}では、\n互{たが}いを よく 知{し}る 分{ぶん}、干渉{かんしょう}や 監視{かんし}の 目{め}も 強{つよ}く なりがちだが、\n都市{とし}の 匿名性{とくめいせい}は、そうした 束縛{そくばく}から 個人{こじん}を 解放{かいほう}する 側面{そくめん}を 持{も}つ。\nしかし、この 匿名性{とくめいせい}は 諸刃{もろは}の 剣{つるぎ}でも ある。誰{だれ}からも 見{み}られて いない\nという 感覚{かんかく}は、時{とき}に 他者{たしゃ}への 無関心{むかんしん}や、孤立{こりつ}感{かん}の 深刻{しんこく}化{か}を\n招{まね}きかねない。実際{じっさい}、都市{とし}部{ぶ}に おける 孤独死{こどくし}の 増加{ぞうか}は、\nこの 問題{もんだい}の 一{ひと}つの 表{あらわ}れと 見{み}る ことが できよう。\n自由{じゆう}と 孤立{こりつ}は 表裏一体{ひょうりいったい}の 関係{かんけい}に あり、都市{とし}という 空間{くうかん}が\n人間{にんげん}に 与{あた}える この 二面性{にめんせい}を、私{わたし}たちは 改{あらた}めて 見{み}つめ直{なお}す\n必要{ひつよう}が あるのでは ないだろうか。",
+    "translation": "Kesan yang sering diungkapkan orang-orang yang pindah dari daerah ke kota adalah \"kenyamanan karena tidak ada yang mengenal diri sendiri\".\nDi komunitas daerah, karena saling mengenal dengan baik, campur tangan dan pengawasan cenderung menjadi kuat, tetapi anonimitas kota memiliki sisi yang membebaskan individu dari belenggu semacam itu.\nNamun, anonimitas ini juga merupakan pedang bermata dua. Perasaan bahwa \"tidak ada yang melihat\" terkadang bisa memicu ketidakpedulian terhadap orang lain, atau memperparah rasa kesepian.\nFaktanya, meningkatnya kematian dalam kesendirian (kodokushi) di area perkotaan bisa dilihat sebagai salah satu wujud masalah ini.\nKebebasan dan kesendirian adalah hubungan dua sisi mata uang yang sama, dan mungkin kita perlu kembali menatap dua sisi ini yang diberikan ruang kota kepada manusia.",
+    "vocab": [
+      {
+        "word": "匿名性",
+        "reading": "とくめいせい",
+        "meaning": "anonimitas",
+        "meaning_en": "anonymity"
+      },
+      {
+        "word": "諸刃の剣",
+        "reading": "もろはのつるぎ",
+        "meaning": "pedang bermata dua",
+        "meaning_en": "double-edged sword"
+      },
+      {
+        "word": "孤独死",
+        "reading": "こどくし",
+        "meaning": "meninggal dalam kesendirian",
+        "meaning_en": "lonely death (dying alone)"
+      }
+    ],
+    "questions": [
+      {
+        "question": "都市{とし}の 匿名性{とくめいせい}の 良{よ}い 面{めん}として 述{の}べられて いるのは 何{なに}か。",
+        "choices": [
+          "地方{ちほう}の 共同体{きょうどうたい}の 干渉{かんしょう}や 監視{かんし}から 個人{こじん}を 解放{かいほう}する こと",
+          "犯罪{はんざい}が 減{へ}る こと",
+          "友達{ともだち}が 増{ふ}える こと"
+        ],
+        "answer": 0,
+        "explanation": "「都市の匿名性は、そうした束縛から個人を解放する側面を持つ」と書いてあります。"
+      },
+      {
+        "question": "都市{とし}の 匿名性{とくめいせい}が「諸刃{もろは}の 剣{つるぎ}」と 言{い}われる のは なぜか。",
+        "choices": [
+          "費用{ひよう}が 高{たか}いから",
+          "自由{じゆう}を 与{あた}える 一方{いっぽう}で、無関心{むかんしん}や 孤立{こりつ}感{かん}を 招{まね}く 可能性{かのうせい}が あるから",
+          "都市{とし}には 人{ひと}が 多{おお}すぎるから"
+        ],
+        "answer": 1,
+        "explanation": "「誰からも見られていないという感覚は、時に他者への無関心や、孤立感の深刻化を招きかねない」と書いてあります。"
+      },
+      {
+        "question": "筆者{ひっしゃ}が この 文章{ぶんしょう}で 訴{うった}えて いる ことは 何{なに}か。",
+        "choices": [
+          "都市{とし}に 住{す}む べきではない",
+          "都市{とし}が 与{あた}える 自由{じゆう}と 孤立{こりつ}の 二面性{にめんせい}を 見{み}つめ直{なお}す 必要{ひつよう}が ある",
+          "地方{ちほう}の 共同体{きょうどうたい}は 完全{かんぜん}に 不要{ふよう}だ"
+        ],
+        "answer": 1,
+        "explanation": "「都市という空間が人間に与えるこの二面性を、私たちは改めて見つめ直す必要があるのではないだろうか」と述べています。"
+      },
+      {
+        "question": "地方{ちほう}の 共同体{きょうどうたい}に おける 生活{せいかつ}の 特徴{とくちょう}は 何{なに}か。",
+        "choices": [
+          "誰{だれ}も お互{たが}いを 知{し}らない",
+          "干渉{かんしょう}や 監視{かんし}の 目{め}が 強{つよ}く なりがち",
+          "自由{じゆう}で 気楽{きらく}"
+        ],
+        "answer": 1,
+        "explanation": "「互いをよく知る分、干渉や監視の目も強くなりがちだが」と書いてあります。"
+      },
+      {
+        "question": "都市{とし}部{ぶ}の 孤独死{こどくし}の 増加{ぞうか}は 何{なに}の 表{あらわ}れと 見{み}られて いるか。",
+        "choices": [
+          "経済{けいざい}的{てき}な 問題{もんだい}",
+          "匿名性{とくめいせい}が もたらす 無関心{むかんしん}や 孤立{こりつ}感{かん}の 問題{もんだい}",
+          "医療{いりょう}の 問題{もんだい}"
+        ],
+        "answer": 1,
+        "explanation": "「都市部における孤独死の増加は、この問題の一つの表れと見ることができよう」と書いてあります。"
+      }
+    ],
+    "difficulty": "sulit",
+    "theme": "shakai",
+    "translation_en": "An impression often expressed by people who move from the countryside to the city is \"the comfort of no one knowing who I am.\"\nIn local communities, because people know each other well, interference and surveillance tend to be strong, but the anonymity of the city has a side that frees individuals from such constraints.\nHowever, this anonymity is also a double-edged sword. The feeling that \"no one is watching\" can sometimes lead to indifference toward others or worsen loneliness.\nIn fact, the increase in lonely deaths (kodokushi) in urban areas can be seen as one form of this problem.\nFreedom and solitude are two sides of the same coin, and we may need to look again at these two faces that urban space gives to human beings."
+  },
+  {
+    "id": "N1_M03",
+    "title": "幸福{こうふく}の 定義{ていぎ}",
+    "text": "幸福{こうふく}とは 何{なに}かという 問{と}いに、普遍{ふへん}的{てき}な 答{こた}えは 存在{そんざい}しない。\n経済{けいざい}的{てき}な 豊{ゆた}かさを 幸福{こうふく}と 捉{とら}える 人{ひと}も いれば、\n人間{にんげん}関係{かんけい}の 充実{じゅうじつ}を 重視{じゅうし}する 人{ひと}も いる。",
+    "translation": "Tidak ada jawaban universal untuk pertanyaan tentang apa itu kebahagiaan.\nAda yang menganggap kemakmuran ekonomi sebagai kebahagiaan, ada pula yang lebih mengutamakan kekayaan hubungan antarmanusia.",
+    "vocab": [
+      {
+        "word": "普遍的",
+        "reading": "ふへんてき",
+        "meaning": "universal",
+        "meaning_en": "universal"
+      },
+      {
+        "word": "充実",
+        "reading": "じゅうじつ",
+        "meaning": "kepenuhan/kekayaan (batin)",
+        "meaning_en": "fulfillment, richness (inner)"
+      }
+    ],
+    "questions": [
+      {
+        "question": "幸福{こうふく}に ついて 筆者{ひっしゃ}は どう 述{の}べて いるか。",
+        "choices": [
+          "普遍{ふへん}的{てき}な 答{こた}えが ある",
+          "普遍{ふへん}的{てき}な 答{こた}えは 存在{そんざい}しない",
+          "お金{かね}が 全{すべ}てだ"
+        ],
+        "answer": 1,
+        "explanation": "「幸福とは何かという問いに、普遍的な答えは存在しない」と述べています。"
+      },
+      {
+        "question": "筆者{ひっしゃ}は 幸福{こうふく}と 捉{とら}える 例{れい}として 何{なに}を 挙{あ}げて いるか。",
+        "choices": [
+          "経済的{けいざいてき}な 豊{ゆた}かさや 人間関係{にんげんかんけい}の 充実{じゅうじつ}",
+          "健康{けんこう}と 長生{ながい}きだけ",
+          "仕事{しごと}での 昇進{しょうしん}だけ"
+        ],
+        "answer": 0,
+        "explanation": "「経済的な豊かさ」「人間関係の充実」が例として挙げられています。"
+      }
+    ],
+    "difficulty": "mudah",
+    "theme": "kenkou",
+    "translation_en": "There is no universal answer to the question of what happiness is.\nSome regard economic prosperity as happiness, while others place more importance on richness of human relationships."
+  },
+  {
+    "id": "N1_M04",
+    "title": "科学{かがく}技術{ぎじゅつ}と 倫理{りんり}の 境界{きょうかい}",
+    "text": "科学{かがく}技術{ぎじゅつ}の 進歩{しんぽ}は、常{つね}に 倫理{りんり}的{てき}な 問{と}いを 伴{ともな}う。\n「できる こと」と「すべき こと」は 必{かなら}ずしも 一致{いっち}しない ため、\n技術{ぎじゅつ}の 発展{はってん}には、倫理{りんり}的{てき}な 議論{ぎろん}が 不可欠{ふかけつ}である。",
+    "translation": "Kemajuan teknologi ilmiah selalu disertai pertanyaan etis.\nKarena \"yang bisa dilakukan\" dan \"yang seharusnya dilakukan\" tidak selalu sejalan, perkembangan teknologi memerlukan diskusi etis yang tak terpisahkan.",
+    "vocab": [
+      {
+        "word": "境界",
+        "reading": "きょうかい",
+        "meaning": "batas",
+        "meaning_en": "boundary"
+      },
+      {
+        "word": "不可欠",
+        "reading": "ふかけつ",
+        "meaning": "tidak terpisahkan/wajib ada",
+        "meaning_en": "indispensable, essential"
+      }
+    ],
+    "questions": [
+      {
+        "question": "筆者{ひっしゃ}に よると、なぜ 倫理{りんり}的{てき}な 議論{ぎろん}が 必要{ひつよう}か。",
+        "choices": [
+          "技術{ぎじゅつ}が 高{たか}すぎるから",
+          "「できること」と「すべきこと」が 必{かなら}ずしも 一致{いっち}しないから",
+          "科学者{かがくしゃ}が 少{すく}ないから"
+        ],
+        "answer": 1,
+        "explanation": "「『できること』と『すべきこと』は必ずしも一致しないため」と書いてあります。"
+      },
+      {
+        "question": "科学{かがく}技術{ぎじゅつ}の 発展{はってん}に 不可欠{ふかけつ}だと 述{の}べられて いるのは 何{なに}か。",
+        "choices": [
+          "倫理{りんり}的{てき}な 議論{ぎろん}",
+          "多{おお}くの 資金{しきん}",
+          "国{くに}の 支援{しえん}"
+        ],
+        "answer": 0,
+        "explanation": "「技術の発展には、倫理的な議論が不可欠である」と書いてあります。"
+      }
+    ],
+    "difficulty": "mudah",
+    "theme": "shakai",
+    "translation_en": "Advances in science and technology are always accompanied by ethical questions.\nBecause \"what can be done\" and \"what should be done\" do not always coincide, technological development requires ethical discussion that cannot be separated from it."
+  },
+  {
+    "id": "N1_06",
+    "title": "記号{きごう}としての 言語{げんご}",
+    "text": "言語{げんご}学{がく}に おいて、言葉{ことば}は「記号{きごう}」として 捉{とら}えられる ことが 多{おお}い。\n記号{きごう}とは、ある 意味{いみ}内容{ないよう}を 指{さ}し示{しめ}す ものであり、その 結{むす}びつきは\n本質{ほんしつ}的{てき}に 恣意的{しいてき}である と 言{い}われる。たとえば「いぬ」と いう 音{おん}と、\n実際{じっさい}の 動物{どうぶつ}との 間{あいだ}には、必然{ひつぜん}的{てき}な つながりは 存在{そんざい}しない。\nこの 恣意性{しいせい}こそが、言語{げんご}が 文化{ぶんか}や 地域{ちいき}に よって 多様{たよう}に 発展{はってん}して きた\n理由{りゆう}の 一{ひと}つだと 考{かんが}えられて いる。",
+    "translation": "Dalam linguistik, kata sering dipahami sebagai \"tanda\" (simbol).\nTanda adalah sesuatu yang menunjuk pada suatu makna tertentu, dan hubungan itu dikatakan pada dasarnya bersifat arbitrer (sembarang).\nMisalnya, antara bunyi \"inu\" dan hewan sebenarnya, tidak ada hubungan yang bersifat niscaya.\nSifat arbitrer inilah yang dianggap sebagai salah satu alasan mengapa bahasa berkembang secara beragam sesuai budaya dan daerah.",
+    "vocab": [
+      {
+        "word": "恣意的",
+        "reading": "しいてき",
+        "meaning": "arbitrer/sembarang",
+        "meaning_en": "arbitrary"
+      },
+      {
+        "word": "必然的",
+        "reading": "ひつぜんてき",
+        "meaning": "niscaya/pasti",
+        "meaning_en": "necessary, inevitable"
+      }
+    ],
+    "questions": [
+      {
+        "question": "言語{げんご}の 記号{きごう}と 意味{いみ}の 結{むす}びつきは どのような ものか。",
+        "choices": [
+          "必然{ひつぜん}的{てき}な もの",
+          "恣意的{しいてき}な もの",
+          "科学{かがく}的{てき}な もの"
+        ],
+        "answer": 1,
+        "explanation": "「その結びつきは本質的に恣意的である」と書いてあります。"
+      },
+      {
+        "question": "恣意性{しいせい}は 何{なに}の 理由{りゆう}の 一{ひと}つだと 考{かんが}えられて いるか。",
+        "choices": [
+          "言語{げんご}が 消{き}えて いく 理由{りゆう}",
+          "言語{げんご}が 文化{ぶんか}や 地域{ちいき}に よって 多様{たよう}に 発展{はってん}した 理由{りゆう}",
+          "言語{げんご}を 学{まな}ぶのが 難{むずか}しい 理由{りゆう}"
+        ],
+        "answer": 1,
+        "explanation": "「言語が文化や地域によって多様に発展してきた理由の一つだと考えられている」と書いてあります。"
+      },
+      {
+        "question": "「いぬ」と いう 音{おん}と 実際{じっさい}の 動物{どうぶつ}との 関係{かんけい}は どう 説明{せつめい}されて いるか。",
+        "choices": [
+          "必然{ひつぜん}的{てき}な つながりが ある",
+          "必然{ひつぜん}的{てき}な つながりは 存在{そんざい}しない",
+          "科学{かがく}的{てき}な つながりが ある"
+        ],
+        "answer": 1,
+        "explanation": "「実際の動物との間には、必然的なつながりは存在しない」と書いてあります。"
+      }
+    ],
+    "difficulty": "sedang",
+    "theme": "ryokou",
+    "translation_en": "In linguistics, words are often understood as \"signs\" (symbols).\nA sign is something that points to a certain meaning, and that relationship is said to be fundamentally arbitrary.\nFor example, between the sound \"inu\" and the actual animal, there is no necessary connection.\nThis arbitrariness is considered one of the reasons why languages have developed in diverse ways according to culture and region."
+  },
+  {
+    "id": "N1_07",
+    "title": "都市{とし}計画{けいかく}と 人間{にんげん}性{せい}",
+    "text": "近代{きんだい}都市{とし}計画{けいかく}は、長{なが}らく 効率{こうりつ}性{せい}を 最優先{さいゆうせん}に して 進{すす}められて きた。\n道路{どうろ}は 車{くるま}が 速{はや}く 通{とお}れる ように 直線{ちょくせん}的{てき}に 設計{せっけい}され、\n建物{たてもの}は 機能{きのう}性{せい}を 追求{ついきゅう}した 画一{かくいつ}的{てき}な デザインに なりがちだった。\nしかし、こうした 効率{こうりつ}重視{じゅうし}の 都市{とし}計画{けいかく}は、人{ひと}と 人{ひと}との つながりを\n希薄{きはく}に させて いるのでは ないか、という 批判{ひはん}も ある。近年{きんねん}では、\n歩行者{ほこうしゃ}が 立{た}ち止{ど}まって 会話{かいわ}できる 広場{ひろば}や、緑{みどり}豊{ゆた}かな 公園{こうえん}を\n重視{じゅうし}する「人間{にんげん}中心{ちゅうしん}」の 都市{とし}計画{けいかく}が 見直{みなお}されつつ ある。",
+    "translation": "Perencanaan kota modern telah lama diprioritaskan pada efisiensi.\nJalan raya dirancang lurus agar mobil bisa lewat dengan cepat, dan bangunan cenderung memiliki desain seragam yang mengejar fungsionalitas.\nNamun, ada juga kritik bahwa perencanaan kota yang mengutamakan efisiensi semacam ini justru membuat hubungan antarmanusia menjadi renggang.\nBelakangan ini, perencanaan kota \"berpusat pada manusia\" yang mengutamakan alun-alun tempat pejalan kaki bisa berhenti dan bercakap-cakap, serta taman yang kaya kehijauan, mulai ditinjau kembali.",
+    "vocab": [
+      {
+        "word": "希薄",
+        "reading": "きはく",
+        "meaning": "renggang/tipis",
+        "meaning_en": "thin, weak (relationships)"
+      },
+      {
+        "word": "画一的",
+        "reading": "かくいつてき",
+        "meaning": "seragam/uniform",
+        "meaning_en": "uniform, standardized"
+      }
+    ],
+    "questions": [
+      {
+        "question": "近代{きんだい}都市{とし}計画{けいかく}が 最優先{さいゆうせん}に して きた ものは 何{なに}か。",
+        "choices": [
+          "美{うつく}しさ",
+          "効率{こうりつ}性{せい}",
+          "人間{にんげん}関係{かんけい}"
+        ],
+        "answer": 1,
+        "explanation": "「長らく効率性を最優先にして進められてきた」と書いてあります。"
+      },
+      {
+        "question": "効率{こうりつ}重視{じゅうし}の 都市{とし}計画{けいかく}への 批判{ひはん}は 何{なに}か。",
+        "choices": [
+          "お金{かね}が かかりすぎる",
+          "人{ひと}と 人{ひと}との つながりを 希薄{きはく}に させて いる",
+          "デザインが 美{うつく}しすぎる"
+        ],
+        "answer": 1,
+        "explanation": "「人と人とのつながりを希薄にさせているのではないか、という批判もある」と書いてあります。"
+      },
+      {
+        "question": "「人間{にんげん}中心{ちゅうしん}」の 都市{とし}計画{けいかく}が 重視{じゅうし}する ものは 何{なに}か。",
+        "choices": [
+          "車{くるま}が 速{はや}く 通{とお}れる 道路{どうろ}",
+          "歩行者{ほこうしゃ}が 立{た}ち止{ど}まって 会話{かいわ}できる 広場{ひろば}や 緑{みどり}豊{ゆた}かな 公園{こうえん}",
+          "画一{かくいつ}的{てき}な 建物{たてもの}の デザイン"
+        ],
+        "answer": 1,
+        "explanation": "「歩行者が立ち止まって会話できる広場や、緑豊かな公園を重視する『人間中心』の都市計画」と書いてあります。"
+      }
+    ],
+    "difficulty": "sedang",
+    "theme": "ryokou",
+    "translation_en": "Modern urban planning has long prioritized efficiency.\nRoads are designed straight so that cars can pass quickly, and buildings tend to have uniform designs that pursue functionality.\nHowever, there is also criticism that urban planning that puts efficiency first has made human relationships thinner.\nRecently, \"people-centered\" urban planning, which prioritizes squares where pedestrians can stop and chat and parks rich in greenery, has begun to be reconsidered."
+  },
+  {
+    "id": "N1_S03",
+    "title": "民主{みんしゅ}主義{しゅぎ}と 情報{じょうほう}操作{そうさ}の 脅威{きょうい}",
+    "text": "民主{みんしゅ}主義{しゅぎ}は、市民{しみん}が 正確{せいかく}な 情報{じょうほう}に 基{もと}づいて 判断{はんだん}を 下{くだ}す\nことを 前提{ぜんてい}と して 成{な}り立{た}って いる。しかし、SNSの 普及{ふきゅう}に よって、\n誤{あやま}った 情報{じょうほう}や 偏{かたよ}った 主張{しゅちょう}が、瞬時{しゅんじ}に、かつ 広範{こうはん}に\n拡散{かくさん}される 時代{じだい}に なった。アルゴリズムに よって 自分{じぶん}の 意見{いけん}に 近{ちか}い\n情報{じょうほう}ばかりが 表示{ひょうじ}される「フィルターバブル」現象{げんしょう}は、\n社会{しゃかい}の 分断{ぶんだん}を 加速{かそく}させる 要因{よういん}とも 指摘{してき}されて いる。\nこうした 状況{じょうきょう}の 中{なか}で、市民{しみん}一人{ひとり}一人{ひとり}が 情報{じょうほう}の 真偽{しんぎ}を\n見極{みきわ}める「メディアリテラシー」を 身{み}に つける ことが、民主{みんしゅ}主義{しゅぎ}を\n健全{けんぜん}に 機能{きのう}させる ための 前提{ぜんてい}条件{じょうけん}に なりつつ ある と 言{い}えよう。",
+    "translation": "Demokrasi dibangun dengan asumsi bahwa warga negara mengambil keputusan berdasarkan informasi yang akurat.\nNamun, dengan meluasnya SNS, kini menjadi era di mana informasi yang salah atau klaim yang bias tersebar secara instan dan luas.\nFenomena \"filter bubble\", di mana algoritma hanya menampilkan informasi yang dekat dengan pendapat sendiri, juga ditunjukkan sebagai faktor yang mempercepat perpecahan sosial.\nDalam situasi seperti ini, bisa dikatakan bahwa \"literasi media\" — kemampuan setiap warga negara untuk membedakan kebenaran informasi — mulai menjadi prasyarat agar demokrasi bisa berfungsi secara sehat.",
+    "vocab": [
+      {
+        "word": "拡散",
+        "reading": "かくさん",
+        "meaning": "penyebaran",
+        "meaning_en": "spread, diffusion"
+      },
+      {
+        "word": "分断",
+        "reading": "ぶんだん",
+        "meaning": "perpecahan",
+        "meaning_en": "division, fragmentation"
+      },
+      {
+        "word": "真偽",
+        "reading": "しんぎ",
+        "meaning": "benar-salah/keaslian",
+        "meaning_en": "true or false, authenticity"
+      }
+    ],
+    "questions": [
+      {
+        "question": "民主{みんしゅ}主義{しゅぎ}が 前提{ぜんてい}と して いる ことは 何{なに}か。",
+        "choices": [
+          "市民{しみん}が 正確{せいかく}な 情報{じょうほう}に 基{もと}づいて 判断{はんだん}を 下{くだ}す こと",
+          "全{すべ}ての 市民{しみん}が 同{おな}じ 意見{いけん}を 持{も}つ こと",
+          "政府{せいふ}が 情報{じょうほう}を 管理{かんり}する こと"
+        ],
+        "answer": 0,
+        "explanation": "「市民が正確な情報に基づいて判断を下すことを前提として成り立っている」と書いてあります。"
+      },
+      {
+        "question": "「フィルターバブル」とは どのような 現象{げんしょう}か。",
+        "choices": [
+          "情報{じょうほう}が 全{まった}く 表示{ひょうじ}されない こと",
+          "アルゴリズムに よって 自分{じぶん}の 意見{いけん}に 近{ちか}い 情報{じょうほう}ばかりが 表示{ひょうじ}される こと",
+          "SNSが 使{つか}えなく なる こと"
+        ],
+        "answer": 1,
+        "explanation": "「アルゴリズムによって自分の意見に近い情報ばかりが表示される『フィルターバブル』現象」と書いてあります。"
+      },
+      {
+        "question": "筆者{ひっしゃ}は 民主{みんしゅ}主義{しゅぎ}を 健全{けんぜん}に 機能{きのう}させる ために 何{なに}が 必要{ひつよう}だと 述{の}べて いるか。",
+        "choices": [
+          "SNSを 禁止{きんし}する こと",
+          "市民{しみん}一人{ひとり}一人{ひとり}が メディアリテラシーを 身{み}に つける こと",
+          "政府{せいふ}が 全{すべ}ての 情報{じょうほう}を 検閲{けんえつ}する こと"
+        ],
+        "answer": 1,
+        "explanation": "「『メディアリテラシー』を身につけることが…前提条件になりつつあると言えよう」と述べています。"
+      },
+      {
+        "question": "「フィルターバブル」現象{げんしょう}は 何{なに}を 加速{かそく}させると 指摘{してき}されて いるか。",
+        "choices": [
+          "社会{しゃかい}の 分断{ぶんだん}",
+          "社会{しゃかい}の 統一{とういつ}",
+          "経済{けいざい}成長{せいちょう}"
+        ],
+        "answer": 0,
+        "explanation": "「社会の分断を加速させる要因とも指摘されている」と書いてあります。"
+      },
+      {
+        "question": "民主{みんしゅ}主義{しゅぎ}を 健全{けんぜん}に 機能{きのう}させる ために 何{なに}が 前提{ぜんてい}条件{じょうけん}に なりつつ あるか。",
+        "choices": [
+          "政府{せいふ}の 統制{とうせい}を 強{つよ}める こと",
+          "市民{しみん}一人{ひとり}一人{ひとり}の メディアリテラシー",
+          "SNSを 全{すべ}て 禁止{きんし}する こと"
+        ],
+        "answer": 1,
+        "explanation": "「『メディアリテラシー』を身につけることが…前提条件になりつつある」と書いてあります。"
+      }
+    ],
+    "difficulty": "sulit",
+    "theme": "shakai",
+    "translation_en": "Democracy is built on the assumption that citizens make decisions based on accurate information.\nHowever, with the spread of social media, it has become an era in which false information and biased claims spread instantly and widely.\nThe \"filter bubble\" phenomenon, in which algorithms show only information close to one's own opinions, is also pointed out as a factor accelerating social division.\nIn such a situation, it can be said that \"media literacy\" — each citizen's ability to tell whether information is true or false — is becoming a prerequisite for democracy to function healthily."
+  },
+  {
+    "id": "N1_S04",
+    "title": "芸術{げいじゅつ}における 独創性{どくそうせい}とは 何{なに}か",
+    "text": "芸術{げいじゅつ}作品{さくひん}の 価値{かち}を 語{かた}る とき、「独創性{どくそうせい}」は しばしば\n最重要{さいじゅうよう}視{し}される 基準{きじゅん}の 一{ひと}つと される。しかし、完全{かんぜん}に ゼロから\n生{う}み出{だ}された 表現{ひょうげん}など、実{じつ}は 存在{そんざい}しない のかも しれない。\nあらゆる 芸術家{げいじゅつか}は、先人{せんじん}の 作品{さくひん}から 影響{えいきょう}を 受{う}け、それを\n自分{じぶん}なりに 消化{しょうか}・再構成{さいこうせい}する ことで、新{あたら}しい 表現{ひょうげん}を\n生{う}み出{だ}して いる に すぎない と いう 見方{みかた}も できる。\nだとすれば、独創性{どくそうせい}とは「無{む}から 有{ゆう}を 生{う}む こと」ではなく、\n「既存{きぞん}の 要素{ようそ}を、誰{だれ}も 思{おも}いつかなかった 方法{ほうほう}で 組{く}み合{あ}わせる こと」\nだと 再定義{さいていぎ}する ほうが、より 実態{じったい}に 即{そく}して いる のかも しれない。",
+    "translation": "Ketika membicarakan nilai karya seni, \"orisinalitas\" seringkali dianggap sebagai salah satu kriteria yang paling dianggap penting.\nNamun, ekspresi yang benar-benar diciptakan dari nol mungkin sebenarnya tidak ada.\nBisa juga dipandang bahwa setiap seniman terpengaruh oleh karya pendahulunya, dan hanya sekadar mencerna serta merekonstruksinya dengan caranya sendiri untuk menciptakan ekspresi baru.\nJika begitu, mendefinisikan ulang orisinalitas bukan sebagai \"menciptakan sesuatu dari ketiadaan\", melainkan sebagai \"menggabungkan elemen yang sudah ada dengan cara yang tidak terpikirkan oleh siapa pun\" mungkin lebih sesuai dengan kenyataannya.",
+    "vocab": [
+      {
+        "word": "独創性",
+        "reading": "どくそうせい",
+        "meaning": "orisinalitas",
+        "meaning_en": "originality"
+      },
+      {
+        "word": "消化",
+        "reading": "しょうか",
+        "meaning": "pencernaan (di sini: pemahaman/penyerapan)",
+        "meaning_en": "digestion (here: absorbing, assimilating)"
+      },
+      {
+        "word": "再定義",
+        "reading": "さいていぎ",
+        "meaning": "definisi ulang",
+        "meaning_en": "redefinition"
+      }
+    ],
+    "questions": [
+      {
+        "question": "筆者{ひっしゃ}に よると、完全{かんぜん}に ゼロから 生{う}み出{だ}された 表現{ひょうげん}は どうか。",
+        "choices": [
+          "たくさん 存在{そんざい}する",
+          "実{じつ}は 存在{そんざい}しない のかも しれない",
+          "芸術{げいじゅつ}家{か}だけが 作{つく}れる"
+        ],
+        "answer": 1,
+        "explanation": "「完全にゼロから生み出された表現など、実は存在しないのかもしれない」と書いてあります。"
+      },
+      {
+        "question": "筆者{ひっしゃ}が 提案{ていあん}する 独創性{どくそうせい}の 再定義{さいていぎ}は 何{なに}か。",
+        "choices": [
+          "無{む}から 有{ゆう}を 生{う}む こと",
+          "既存{きぞん}の 要素{ようそ}を 誰{だれ}も 思{おも}いつかなかった 方法{ほうほう}で 組{く}み合{あ}わせる こと",
+          "他人{たにん}の 作品{さくひん}を そのまま コピーする こと"
+        ],
+        "answer": 1,
+        "explanation": "「『既存の要素を、誰も思いつかなかった方法で組み合わせること』だと再定義するほうが…」と書いてあります。"
+      },
+      {
+        "question": "筆者{ひっしゃ}に よると、あらゆる 芸術家{げいじゅつか}は どのように 表現{ひょうげん}を 生{う}み出{だ}して いるか。",
+        "choices": [
+          "完全{かんぜん}に ゼロから 生{う}み出{だ}して いる",
+          "先人{せんじん}の 作品{さくひん}から 影響{えいきょう}を 受{う}け、消化{しょうか}・再構成{さいこうせい}して いる",
+          "他人{たにん}の 作品{さくひん}を そのまま まねて いる"
+        ],
+        "answer": 1,
+        "explanation": "「先人の作品から影響を受け、それを自分なりに消化・再構成することで…生み出しているに過ぎない」と書いてあります。"
+      },
+      {
+        "question": "この 文章{ぶんしょう}の 最{もっと}も 重要{じゅうよう}な 主張{しゅちょう}は 何{なに}か。",
+        "choices": [
+          "独創性{どくそうせい}は 存在{そんざい}しない",
+          "独創性{どくそうせい}は「既存{きぞん}の 要素{ようそ}を 新{あたら}しい 方法{ほうほう}で 組{く}み合{あ}わせる こと」と 再定義{さいていぎ}できる",
+          "芸術{げいじゅつ}に 独創性{どくそうせい}は 不要{ふよう}だ"
+        ],
+        "answer": 1,
+        "explanation": "「『既存の要素を、誰も思いつかなかった方法で組み合わせること』だと再定義するほうが…より実態に即している」と述べています。"
+      }
+    ],
+    "difficulty": "sulit",
+    "theme": "ryokou",
+    "translation_en": "When talking about the value of a work of art, \"originality\" is often regarded as one of the most important criteria.\nHowever, expression created truly from scratch may in fact not exist.\nIt can also be seen that every artist is influenced by the works of predecessors, and creates new expression merely by digesting and reconstructing them in their own way.\nIf so, redefining originality not as \"creating something from nothing\" but as \"combining existing elements in a way no one had thought of\" may better match reality."
+  }
+]

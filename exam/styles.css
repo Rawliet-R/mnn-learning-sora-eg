@@ -1,0 +1,2236 @@
+/* ============================================================
+   JLPT Simulation — Design Tokens (v4)
+   Palette: violet gradient header, amber CTA accent, red for
+   fail/warning states, lavender-white background, white cards.
+   Type: system sans-serif UI, Georgia serif reserved for the
+   wordmark only (display face used with restraint).
+   ============================================================ */
+
+:root {
+  --primary: #16283F;
+  --primary-dark: #0B1826;
+  --primary-light: #E9EDF2;
+  --accent: #B3302E;
+  --accent-dark: #7A211F;
+  --danger: #DC2626;
+  --danger-light: #FDECEB;
+  --success: #1E8E4F;
+  --success-light: #E9F7EF;
+  --bg: #FAFAFA;
+  --card: #FFFFFF;
+  --line: #E7E7E7;
+  --ink: #1C1C1C;
+  --muted: #757575;
+
+  --n5-color: #5B7A9D;
+  --n5-bg: #EDF1F5;
+  --n4-color: #2C4A75;
+  --n4-bg: #E7EBF1;
+  --n3-color: #16283F;
+  --n3-bg: #E4E7EB;
+  --n2-color: #C4605D;
+  --n2-bg: #FBEEED;
+  --n1-color: #B3302E;
+  --n1-bg: #FBE9E8;
+  /* JFT-Basic bukan bagian dari tangga N5-N1, jadi sengaja dikasih warna
+     beda sendiri (hijau-teal) — bukan navy/merah ala JLPT — supaya kelihatan
+     jelas ini jalur ujian berbeda (SSW), bukan "level" tambahan. */
+  --jft-color: #0F7B6C;
+  --jft-bg: #E4F3F0;
+  /* --mark: warna "terpilih/aktif" (bulatan lembar jawaban, segmen progres
+     saat ini). --accent-fg: merah yang tetap kebaca sebagai TEKS di kedua
+     tema (--accent/-dark terlalu gelap di atas background gelap). */
+  --mark: #16283F;
+  --accent-fg: #B3302E;
+  /* Token badge SOLID — sengaja TIDAK di-override di mode gelap (lihat blok
+     [data-theme="dark"] di bawah) supaya identitas warna tiap level tetap
+     konsisten dan kontras tulisan putihnya tetap aman di kedua tema. */
+  --n5-solid: #4A6D93;
+  --n4-solid: #2E4F78;
+  --n3-solid: #16283F;
+  --n2-solid: #A6423E;
+  --n1-solid: #8E2422;
+  --jft-solid: #0B6358;
+  --locked-solid: #8A9099;
+  --locked-color: #C4C4C4;
+  --locked-bg: #F4F4F4;
+
+  /* Hero/header (Home) — navy di mode terang, merah di mode gelap,
+     mengikuti sistem yang sama persis dengan MNN Learning. */
+  --header-bg: linear-gradient(135deg, var(--primary), var(--primary-dark));
+  /* Dipakai khusus buat TEKS ber-warna navy (timer, judul, dsb) — beda
+     dari --primary yang tetap dipakai buat permukaan/border. Di mode
+     gelap teks navy pekat nyaris tak kebaca di atas latar gelap, jadi
+     di-terangkan lewat variabel ini tanpa mengubah --primary sendiri. */
+  --primary-fg: var(--primary);
+
+  --font-ui: "Zen Kaku Gothic New", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-display: "Shippori Mincho", Georgia, "Yu Mincho", serif;
+}
+
+/* ---------- Mode Gelap ---------- */
+[data-theme="dark"] {
+  --primary-light: rgba(255,255,255,.07);
+  --danger-light: rgba(220,38,38,.16);
+  --success-light: rgba(30,142,79,.18);
+  --bg: #10151F;
+  --card: #1A2130;
+  --line: rgba(255,255,255,.09);
+  --ink: #EDEFF4;
+  --muted: #8B93A5;
+
+  --n5-color: #8FB0DE;
+  --n5-bg: rgba(91,122,157,.22);
+  --n4-color: #9DB6E0;
+  --n4-bg: rgba(44,74,117,.30);
+  --n3-color: #C6CEDA;
+  --n3-bg: rgba(228,231,235,.10);
+  --n2-color: #E39A97;
+  --n2-bg: rgba(196,96,93,.20);
+  --n1-color: #F0918D;
+  --n1-bg: rgba(179,48,46,.22);
+  --jft-color: #5FC9B7;
+  --jft-bg: rgba(15,123,108,.22);
+  --locked-color: #5A6072;
+  --locked-bg: rgba(255,255,255,.05);
+
+  /* [request] Hero/header di mode gelap jadi merah brand, bukan navy lagi —
+     sama seperti MNN Learning. */
+  --header-bg: linear-gradient(135deg, var(--accent), var(--accent-dark));
+  --primary-fg: #8FB3E0;
+  --mark: #B3302E;
+  --accent-fg: #F0918D;
+}
+[data-theme="dark"] .brand-icon,
+[data-theme="dark"] .splash-logo-ring,
+[data-theme="dark"] .cert-band-logo {
+  background: #fff; /* logo & sertifikat tetap di atas putih biar kontras & konsisten dicetak */
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-ui);
+  -webkit-font-smoothing: antialiased;
+}
+
+.page {
+  min-height: 100vh;
+  min-height: 100dvh;
+  position: relative;
+  padding: 16px 16px 40px;
+}
+
+.screen { display: none; position: relative; z-index: 1; animation: fadeIn .25s ease; }
+.screen.active { display: block; }
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(6px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* ---------- Shared Wrap ---------- */
+/* ---------- Auth: cover masuk ----------
+   Satu-satunya screen tanpa nav — pintu masuk pertama yang dilihat user
+   baru, jadi sengaja dikasih momen sendiri (full-bleed, bukan cuma kartu
+   berwarna di dalam .wrap kayak sebelumnya). Kartu form dibuat menumpuk naik
+   ke cover pakai margin negatif, biar terasa satu komposisi, bukan dua
+   blok terpisah yang ditumpuk. */
+.auth-cover {
+  margin: -16px -16px 0;
+  padding: max(30px, env(safe-area-inset-top)) 24px 56px;
+  background: var(--header-bg);
+  color: #fff;
+  text-align: center;
+  transition: background .3s ease;
+}
+.auth-cover-jp {
+  font-family: var(--font-display);
+  font-size: 11px;
+  font-weight: 600;
+  color: rgba(255,255,255,.75);
+  margin: 0 0 20px;
+  letter-spacing: .04em;
+}
+.auth-cover-icon {
+  width: 60px;
+  height: 60px;
+  border-radius: 16px;
+  background: #fff;
+  padding: 4px;
+  object-fit: contain;
+  margin-bottom: 14px;
+}
+.auth-cover-title {
+  font-family: var(--font-display);
+  font-size: 25px;
+  font-weight: 800;
+  margin: 0;
+}
+.auth-cover-sub {
+  font-size: 12.5px;
+  color: rgba(255,255,255,.82);
+  margin: 5px 0 0;
+}
+.auth-card { margin-top: -28px; position: relative; z-index: 2; }
+
+.wrap {
+  max-width: 480px;
+  margin: 0 auto;
+}
+
+/* ---------- Top Nav Strip (Home) — edge-to-edge, nempel di ujung atas
+   layar, sticky (tetap kelihatan pas discroll), warnanya ikut
+   var(--header-bg): navy di terang, merah di gelap. Break-out dari
+   padding .page (16px) pakai margin negatif. Tanpa ilustrasi apa pun. ---------- */
+.top-nav {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background: var(--header-bg);
+  margin: -16px -16px 16px;
+  color: #fff;
+  transition: background .3s ease;
+}
+.top-nav-inner {
+  max-width: 480px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: max(14px, env(safe-area-inset-top)) 16px 14px;
+}
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.brand-icon {
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  background: #fff;
+  padding: 3px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+.brand-title {
+  font-size: 19px;
+  font-weight: 700;
+  margin: 0;
+  font-family: var(--font-display);
+}
+.brand-sub {
+  font-size: 12px;
+  margin: 2px 0 0;
+  opacity: 0.85;
+}
+.icon-btn {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: rgba(255,255,255,0.15);
+  border: none;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+/* Toggle mode terang/gelap: default (belum ada [data-theme]) = terang -> tampilkan ikon bulan
+   (ajakan pindah ke gelap). [data-theme="dark"] -> tampilkan ikon matahari. */
+.icon-moon { display: flex; align-items: center; justify-content: center; }
+.icon-sun { display: none; }
+[data-theme="dark"] .icon-sun { display: flex; align-items: center; justify-content: center; }
+[data-theme="dark"] .icon-moon { display: none; }
+
+/* ---------- Micro-interaction: efek tekan di semua tombol ---------- */
+button:not(:disabled):active,
+a.start-btn:active {
+  transform: scale(0.96);
+}
+button, a.start-btn {
+  transition: transform .1s ease;
+}
+
+/* ---------- Toast / Snackbar ---------- */
+.toast-stack {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 18px;
+  z-index: 1200;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  pointer-events: none;
+  padding: 0 16px;
+}
+.toast {
+  background: var(--ink);
+  color: var(--bg);
+  font-size: 12.5px;
+  font-weight: 600;
+  padding: 10px 16px;
+  border-radius: 999px;
+  box-shadow: 0 6px 20px rgba(0,0,0,.18);
+  max-width: 420px;
+  width: 100%;
+  text-align: center;
+  animation: toastIn .2s ease;
+}
+.toast.toast-out { animation: toastOut .2s ease forwards; }
+[data-theme="dark"] .toast { background: #EDEFF4; color: #10151F; }
+
+/* ---------- Update Prompt (SW ada versi baru) ---------- */
+.update-toast {
+  position: fixed;
+  left: 16px;
+  right: 16px;
+  bottom: 18px;
+  z-index: 1300;
+  max-width: 440px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  background: var(--header-bg);
+  color: #fff;
+  padding: 13px 14px 13px 18px;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0,0,0,.28);
+  animation: toastIn .25s ease;
+}
+.update-toast-text { font-size: 12.5px; font-weight: 600; line-height: 1.4; }
+/* Konvensi codebase ini: kalau base class-nya set `display` sendiri, HARUS
+   ada override [hidden] eksplisit — attribute `hidden` kalah cascade lawan
+   rule author manapun (lihat .tutorial-card/.confirm-overlay/.auth-error/
+   .qris-lightbox). Ini yang kelewat pas nambahin toast ini — makanya
+   tombol Refresh keliatan gak pernah ilang walau attribute hidden-nya
+   sudah dipasang oleh JS. */
+.update-toast[hidden] { display: none; }
+.update-toast-btn {
+  flex-shrink: 0;
+  background: #fff;
+  color: var(--primary-fg);
+  border: none;
+  border-radius: 10px;
+  padding: 8px 16px;
+  font-weight: 700;
+  font-size: 12.5px;
+  cursor: pointer;
+}
+[data-theme="dark"] .update-toast-btn { color: var(--accent-dark); }
+@keyframes toastIn {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@keyframes toastOut {
+  from { opacity: 1; transform: translateY(0); }
+  to { opacity: 0; transform: translateY(8px); }
+}
+
+/* ---------- Konfeti (saat lulus ujian) ---------- */
+.confetti-container {
+  position: fixed;
+  inset: 0;
+  z-index: 1300;
+  pointer-events: none;
+  overflow: hidden;
+}
+.confetti-piece {
+  position: absolute;
+  top: -12px;
+  width: 8px;
+  height: 14px;
+  opacity: 0.9;
+  border-radius: 2px;
+  animation-name: confettiFall;
+  animation-timing-function: cubic-bezier(.24,.68,.42,1);
+  animation-fill-mode: forwards;
+}
+@keyframes confettiFall {
+  0% { transform: translate(0, -10px) rotate(0deg); opacity: 1; }
+  100% { transform: translate(var(--drift), 100vh) rotate(var(--rotate)); opacity: 0; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .confetti-piece { animation: none; display: none; }
+}
+
+.section-label {
+  font-size: 13.5px;
+  font-weight: 700;
+  color: var(--ink);
+  margin: 22px 0 9px;
+}
+
+.option-heading {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  font-family: var(--font-display);
+  font-size: 15.5px;
+  font-weight: 700;
+  color: var(--ink);
+  margin: 24px 0 10px;
+}
+.option-num {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: var(--header-bg);
+  color: #fff;
+  font-family: var(--font-ui);
+  font-size: 12px;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+/* ---------- Home: masthead ala kop dokumen ujian ----------
+   Satu-satunya elemen "berani" di Home; sisanya sengaja dibikin tenang.
+   Garis dobel tebal-tipis di bawah judul itu konvensi kop dokumen resmi
+   Jepang (bukan hiasan) — nyambung sama bahasa visual sertifikat hasil
+   yang sudah ada di app ini. */
+.masthead {
+  padding: 6px 2px 16px;
+  border-bottom: 3px solid var(--primary);
+  box-shadow: 0 4px 0 -2px var(--primary);
+  margin-bottom: 26px;
+}
+[data-theme="dark"] .masthead {
+  border-bottom-color: var(--accent);
+  box-shadow: 0 4px 0 -2px var(--accent);
+}
+.masthead-jp {
+  font-family: var(--font-display);
+  font-size: 11.5px;
+  font-weight: 600;
+  color: var(--muted);
+  margin: 0 0 6px;
+  letter-spacing: .04em;
+}
+.masthead-jp-sep { opacity: .55; margin: 0 .15em; }
+.masthead-title {
+  font-family: var(--font-display);
+  font-size: 30px;
+  font-weight: 800;
+  line-height: 1.15;
+  color: var(--ink);
+  margin: 0;
+  letter-spacing: -.01em;
+}
+.masthead-note {
+  font-size: 12.5px;
+  line-height: 1.55;
+  color: var(--muted);
+  margin: 7px 0 0;
+  max-width: 34em;
+}
+
+/* ---------- Home: grup level ----------
+   JFT-Basic dan JLPT itu dua ujian BERBEDA dengan tujuan berbeda (visa kerja
+   vs sertifikat kemampuan), jadi dipisah jadi dua grup — strukturnya bawa
+   informasi, bukan sekadar bikin ramai. */
+.level-group + .level-group { margin-top: 26px; }
+.level-group-head {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  margin-bottom: 11px;
+  padding-left: 2px;
+}
+.level-group-title {
+  font-family: var(--font-display);
+  font-size: 15.5px;
+  font-weight: 700;
+  color: var(--ink);
+  margin: 0;
+}
+.level-group-note {
+  font-size: 11.5px;
+  color: var(--muted);
+  margin: 0;
+}
+
+/* ---------- Home: Tutorial Card (first-time user) ---------- */
+.tutorial-card {
+  background: var(--card);
+  border: 1.5px solid var(--primary-light);
+  border-radius: 16px;
+  padding: 16px 18px 18px;
+  margin-top: 14px;
+  box-shadow: 0 2px 10px rgba(22,40,63,.06);
+}
+.tutorial-card[hidden] { display: none; }
+.tutorial-card-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+.tutorial-card-title {
+  font-size: 14.5px;
+  font-weight: 700;
+  color: var(--primary-fg);
+  margin: 0;
+}
+.tutorial-close {
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  border: none;
+  background: var(--bg);
+  color: var(--muted);
+  cursor: pointer;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.tutorial-steps {
+  margin: 0 0 14px;
+  padding-left: 20px;
+  font-size: 12.5px;
+  line-height: 1.75;
+  color: var(--text);
+}
+.tutorial-steps li { margin-bottom: 4px; }
+.tutorial-steps li:last-child { margin-bottom: 0; }
+.tutorial-steps strong { color: var(--primary-fg); }
+.tutorial-ok {
+  display: block;
+  width: 100%;
+  border: none;
+  border-radius: 12px;
+  padding: 11px;
+  background: var(--primary);
+  color: #fff;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+/* ---------- Home: Tip Card (rotasi tiap buka Home) ----------
+   Sama seperti header/Riwayat Skor: navy solid di mode terang, merah solid
+   di mode gelap — biar card tips ini juga tetap menonjol, bukan cuma
+   outline tipis yang gampang ketelan di background gelap. */
+.tip-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  background: var(--header-bg);
+  border: none;
+  border-radius: 14px;
+  padding: 12px 14px;
+  margin-top: 14px;
+  transition: background .3s ease;
+}
+.tip-icon {
+  width: 20px;
+  height: 20px;
+  flex-shrink: 0;
+  color: rgba(255,255,255,.85);
+}
+.tip-icon svg { display: block; width: 100%; height: 100%; }
+.tip-text {
+  font-size: 12.5px;
+  line-height: 1.55;
+  color: #fff;
+  margin: 0;
+}
+
+/* ---------- Home: Level Cards ---------- */
+.level-card {
+  width: 100%;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  padding: 14px 16px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 10px;
+  cursor: pointer;
+  text-align: left;
+  font-family: var(--font-ui);
+  transition: border-color .15s, box-shadow .15s;
+}
+.level-card:hover { border-color: var(--primary); }
+.level-card.locked {
+  cursor: default;
+  opacity: 0.75;
+}
+.level-card.locked:hover { border-color: var(--line); }
+
+.level-badge {
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 800;
+  font-size: 13px;
+  flex-shrink: 0;
+  color: #fff;
+}
+.level-badge.n5 { background: var(--n5-solid); }
+.level-badge.n4 { background: var(--n4-solid); }
+.level-badge.n3 { background: var(--n3-solid); }
+.level-badge.n2 { background: var(--n2-solid); }
+.level-badge.n1 { background: var(--n1-solid); }
+.level-badge.jft { background: var(--jft-solid); font-size: 11.5px; }
+.level-badge.locked { background: var(--locked-solid); }
+
+.level-info { flex: 1; min-width: 0; }
+.level-name { font-size: 15px; font-weight: 700; margin: 0; color: var(--ink); }
+.level-sub { font-size: 12px; color: var(--muted); margin: 2px 0 0; }
+
+.level-right { text-align: right; flex-shrink: 0; }
+.chevron { font-size: 22px; color: var(--muted); line-height: 1; }
+.level-lock-icon { display: inline-flex; color: var(--locked-color); }
+.soon-pill {
+  font-size: 10px;
+  font-weight: 700;
+  color: var(--locked-color);
+  background: var(--locked-bg);
+  padding: 4px 9px;
+  border-radius: 20px;
+  border: 1px solid #E3E1EF;
+  white-space: nowrap;
+}
+
+/* ---------- Room / Profile: shared header ---------- */
+.room-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 6px;
+}
+.back-btn {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: var(--card);
+  border: 1px solid var(--line);
+  color: var(--ink);
+  font-size: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+.room-title {
+  font-family: var(--font-display);
+  font-size: 20px;
+  font-weight: 700;
+  margin: 2px 0 0;
+  color: var(--ink);
+}
+
+/* ---------- Room: Riwayat Skor Terakhir ----------
+   Sengaja pakai --header-bg (navy di mode terang, merah di mode gelap) —
+   sama seperti header app — biar card ini tetap menonjol di mode gelap
+   (sebelumnya nyaris ketelan warna background gelap). Status "Lulus" tetap
+   dapat warna hijau solid tersendiri supaya masih gampang dibedakan
+   sekilas dari status "Belum Lulus". */
+.last-score-card {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  border-radius: 14px;
+  padding: 11px 14px;
+  margin-bottom: 14px;
+  border: none;
+  background: var(--header-bg);
+  transition: background .3s ease;
+}
+.last-score-card.pass { background: var(--success); }
+.last-score-icon { width: 20px; height: 20px; flex-shrink: 0; color: rgba(255,255,255,.8); }
+.last-score-icon svg { display: block; width: 100%; height: 100%; }
+.last-score-card.pass .last-score-icon { color: #fff; }
+.last-score-title { font-size: 12.5px; font-weight: 700; color: #fff; }
+.last-score-date { font-size: 11px; color: rgba(255,255,255,.75); margin-top: 1px; }
+
+/* ---------- Room: struktur & jumlah soal ---------- */
+.info-card {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 12px 16px;
+  font-size: 13px;
+}
+.info-card .info-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 6px 0;
+}
+.info-card .info-row + .info-row { border-top: 1px solid var(--line); }
+
+/* Struktur Ujian pakai treatment sama seperti header/Riwayat Skor (navy di
+   mode terang, merah di mode gelap) — bukan cuma dekorasi, ini card yang
+   paling penting dibaca sebelum mulai ujian, jadi sengaja dibikin paling
+   menonjol di layar Room, terutama di mode gelap. */
+.info-card.phase-card {
+  background: var(--header-bg);
+  border: none;
+  transition: background .3s ease;
+}
+.phase-card .info-row { color: #fff; }
+.phase-card .info-row + .info-row { border-top: 1px solid rgba(255,255,255,.18); }
+
+.exam-requirement-banner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  margin-top: 8px;
+  padding: 11px 16px;
+  border-radius: 12px;
+  background: var(--card);
+  border: 1.5px solid var(--accent);
+  color: var(--accent-dark);
+  font-size: 12.5px;
+}
+.exam-requirement-banner strong { font-weight: 800; }
+
+.count-options {
+  display: flex;
+  gap: 3px;
+  background: var(--primary-light);
+  border-radius: 13px;
+  padding: 4px;
+}
+.count-btn {
+  flex: 1;
+  padding: 10px 6px;
+  border: none;
+  border-radius: 10px;
+  background: transparent;
+  cursor: pointer;
+  text-align: center;
+  font-family: var(--font-ui);
+  font-size: 13.5px;
+  font-weight: 700;
+  color: var(--muted);
+  transition: background .15s, color .15s;
+}
+.count-btn.active {
+  background: var(--card);
+  color: var(--primary-fg);
+  box-shadow: 0 1px 3px rgba(0,0,0,.1);
+}
+.count-caption {
+  text-align: center;
+  font-size: 12.5px;
+  font-weight: 700;
+  color: var(--ink);
+  margin: 10px 0 0;
+}
+
+.scoring-note {
+  font-size: 11.5px;
+  color: var(--muted);
+  line-height: 1.6;
+  text-align: center;
+  margin: 3px 6px 0;
+}
+
+.profile-summary-card {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 13px 16px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.profile-summary-name { font-size: 14px; font-weight: 700; color: var(--ink); }
+.profile-summary-empty { font-size: 13px; color: var(--muted); }
+.profile-summary-link {
+  font-size: 12.5px;
+  font-weight: 700;
+  color: var(--primary-fg);
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+}
+
+/* ---------- Form (Profile screen) ---------- */
+.form-card {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  padding: 18px;
+}
+.label {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--primary-fg);
+  letter-spacing: .3px;
+  display: block;
+  margin-bottom: 6px;
+}
+.input {
+  width: 100%;
+  padding: 11px 14px;
+  border: 1.5px solid var(--line);
+  border-radius: 10px;
+  font-size: 14px;
+  font-family: inherit;
+  outline: none;
+  background: var(--card);
+  color: var(--ink);
+}
+.input:focus { border-color: var(--primary); }
+.input:focus-visible, button:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 2px;
+}
+.profile-hint {
+  font-size: 11.5px;
+  color: var(--muted);
+  line-height: 1.6;
+  margin: 10px 0 0;
+}
+
+.start-btn {
+  width: 100%;
+  margin-top: 18px;
+  padding: 14px 0;
+  background: var(--accent);
+  color: #fff;
+  border: none;
+  border-radius: 12px;
+  font-size: 14.5px;
+  font-weight: 700;
+  letter-spacing: .3px;
+  cursor: pointer;
+  transition: opacity .15s;
+  /* Supaya class ini kepakai identik di <button> maupun <a> tanpa perlu
+     inline style di HTML tiap kali dipakai sebagai tautan. */
+  display: block;
+  box-sizing: border-box;
+  text-align: center;
+  text-decoration: none;
+}
+.start-btn:disabled { opacity: .5; cursor: not-allowed; }
+/* Sama seperti .update-toast di atas: .start-btn set `display` sendiri
+   (buat dipakai sebagai <a> juga), jadi butuh override [hidden] eksplisit
+   — kalau nggak, tombol yang di-hidden dinamis (mis. "Buka Pengaturan
+   Suara", cuma buat Android) akan tetap tampil di semua device. */
+.start-btn[hidden] { display: none; }
+.start-btn.whatsapp { background: #1F9F58; }
+
+.btn-outline {
+  width: 100%;
+  padding: 12px 0;
+  background: transparent;
+  color: var(--primary-fg);
+  border: 1.5px solid var(--primary-light);
+  border-radius: 12px;
+  font-size: 13.5px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.logout-btn {
+  width: 100%;
+  margin-top: 10px;
+  padding: 12px 0;
+  background: transparent;
+  color: var(--danger);
+  border: 1.5px solid var(--danger-light);
+  border-radius: 12px;
+  font-size: 13.5px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+/* ---------- Exam ---------- */
+.exam-wrap { max-width: 560px; margin: 0 auto; }
+
+.exam-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+  padding-bottom: 13px;
+  margin-bottom: 14px;
+  border-bottom: 1px solid var(--line);
+}
+
+.exam-level-tag {
+  display: inline-block;
+  background: var(--header-bg);
+  color: #fff;
+  font-size: 11px;
+  font-weight: 700;
+  padding: 3px 10px;
+  border-radius: 20px;
+  margin-bottom: 6px;
+}
+
+.exam-section-label {
+  font-family: var(--font-display);
+  font-size: 19px;
+  font-weight: 700;
+  line-height: 1.3;
+  color: var(--ink);
+}
+
+/* Timer dikasih bingkai sendiri supaya kebaca sebagai alat ukur (kayak
+   panel waktu di ujian CBT), bukan sekadar angka yang nempel di pojok. */
+.timer-box {
+  text-align: right;
+  flex-shrink: 0;
+  padding: 5px 12px 6px;
+  border: 1.5px solid var(--line);
+  border-radius: 11px;
+  background: var(--card);
+}
+.timer-label { font-size: 10.5px; color: var(--muted); }
+.timer-value {
+  font-size: 25px;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: .01em;
+  line-height: 1.15;
+  color: var(--primary-fg);
+}
+.timer-value.warn { color: var(--danger); }
+.timer-box:has(.timer-value.warn) { border-color: var(--danger); }
+
+.progress-track { display: flex; gap: 4px; margin-bottom: 6px; }
+.progress-seg { flex: 1; height: 5px; border-radius: 3px; background: var(--line); }
+.progress-seg.done { background: var(--muted); }
+.progress-seg.current { background: var(--mark); }
+
+.section-counter {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+.counter-chip {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 5px;
+  padding: 4px 10px;
+  border-radius: 7px;
+  background: var(--primary-light);
+  font-size: 11.5px;
+}
+.counter-chip-key { color: var(--muted); }
+.counter-chip-val {
+  font-weight: 700;
+  font-size: 13px;
+  font-variant-numeric: tabular-nums;
+  color: var(--primary-fg);
+}
+.counter-chip-of { font-weight: 400; font-size: 11px; color: var(--muted); }
+
+.q-card {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  padding: 20px;
+}
+
+.q-text { font-size: 17px; line-height: 1.7; margin-bottom: 12px; }
+
+/* Choukai: tombol putar audio (TTS) */
+.play-audio-btn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 18px;
+  background: var(--primary);
+  color: #fff;
+  border: none;
+  border-radius: 10px;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  margin-bottom: 6px;
+}
+.play-audio-btn:active { opacity: .85; }
+.audio-hint {
+  font-size: 11px;
+  color: var(--muted);
+  margin-bottom: 16px;
+}
+
+/* Dokkai: kotak bacaan & tabel */
+/* ---------- Soal bergambar: ilustrasi SVG inline ----------
+   Dipakai buat soal moji-goi bergaya "gambar ini apa?" (umum di N5/N4).
+   SVG-nya sendiri yang bawa warna (navy app), jadi container cuma bingkai
+   kartu netral — konsisten di kedua tema. */
+.question-image-box {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 20px;
+  margin-bottom: 12px;
+}
+.question-image-box svg { max-width: 100%; width: 220px; height: auto; display: block; }
+/* v8.21: gambar lebar (peta/papan/tabel/grafik) pakai lebar kartu penuh. Tidak
+   ada atribut `hidden` di sini, jadi tidak butuh override [hidden]. */
+.question-image-box.wide { padding: 12px; }
+.question-image-box.wide svg { width: 100%; max-width: 420px; }
+
+.passage-box {
+  background: var(--bg);
+  border: 1px solid var(--line);
+  border-left: 4px solid var(--accent);
+  border-radius: 10px;
+  padding: 14px 16px;
+  font-size: 15px;
+  line-height: 1.8;
+  margin-bottom: 18px;
+}
+.table-box {
+  background: var(--bg);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 14px 16px;
+  margin-bottom: 18px;
+}
+.table-title {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--primary-fg);
+  margin-bottom: 8px;
+}
+.passage-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+.passage-table th, .passage-table td {
+  border: 1px solid var(--line);
+  padding: 6px 10px;
+  text-align: center;
+}
+.passage-table th {
+  background: var(--primary);
+  color: #fff;
+}
+
+.options-grid { display: flex; flex-direction: column; gap: 8px; margin-bottom: 18px; }
+
+.option-btn {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  text-align: left;
+  padding: 11px 14px;
+  border-radius: 10px;
+  border: 1.5px solid var(--line);
+  background: var(--bg);
+  font-size: 14px;
+  cursor: pointer;
+  color: var(--ink);
+  width: 100%;
+  font-family: inherit;
+  transition: background .15s, border-color .15s;
+}
+.option-btn.active {
+  background: var(--primary-light);
+  border-color: var(--mark);
+  color: var(--primary-fg);
+  font-weight: 700;
+}
+
+/* Bulatan nomor opsi meniru lembar jawaban ujian (マークシート): kosong
+   waktu belum dipilih, TERISI penuh begitu dipilih. Jadi status terjawab /
+   belum kebaca sekali lirik, bukan cuma dari beda warna latar tombol. */
+.option-letter {
+  width: 24px; height: 24px;
+  border-radius: 50%;
+  background: transparent;
+  border: 1.5px solid var(--muted);
+  color: var(--muted);
+  font-size: 12px;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  transition: background .15s, border-color .15s, color .15s;
+}
+.option-btn.active .option-letter {
+  background: var(--mark);
+  border-color: var(--mark);
+  color: #fff;
+}
+
+.nav-bar {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.nav-btn {
+  flex: 1;
+  min-width: 100px;
+  padding: 12px 10px;
+  border-radius: 10px;
+  font-weight: 700;
+  font-size: 13px;
+  cursor: pointer;
+  border: none;
+}
+.nav-btn:disabled { opacity: .35; cursor: not-allowed; }
+.prev-btn { background: var(--card); border: 1.5px solid var(--line); color: var(--ink); flex: 0 0 auto; min-width: 110px; }
+.finish-btn { background: var(--bg); border: 1.5px solid var(--accent-fg); color: var(--accent-fg); flex: 1 1 130px; }
+.next-btn.nav-btn { background: var(--mark); color: #fff; flex: 1 1 140px; }
+
+.options-grid.locked .option-btn {
+  opacity: .5;
+  cursor: not-allowed;
+  pointer-events: none;
+}
+.locked-hint {
+  font-size: 12.5px;
+  color: var(--danger);
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+/* Warna dulu hardcoded terang (#FFF6DD / #E8D9AE) — di mode gelap jadi
+   blok kuning menyala yang nyakitin mata. Sekarang solid amber yang sama
+   di kedua tema, konsisten dengan voice-warning-card. */
+.audio-fail-hint {
+  font-size: 12px;
+  color: #fff;
+  background: #8A5A00;
+  border: none;
+  border-radius: 8px;
+  padding: 9px 12px;
+  margin-bottom: 12px;
+  line-height: 1.5;
+}
+
+/* ---------- Soal Tebak-Kanji (表記/orthography) ---------- */
+.underline-word {
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 3px;
+  font-weight: 700;
+  color: var(--primary-fg);
+}
+.kanji-instruction {
+  font-size: 12.5px;
+  color: var(--muted);
+  font-weight: 400;
+  margin-top: 6px;
+}
+
+/* ---------- Result ---------- */
+.result-wrap { max-width: 560px; margin: 0 auto; }
+
+.result-header { text-align: center; margin-bottom: 16px; }
+.result-title {
+  font-family: var(--font-display);
+  font-size: 26px;
+  color: var(--ink);
+  margin: 0 0 4px;
+  font-weight: 800;
+}
+.result-sub { font-size: 12.5px; color: var(--muted); }
+
+/* ---------- Vonis hasil ----------
+   Elemen paling dominan di layar Hasil: jawaban atas "aku lulus atau nggak".
+   Warnanya solid (bukan transparan) supaya sama jelasnya di terang & gelap,
+   dan angkanya dibikin besar karena itu yang paling dicari. */
+.verdict {
+  grid-column: 1 / -1;
+  border-radius: 16px;
+  padding: 20px 18px 18px;
+  text-align: center;
+  color: #fff;
+  background: var(--verdict-bg);
+}
+.verdict.pass { --verdict-bg: #14663C; }
+.verdict.mid  { --verdict-bg: #8A5A00; }
+.verdict.fail { --verdict-bg: #8E2422; }
+.verdict-head {
+  font-family: var(--font-display);
+  font-size: 26px;
+  font-weight: 800;
+  line-height: 1.1;
+}
+.verdict-score {
+  font-size: 40px;
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+  line-height: 1.1;
+  margin-top: 6px;
+}
+.verdict-max { font-size: 18px; font-weight: 500; opacity: .75; }
+.verdict-note {
+  font-size: 12.5px;
+  line-height: 1.5;
+  opacity: .88;
+  margin-top: 7px;
+}
+
+.score-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin-bottom: 18px;
+}
+.score-card {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 14px 16px;
+}
+.score-card.total { background: var(--mark); color: #fff; border: none; }
+.score-card-label { font-size: 11.5px; color: var(--muted); margin-bottom: 4px; }
+.score-card.total .score-card-label { color: rgba(255,255,255,0.75); }
+.score-card-value { font-size: 24px; font-weight: 700; color: var(--ink); }
+.score-card.total .score-card-value { color: #fff; }
+.score-card-max { font-size: 13px; font-weight: 400; color: var(--muted); }
+.score-card.total .score-card-max { color: rgba(255,255,255,0.75); }
+.score-card-min { font-size: 11px; margin-top: 4px; font-weight: 700; }
+
+/* ---------- Score view khusus JFT-Basic ---------- */
+.jft-phase-breakdown {
+  grid-column: 1 / -1;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 14px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.jft-phase-breakdown-title { font-size: 11px; color: var(--muted); margin-bottom: 2px; }
+.jft-phase-row { display: grid; grid-template-columns: 1fr 2fr auto; align-items: center; gap: 10px; }
+.jft-phase-label { font-size: 12px; color: var(--ink); }
+.jft-phase-bar { height: 7px; border-radius: 4px; background: var(--primary-light); overflow: hidden; }
+.jft-phase-bar-fill { height: 100%; background: var(--mark); border-radius: 4px; }
+.jft-phase-pct { font-size: 12px; font-weight: 700; color: var(--ink); white-space: nowrap; }
+.jft-phase-count { font-weight: 400; color: var(--muted); }
+
+.disclaimer {
+  font-size: 11px;
+  color: var(--muted);
+  text-align: center;
+  font-style: italic;
+  line-height: 1.6;
+  margin-bottom: 18px;
+  padding: 0 10px;
+}
+
+.result-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  align-items: center;
+}
+.download-btn, .restart-btn {
+  padding: 13px 24px;
+  border-radius: 12px;
+  font-weight: 700;
+  font-size: 13.5px;
+  cursor: pointer;
+  width: 100%;
+  max-width: 320px;
+}
+.download-btn {
+  background: var(--accent);
+  color: #fff;
+  border: none;
+}
+.restart-btn {
+  background: var(--card);
+  border: 1.5px solid var(--primary);
+  color: var(--primary-fg);
+}
+
+/* ---------- Sertifikat Inline (langsung terlihat, tanpa download) ---------- */
+.certificate-inline {
+  margin: 20px 0;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 6px 24px rgba(22,40,63,.14);
+}
+.cert-sheet {
+  background: #fff;
+  border: 3px solid var(--primary);
+  box-shadow: 0 0 0 6px #fff, 0 0 0 7px var(--accent);
+  font-family: var(--font-display);
+  position: relative;
+  overflow: hidden;
+}
+.cert-band {
+  background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+  color: #fff;
+  padding: 22px;
+  text-align: center;
+  border-bottom: 4px solid var(--accent);
+  position: relative;
+}
+.cert-band-logo {
+  width: 44px;
+  height: 44px;
+  margin-bottom: 8px;
+  border-radius: 10px;
+  background: #fff;
+  padding: 4px;
+}
+.cert-band h1 { margin: 0; font-size: 21px; letter-spacing: .8px; }
+.cert-band p { margin: 5px 0 0; font-size: 12px; }
+.cert-disc { font-size: 9.5px; font-style: italic; color: rgba(255,255,255,0.7); margin-top: 9px; }
+.cert-body { padding: 22px 24px; position: relative; }
+.cert-watermark-body {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 260px;
+  height: 260px;
+  transform: translate(-50%, -50%);
+  opacity: 0.045;
+  pointer-events: none;
+  z-index: 0;
+}
+.cert-body h2 { color: var(--primary); text-align: center; font-size: 17px; margin-top: 0; letter-spacing: .5px; position: relative; z-index: 1; }
+/* PENTING: sertifikat ini kertasnya SELALU putih (background: #fff di
+   .cert-sheet), berapa pun tema app-nya. Jadi warna teks di dalamnya HARUS
+   fixed (bukan var(--ink)/var(--muted)) — soalnya di mode gelap, --ink jadi
+   nyaris putih dan --muted jadi abu terang, yang kalau dipakai di atas
+   kertas putih bikin teks nyaris tak kebaca ("abu-abu transparan"). Nilai
+   fixed di bawah ini SENGAJA sama seperti versi cetak/print (lihat
+   btnPrint di app.js) supaya tampilan inline & hasil cetak konsisten. */
+table.cert-info { width: 100%; margin: 16px 0; font-size: 13px; position: relative; z-index: 1; }
+table.cert-info td { padding: 4px 0; }
+table.cert-info td.k { color: #757575; width: 150px; }
+table.cert-info td.v { font-weight: bold; color: #1C1C1C; }
+table.cert-scores { width: 100%; border-collapse: collapse; margin-top: 16px; position: relative; z-index: 1; }
+table.cert-scores th { background: var(--primary); color: #fff; padding: 8px; font-size: 11px; letter-spacing: .4px; }
+table.cert-scores td { border: 1px solid #E7E7E7; text-align: center; padding: 10px 6px; }
+.pc-label { font-size: 10px; color: #757575; margin-bottom: 4px; }
+.pc-value { font-size: 17px; font-weight: bold; color: #1C1C1C; }
+
+.cert-seal {
+  width: 76px;
+  height: 76px;
+  float: right;
+  margin-top: -12px;
+  position: relative;
+  z-index: 1;
+}
+.cert-seal-ring {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  border: 2px solid var(--accent);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  transform: rotate(-8deg);
+  box-shadow: 0 0 0 2.5px #fff, 0 0 0 4px var(--accent);
+}
+.cert-seal.fail .cert-seal-ring {
+  border-color: #9E9E9E;
+  box-shadow: 0 0 0 2.5px #fff, 0 0 0 4px #9E9E9E;
+}
+.cert-seal-text { font-size: 11px; font-weight: bold; color: var(--accent); line-height: 1.2; }
+.cert-seal.fail .cert-seal-text { color: #6B6B6B; }
+.cert-seal-sub { font-size: 5.5px; letter-spacing: .8px; color: var(--accent); margin-top: 2px; }
+.cert-seal.fail .cert-seal-sub { color: #6B6B6B; }
+
+.cert-signature { margin-top: 36px; position: relative; z-index: 1; }
+.cert-sign-line { width: 150px; border-top: 1.5px solid #1C1C1C; margin-bottom: 5px; }
+.cert-sign-name { font-size: 12px; font-weight: bold; color: var(--primary); }
+.cert-sign-role { font-size: 10px; color: #757575; }
+
+.cert-footer {
+  font-size: 9px;
+  font-style: italic;
+  color: #757575;
+  text-align: center;
+  margin-top: 22px;
+  line-height: 1.5;
+  position: relative;
+  z-index: 1;
+}
+
+@media (max-width: 420px) {
+  .cert-band h1 { font-size: 17px; }
+  .cert-body { padding: 16px; }
+  table.cert-info td.k { width: 110px; font-size: 11px; }
+  .cert-watermark-body { width: 200px; height: 200px; }
+}
+@media (max-width: 420px) {
+  .brand-title { font-size: 17px; }
+  .q-card, .form-card { padding: 16px; }
+  .score-grid { grid-template-columns: 1fr; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .screen { animation: none; }
+}
+
+/* ---------- Custom Confirm Modal (bukan native browser confirm) ---------- */
+.confirm-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(43, 39, 64, 0.55);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  padding: 20px;
+  animation: fadeIn .15s ease;
+}
+/* Specificity lebih tinggi dari .confirm-overlay supaya atribut [hidden]
+   benar-benar menyembunyikan modal, tidak ke-override oleh display:flex
+   di atas (author CSS normal lebih kuat dari default UA stylesheet). */
+.confirm-overlay[hidden] {
+  display: none;
+}
+.confirm-box {
+  background: var(--card);
+  border-radius: 16px;
+  padding: 24px;
+  max-width: 380px;
+  width: 100%;
+  box-shadow: 0 12px 40px rgba(43,39,64,.3);
+  border-top: 4px solid var(--accent);
+}
+.confirm-message {
+  font-size: 15px;
+  line-height: 1.6;
+  color: var(--ink);
+  margin: 0 0 20px;
+}
+
+/* ---------- Panduan Pasang Suara Jepang (TTS) ---------- */
+.voice-guide-box { text-align: left; }
+.voice-guide-title {
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--ink);
+  margin: 0 0 8px;
+}
+.voice-guide-desc {
+  font-size: 12px;
+  color: var(--muted);
+  line-height: 1.6;
+  margin: 0 0 14px;
+}
+.voice-guide-steps {
+  margin: 0 0 16px;
+  padding-left: 20px;
+  font-size: 12.5px;
+  line-height: 1.8;
+  color: var(--ink);
+}
+.voice-guide-steps li { margin-bottom: 4px; }
+#btn-voice-guide-settings { margin-bottom: 10px; }
+#btn-voice-guide-close.confirm-cancel { width: 100%; }
+
+/* ---------- Room: peringatan proaktif suara Jepang belum ada ----------
+   Sebelumnya translucent (var(--n2-bg)) — kurang jelas terutama di mode
+   gelap. Sekarang solid amber fixed di kedua tema, konsisten dengan
+   treatment "card penting harus solid, bukan transparan" di seluruh app. */
+.voice-warning-card {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  border-radius: 14px;
+  padding: 11px 14px;
+  margin-bottom: 14px;
+  border: none;
+  background: #8A5A00;
+}
+.voice-warning-icon { width: 20px; height: 20px; flex-shrink: 0; color: rgba(255,255,255,.85); }
+.voice-warning-icon svg { display: block; width: 100%; height: 100%; }
+.voice-warning-text { font-size: 12px; color: #fff; line-height: 1.5; flex: 1; }
+.voice-warning-btn {
+  border: none;
+  background: none;
+  color: #fff;
+  font-size: 11.5px;
+  font-weight: 700;
+  text-decoration: underline;
+  cursor: pointer;
+  flex-shrink: 0;
+  padding: 0;
+}
+.confirm-actions {
+  display: flex;
+  gap: 10px;
+}
+.confirm-btn {
+  flex: 1;
+  padding: 11px 0;
+  border-radius: 10px;
+  font-weight: 700;
+  font-size: 13.5px;
+  cursor: pointer;
+  border: none;
+}
+.confirm-cancel {
+  background: var(--bg);
+  border: 1.5px solid var(--line);
+  color: var(--ink);
+}
+.confirm-ok {
+  background: var(--primary);
+  color: #fff;
+}
+
+/* ---------- Soal Percakapan (dialogue completion) ---------- */
+.dialogue-box {
+  margin-bottom: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.dialogue-turn { max-width: 88%; }
+.dialogue-turn.speaker-1 { align-self: flex-end; }
+.dialogue-speaker {
+  font-size: 10.5px;
+  font-weight: 700;
+  color: var(--muted);
+  margin-bottom: 3px;
+  padding: 0 4px;
+}
+.dialogue-turn.speaker-1 .dialogue-speaker { text-align: right; }
+.dialogue-bubble {
+  background: var(--bg);
+  border: 1px solid var(--line);
+  border-radius: 14px 14px 14px 4px;
+  padding: 10px 14px;
+  font-size: 14.5px;
+  line-height: 1.6;
+}
+.dialogue-turn.speaker-1 .dialogue-bubble {
+  background: var(--primary-light);
+  border-radius: 14px 14px 4px 14px;
+}
+.dialogue-turn.speaker-2 .dialogue-bubble {
+  background: #FFF6E8;
+  border-color: #F0DFB8;
+}
+.dialogue-blank {
+  font-weight: 700;
+  color: var(--accent-dark);
+  letter-spacing: 1px;
+}
+
+/* ---------- Splash / Loading Screen ---------- */
+.splash-wrap {
+  min-height: 100vh;
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  background: var(--bg);
+  padding: 20px;
+}
+.splash-logo-ring {
+  width: 108px;
+  height: 108px;
+  border-radius: 28px;
+  background: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 8px 28px rgba(22,40,63,.16), 0 0 0 1px var(--line);
+  margin-bottom: 18px;
+  animation: splashPop .5s cubic-bezier(.34,1.56,.64,1);
+}
+.splash-logo { width: 84px; height: 84px; object-fit: contain; }
+@keyframes splashPop {
+  from { transform: scale(.85); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
+.splash-title {
+  font-family: var(--font-display);
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--primary-fg);
+  margin: 0;
+  letter-spacing: .3px;
+}
+.splash-tagline {
+  font-size: 12.5px;
+  color: var(--accent);
+  font-weight: 600;
+  letter-spacing: 1px;
+  margin: 2px 0 28px;
+}
+.splash-bar {
+  width: 140px;
+  height: 4px;
+  background: var(--line);
+  border-radius: 4px;
+  overflow: hidden;
+  margin-bottom: 14px;
+}
+.splash-bar-fill {
+  width: 40%;
+  height: 100%;
+  background: linear-gradient(90deg, var(--primary), var(--accent));
+  border-radius: 4px;
+  animation: splashBar 1.1s ease-in-out infinite;
+}
+@keyframes splashBar {
+  0% { transform: translateX(-100%); }
+  100% { transform: translateX(350%); }
+}
+.loading-text { font-size: 12.5px; color: var(--muted); }
+
+@media (prefers-reduced-motion: reduce) {
+  .splash-logo-ring { animation: none; }
+  .splash-bar-fill { animation: none; width: 60%; }
+}
+
+/* ---------- Auth Screen ---------- */
+.auth-tabs {
+  display: flex;
+  gap: 6px;
+  margin-bottom: 16px;
+  background: var(--bg);
+  padding: 4px;
+  border-radius: 12px;
+}
+.auth-tab {
+  flex: 1;
+  padding: 9px 0;
+  border-radius: 9px;
+  border: none;
+  background: transparent;
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--muted);
+  cursor: pointer;
+  font-family: var(--font-ui);
+}
+.auth-tab.active { background: var(--card); color: var(--primary-fg); box-shadow: 0 1px 3px rgba(0,0,0,.08); }
+
+.auth-error {
+  font-size: 12.5px;
+  color: var(--danger);
+  background: var(--danger-light);
+  border-radius: 8px;
+  padding: 8px 12px;
+  margin-top: 12px;
+  line-height: 1.5;
+}
+.auth-error[hidden] { display: none; }
+
+.link-btn {
+  display: block;
+  width: 100%;
+  margin-top: 12px;
+  background: none;
+  border: none;
+  color: var(--primary-fg);
+  font-size: 12.5px;
+  font-weight: 700;
+  cursor: pointer;
+  text-align: center;
+  padding: 6px 0;
+}
+
+/* ---------- Paywall Screen ---------- */
+.paywall-text {
+  font-size: 13.5px;
+  color: var(--ink);
+  line-height: 1.7;
+  margin: 0 0 14px;
+}
+.paywall-text strong { color: var(--primary-fg); }
+
+/* ---------- Badge harga (kartu "beli akses") ----------
+   Ini momen konversi sebenarnya di screen ini, jadi angkanya sengaja
+   dibikin paling besar & pertama dilihat — bukan nyempil di tengah
+   kalimat seperti sebelumnya. */
+.price-badge {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  margin-bottom: 12px;
+}
+.price-badge-amount {
+  font-family: var(--font-display);
+  font-size: 28px;
+  font-weight: 800;
+  color: var(--ink);
+}
+.price-badge-note { font-size: 12px; color: var(--muted); }
+
+/* ---------- Account info card (Profile screen) ---------- */
+.account-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 5px 0;
+}
+.account-row + .account-row { border-top: 1px solid var(--line); }
+.premium-badge {
+  font-size: 10.5px;
+  font-weight: 700;
+  padding: 2px 8px;
+  border-radius: 20px;
+  background: var(--success-light);
+  color: var(--success);
+}
+.id-note {
+  font-size: 9.5px;
+  font-weight: 400;
+  color: var(--muted);
+  font-style: italic;
+}
+
+/* ---------- Pembayaran Manual (QRIS + WhatsApp) ---------- */
+.qris-box {
+  display: flex;
+  justify-content: center;
+  padding: 16px;
+  background: var(--bg);
+  border-radius: 12px;
+  margin-bottom: 12px;
+}
+.qris-box img {
+  max-width: 220px;
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  background: #fff;
+  cursor: zoom-in;
+  transition: transform .15s ease;
+}
+.qris-box img:active {
+  transform: scale(.97);
+}
+
+/* ---------- QRIS Zoom Lightbox ---------- */
+.qris-lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 999;
+  background: rgba(7, 10, 20, .92);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  animation: fadeIn .18s ease;
+  cursor: zoom-out;
+}
+.qris-lightbox[hidden] { display: none; }
+.qris-lightbox img {
+  max-width: min(92vw, 420px);
+  width: 100%;
+  height: auto;
+  border-radius: 14px;
+  background: #fff;
+  box-shadow: 0 12px 40px rgba(0,0,0,.5);
+  cursor: default;
+}
+.qris-lightbox-close {
+  position: absolute;
+  top: 18px;
+  right: 18px;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  border: 1px solid rgba(255,255,255,.25);
+  background: rgba(255,255,255,.08);
+  color: #fff;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.qris-lightbox-close:hover { background: rgba(255,255,255,.18); }
+.payment-steps {
+  font-size: 12.5px;
+  color: var(--muted);
+  line-height: 1.8;
+  padding-left: 18px;
+  margin: 10px 0 14px;
+}
+#payment-bank-info {
+  font-weight: 700;
+  color: var(--primary-fg);
+  text-align: center;
+  background: var(--primary-light);
+  padding: 8px 12px;
+  border-radius: 8px;
+}
+
+/* ---------- Riwayat Simulasi (v8.20) ----------
+   Semua warna lewat token yang sudah ikut tema (--card/--line/--ink/--muted/
+   --mark). Pill vonis sengaja SOLID dan fixed di kedua tema (pola sama
+   seperti .verdict) supaya kontras teks putihnya tidak ambruk di mode gelap.
+   Tidak ada elemen di sini yang dikontrol atribut `hidden`, jadi tidak butuh
+   override [hidden]; tombol hapus disembunyikan lewat style.display. */
+.history-open-btn { margin-top: 10px; }
+.history-sub {
+  font-size: 12px;
+  color: var(--muted);
+  margin: 4px 0 14px;
+}
+.history-filter {
+  display: flex;
+  gap: 8px;
+  overflow-x: auto;
+  padding-bottom: 4px;
+  margin-bottom: 12px;
+}
+.history-filter:empty { display: none; }
+.history-chip {
+  flex-shrink: 0;
+  padding: 7px 14px;
+  border-radius: 999px;
+  border: 1.5px solid var(--line);
+  background: var(--card);
+  color: var(--ink);
+  font-size: 12.5px;
+  font-weight: 700;
+  cursor: pointer;
+}
+.history-chip.active {
+  background: var(--mark);
+  border-color: var(--mark);
+  color: #fff;
+}
+.history-stats {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 14px;
+}
+.history-stat {
+  flex: 1;
+  min-width: 0;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 12px 8px;
+  text-align: center;
+}
+.history-stat-value {
+  font-family: var(--font-display);
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--ink);
+  line-height: 1.2;
+}
+.history-stat-max { font-size: 12px; font-weight: 500; color: var(--muted); }
+.history-stat-label { font-size: 11px; color: var(--muted); margin-top: 3px; }
+.history-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 12px 14px;
+  margin-bottom: 10px;
+}
+.history-item-main { flex: 1; min-width: 0; }
+.history-item-score {
+  font-size: 16px;
+  font-weight: 800;
+  color: var(--ink);
+}
+.history-item-max { font-size: 12px; font-weight: 500; color: var(--muted); }
+.history-item-meta {
+  font-size: 11.5px;
+  color: var(--muted);
+  margin-top: 2px;
+}
+.history-pill {
+  flex-shrink: 0;
+  max-width: 44%;
+  padding: 5px 10px;
+  border-radius: 999px;
+  color: #fff;
+  font-size: 11px;
+  font-weight: 700;
+  text-align: center;
+  line-height: 1.3;
+}
+.history-pill.pass { background: #14663C; }
+.history-pill.mid  { background: #8A5A00; }
+.history-pill.fail { background: #8E2422; }
+.history-empty {
+  background: var(--card);
+  border: 1px dashed var(--line);
+  border-radius: 14px;
+  padding: 28px 18px;
+  text-align: center;
+  margin-bottom: 14px;
+}
+.history-empty-title { font-weight: 700; color: var(--ink); margin: 0 0 4px; font-size: 14px; }
+.history-empty-text { font-size: 12.5px; color: var(--muted); margin: 0; line-height: 1.6; }
+
+/* ---------- Label versi "JLPT Simulation 2.0" (v8.30) ----------
+   Tiga bentuk: .ver-badge (pil kecil di header Home), .ver-tag (teks "2.0" di
+   splash & cover login), .app-version (baris teks di bawah layar Profil).
+   Warna lewat token tema; tidak ada atribut `hidden`, jadi tak perlu rule [hidden]. */
+.ver-badge {
+  display: inline-block;
+  vertical-align: middle;
+  margin-left: 6px;
+  padding: 1px 8px;
+  border-radius: 999px;
+  background: rgba(255,255,255,.22);
+  border: 1px solid rgba(255,255,255,.55);
+  color: inherit;
+  font-family: var(--font-ui);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: .4px;
+  line-height: 1.5;
+}
+.ver-tag {
+  display: inline-block;
+  margin-left: 4px;
+  padding: 0 7px;
+  border-radius: 8px;
+  background: rgba(255,255,255,.2);
+  border: 1px solid rgba(255,255,255,.5);
+  font-size: .62em;
+  font-weight: 800;
+  vertical-align: .18em;
+  letter-spacing: .3px;
+}
+.app-version {
+  margin: 18px 0 2px;
+  text-align: center;
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--muted);
+  letter-spacing: .3px;
+}
+
+/* Embedded in MNN Learning: theme follows the host app */
+#btn-theme-toggle { display: none !important; }
+
+/* ============================================================
+   MNN Learning skin — makes the exam module look like part of the
+   app instead of a separate product: same palette, same fonts,
+   light page bar (like Bunpou detail), surface cards, red CTA.
+   ============================================================ */
+:root {
+  --primary: #1c3a5e;
+  --primary-dark: #122a45;
+  --primary-light: #e8edf3;
+  --accent: #c0392b;
+  --accent-dark: #a5281c;
+  --accent-fg: #c0392b;
+  --mark: #1c3a5e;
+  --bg: #f5f5f7;
+  --card: #ffffff;
+  --line: rgba(0,0,0,.08);
+  --ink: #1a1a2e;
+  --muted: #7a7a99;
+  --font-ui: "DM Sans", "Noto Sans JP", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-display: "DM Sans", "Noto Sans JP", system-ui, sans-serif;
+  --shadow-card: 0 2px 10px rgba(20,20,40,.06), 0 1px 2px rgba(20,20,40,.04);
+}
+[data-theme="dark"] {
+  --primary-light: rgba(255,255,255,.07);
+  --bg: #0a1830;
+  --card: #122a48;
+  --line: rgba(255,255,255,.10);
+  --ink: #f5f8ff;
+  --muted: #8ea3c2;
+  --mark: #7fb0ff;
+  --shadow-card: none;
+}
+body, html { background: var(--bg); font-family: var(--font-ui); }
+
+/* page bar — same family as the Bunpou detail top bar */
+.top-nav {
+  background: var(--card);
+  color: var(--ink);
+  border-bottom: 1px solid var(--line);
+  margin: -16px -16px 18px;
+}
+.top-nav-inner { padding: max(10px, env(safe-area-inset-top)) 14px 10px; }
+.brand { gap: 10px; min-width: 0; }
+.brand-title { font-size: 15px; font-weight: 800; color: var(--ink); }
+.brand-sub { font-size: 11px; font-weight: 600; opacity: 1; color: var(--muted); }
+.icon-btn {
+  width: 34px; height: 34px; border-radius: 11px;
+  background: var(--bg); color: var(--ink);
+  border: 1px solid var(--line);
+}
+[data-theme="dark"] .icon-btn { background: rgba(255,255,255,.06); }
+.header-actions { gap: 6px; }
+
+/* section heading instead of the exam-paper masthead */
+.masthead { border-bottom: none; box-shadow: none; padding: 2px 2px 0; margin-bottom: 18px; }
+[data-theme="dark"] .masthead { border-bottom: none; box-shadow: none; }
+.masthead-jp { font-family: var(--font-ui); font-size: 10.5px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); }
+.masthead-title { font-size: 24px; font-weight: 800; letter-spacing: -.02em; }
+.masthead-note { font-size: 12.5px; }
+
+/* cards */
+.level-card, .form-card, .tip-card, .welcome-card, .room-card, .history-item, .stat-card, .score-card {
+  border-radius: 16px;
+}
+.level-card, .form-card { box-shadow: var(--shadow-card); }
+.level-card:hover { border-color: var(--primary); }
+
+/* primary CTA = MNN red */
+.start-btn { background: var(--accent); border-radius: 14px; font-weight: 800; }
+.start-btn:disabled { opacity: .5; }
+a.start-btn { background: var(--accent); }
+.btn-outline { border-radius: 14px; }
+.back-btn {
+  width: 34px; height: 34px; border-radius: 11px;
+  background: var(--card); color: var(--ink); border: 1px solid var(--line);
+}
+.room-title { font-weight: 800; }
+.exam-section-label, .exam-header h2 { font-family: var(--font-ui); font-weight: 800; }
+
+/* ---- soften the dark navy/red panels: use MNN surface cards with an accent edge ---- */
+.tip-card { background: var(--card); border: 1px solid var(--line); border-left: 3px solid var(--accent); box-shadow: var(--shadow-card); }
+.tip-icon { color: var(--accent); }
+.tip-text { color: var(--ink); }
+.last-score-card { background: var(--card); border: 1px solid var(--line); border-left: 3px solid var(--primary-fg, var(--primary)); box-shadow: var(--shadow-card); }
+.last-score-card.pass { background: var(--card); border-left-color: var(--success); }
+.last-score-icon { color: var(--primary-fg, var(--primary)); }
+.last-score-card.pass .last-score-icon { color: var(--success); }
+.last-score-title { color: var(--ink); }
+.last-score-date { color: var(--muted); }
+.info-card.phase-card { background: var(--card); border: 1px solid var(--line); box-shadow: var(--shadow-card); }
+.phase-card .info-row { color: var(--ink); }
+.phase-card .info-row + .info-row { border-top: 1px solid var(--line); }
+[data-theme="dark"] .tip-icon { color: #ff8a97; }
+[data-theme="dark"] .last-score-icon { color: #9db6e0; }
+.tutorial-ok, .confirm-ok { background: var(--accent); }
+
+/* ============================================================
+   Exam module shell — one page, MNN-style (replaces the separate
+   header / profile / paywall screens of the standalone app).
+   ============================================================ */
+.top-nav, .masthead, .level-group-head { display: none; }
+
+.ex-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; margin: 2px 0 16px; }
+.ex-head-text { min-width: 0; }
+.ex-kicker { margin: 0 0 4px; font-size: 10.5px; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); }
+.ex-title { margin: 0; font-size: 25px; font-weight: 800; letter-spacing: -.02em; color: var(--ink); line-height: 1.15; }
+.ex-sub { margin: 6px 0 0; font-size: 12.5px; line-height: 1.5; color: var(--muted); }
+.ex-help {
+  flex-shrink: 0; width: 34px; height: 34px; border-radius: 11px; margin-top: 2px;
+  border: 1px solid var(--line); background: var(--card); color: var(--ink);
+  font-size: 15px; font-weight: 800; cursor: pointer; box-shadow: var(--shadow-card);
+}
+
+/* tabs — same pill switch as the Josuushi page */
+.ex-tabs { display: flex; gap: 4px; padding: 4px; margin-bottom: 14px; background: var(--card); border: 1px solid var(--line); border-radius: 14px; box-shadow: var(--shadow-card); }
+.ex-tab { flex: 1; padding: 10px 8px; border: none; border-radius: 10px; background: transparent; color: var(--muted); font-family: var(--font-ui); font-size: 13px; font-weight: 700; cursor: pointer; transition: background .15s, color .15s; }
+.ex-tab.active { background: var(--accent); color: #fff; }
+
+/* summary strip */
+.ex-stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-bottom: 14px; }
+.ex-stats:empty { display: none; }
+.ex-stat { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 12px 10px; text-align: center; box-shadow: var(--shadow-card); }
+.ex-stat-value { font-size: 20px; font-weight: 800; color: var(--ink); line-height: 1.1; }
+.ex-stat-label { margin-top: 3px; font-size: 10.5px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; color: var(--muted); }
+
+/* exam cards */
+#level-cards { display: flex; flex-direction: column; gap: 10px; }
+.level-card { display: flex; align-items: center; gap: 14px; width: 100%; padding: 14px; text-align: left; background: var(--card); border: 1px solid var(--line); border-radius: 16px; box-shadow: var(--shadow-card); margin: 0; cursor: pointer; font-family: var(--font-ui); color: var(--ink); }
+.level-card .level-badge { width: 48px; height: 48px; border-radius: 14px; display: flex; align-items: center; justify-content: center; font-size: 15px; font-weight: 800; flex-shrink: 0; }
+.level-info { flex: 1; min-width: 0; }
+.level-name { margin: 0; font-size: 15px; font-weight: 800; color: var(--ink); }
+.level-sub { margin: 2px 0 0; font-size: 12px; color: var(--muted); }
+.level-best { margin: 5px 0 0; font-size: 11px; font-weight: 700; display: inline-block; padding: 2px 8px; border-radius: 99px; }
+.level-best.pass { color: var(--success); background: var(--success-light); }
+.level-best.fail { color: var(--accent); background: var(--danger-light); }
+.level-right { flex-shrink: 0; display: flex; align-items: center; }
+.level-right .chevron { font-size: 22px; color: var(--muted); }
+.level-premium { display: inline-flex; align-items: center; gap: 5px; padding: 5px 10px; border-radius: 99px; font-size: 11px; font-weight: 800; color: var(--accent); background: var(--danger-light); }
+.level-premium svg { width: 12px; height: 12px; }
+.level-card.locked { opacity: 1; }
+.level-card.locked .level-badge { filter: grayscale(.25); opacity: .75; }
+
+.tip-card { margin-top: 14px; }
+#tab-history .history-sub { margin: 14px 2px 10px; font-size: 11.5px; color: var(--muted); text-align: center; }
+#tab-history .history-filter { margin-bottom: 10px; }
+.tutorial-card { margin-bottom: 14px; }
+
+/* room page bar — in-page, like the Bunpou detail bar */
+.ex-bar { display: flex; align-items: center; gap: 12px; margin: 0 0 16px; }
+.ex-back { width: 34px; height: 34px; border-radius: 11px; border: 1px solid var(--line); background: var(--card); color: var(--ink); display: flex; align-items: center; justify-content: center; cursor: pointer; flex-shrink: 0; box-shadow: var(--shadow-card); }
+.ex-bar-mid { flex: 1; min-width: 0; }
+.ex-bar-title { margin: 0; font-size: 18px; font-weight: 800; color: var(--ink); line-height: 1.2; }
+.ex-bar-sub { margin: 1px 0 0; font-size: 11px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
+.ex-bar .exam-level-tag { margin: 0; flex-shrink: 0; }
+#screen-room .input { width: 100%; box-sizing: border-box; padding: 13px 14px; border-radius: 14px; border: 1px solid var(--line); background: var(--card); color: var(--ink); font-family: var(--font-ui); font-size: 14px; margin-bottom: 18px; }
+#screen-room .input:focus { outline: 2px solid var(--accent); outline-offset: 1px; }
+#screen-room .section-label { margin-top: 18px; }
+
+/* ============================================================
+   Room — exam format / question set / mode / history (navy)
+   ============================================================ */
+:root { --rm-navy: #1c3a5e; --rm-tint: rgba(28,58,94,.07); --rm-tint-line: rgba(28,58,94,.14); }
+[data-theme="dark"] { --rm-navy: #2f5a94; --rm-tint: rgba(255,255,255,.06); --rm-tint-line: rgba(255,255,255,.12); }
+
+.rm-card { background: var(--rm-tint); border: 1px solid var(--rm-tint-line); border-radius: 18px; padding: 16px; }
+.rm-h { margin: 0 0 12px; font-size: 16px; font-weight: 800; color: var(--ink); }
+.rm-steps { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 12px; }
+.rm-step { display: flex; align-items: flex-start; gap: 12px; }
+.rm-step-n { width: 22px; height: 22px; border-radius: 50%; background: var(--rm-navy); color: #fff; font-size: 11.5px; font-weight: 800; display: flex; align-items: center; justify-content: center; flex-shrink: 0; margin-top: 1px; }
+.rm-step-name { font-size: 14px; font-weight: 800; color: var(--ink); line-height: 1.3; }
+.rm-step-sub { font-size: 11.5px; color: var(--muted); margin-top: 1px; }
+.rm-rule { margin: 14px 0 0; font-size: 12px; line-height: 1.6; color: var(--rm-navy); }
+[data-theme="dark"] .rm-rule { color: #b9cdea; }
+
+.rm-label { margin: 20px 2px 8px; font-size: 12px; font-weight: 800; color: var(--ink); letter-spacing: .01em; }
+
+.rm-sets { display: flex; gap: 4px; padding: 4px; overflow-x: auto; background: var(--card); border: 1px solid var(--line); border-radius: 14px; scrollbar-width: none; }
+.rm-sets::-webkit-scrollbar { display: none; }
+.rm-set { flex: 1 0 auto; min-width: 58px; padding: 10px 12px; border: none; border-radius: 10px; background: transparent; color: var(--muted); font-family: var(--font-ui); font-size: 12.5px; font-weight: 700; cursor: pointer; white-space: nowrap; transition: background .15s, color .15s; }
+.rm-set.active { background: var(--rm-navy); color: #fff; }
+
+.rm-modes { display: flex; flex-direction: column; gap: 8px; }
+.rm-mode { display: flex; align-items: center; gap: 12px; width: 100%; padding: 14px; text-align: left; background: var(--rm-tint); border: 1.5px solid transparent; border-radius: 14px; cursor: pointer; font-family: var(--font-ui); color: var(--ink); }
+.rm-mode.active { border-color: var(--rm-navy); background: var(--card); box-shadow: var(--shadow-card); }
+.rm-radio { width: 18px; height: 18px; border-radius: 50%; border: 2px solid var(--muted); flex-shrink: 0; position: relative; box-sizing: border-box; }
+.rm-mode.active .rm-radio { border-color: var(--rm-navy); }
+.rm-mode.active .rm-radio::after { content: ""; position: absolute; inset: 3px; border-radius: 50%; background: var(--rm-navy); }
+.rm-mode-text { display: flex; flex-direction: column; gap: 2px; }
+.rm-mode-name { font-size: 14px; font-weight: 800; }
+.rm-mode-meta { font-size: 11.5px; color: var(--muted); }
+
+.rm-start { display: block; width: 100%; margin-top: 18px; padding: 15px; border: none; border-radius: 14px; background: var(--rm-navy); color: #fff; font-family: var(--font-ui); font-size: 15px; font-weight: 800; cursor: pointer; box-shadow: 0 6px 16px rgba(28,58,94,.25); }
+.rm-start:disabled { opacity: .5; }
+.rm-note { margin: 12px 4px 0; font-size: 11.5px; line-height: 1.55; color: var(--muted); text-align: center; }
+
+.rm-history { display: flex; flex-direction: column; gap: 6px; padding-bottom: 8px; }
+.rm-hrow { display: flex; justify-content: space-between; align-items: center; gap: 10px; padding: 11px 14px; background: var(--rm-tint); border-radius: 12px; font-size: 12px; color: var(--ink); }
+.rm-hrow-l { color: var(--muted); font-weight: 600; min-width: 0; }
+.rm-hrow-r { text-align: right; white-space: nowrap; color: var(--muted); }
+.rm-hrow-r b { color: var(--ink); font-weight: 800; }
+.rm-hrow.pass .rm-hrow-r { color: var(--success); }
+.rm-hrow.fail .rm-hrow-r { color: var(--accent); }
+.rm-empty { margin: 0; padding: 14px; text-align: center; font-size: 12px; color: var(--muted); background: var(--rm-tint); border-radius: 12px; }
+#screen-room .input { margin-bottom: 0; }
+
+/* ═══ TEST BUILD — NO SHADOWS ═══
+   Removes every box-shadow / text-shadow in the app (including inline styles and
+   JS-created elements). To bring shadows back, delete this block. */
+*, *::before, *::after { box-shadow: none !important; text-shadow: none !important; }
+
+/* ══ EXAM SKIN (digenerate make_exam_skin.py) — ikut warna & mode MNN Learning ══ */
+@font-face{font-family:'Plus Jakarta Sans';font-weight:200 800;font-style:normal;font-display:swap;src:url(../assets/fonts/PlusJakartaSans-var.woff2) format('woff2')}
+@font-face{font-family:'Sora Wordmark';font-weight:800;font-style:italic;font-display:swap;src:url(../assets/fonts/Exo2-800i.woff2) format('woff2')}
+html[data-ui="biru"]{--primary:#264E92;--primary-dark:#1B3A70;--primary-light:#E4ECF7;--accent:#264E92;--accent-dark:#1B3A70;--bg:#F1F4F8;--card:#fff;--line:#D9E2EE;--ink:#10213F;--muted:#52627F;--mark:#264E92;--accent-fg:#264E92;--primary-fg:#264E92;--header-bg:#264E92;--ex-glow:#264E92;--rm-navy:#264E92;--rm-tint:color-mix(in srgb,#264E92 8%,transparent);--rm-tint-line:color-mix(in srgb,#264E92 16%,transparent)}
+html[data-ui="biru"][data-theme="dark"]{--primary:#4E7CC4;--primary-dark:#4066A1;--primary-light:#14305F;--accent:#4E7CC4;--accent-dark:#4066A1;--bg:#061431;--card:#0B2048;--line:rgba(255,255,255,.09);--ink:#E6EEFB;--muted:#9DB4D8;--mark:#4E7CC4;--accent-fg:#8FB4E8;--primary-fg:#8FB4E8;--header-bg:#09193B;--ex-glow:#4E7CC4;--rm-navy:#4E7CC4;--rm-tint:rgba(255,255,255,.06);--rm-tint-line:rgba(255,255,255,.12)}
+html[data-ui="hijau"]{--primary:#1F7A5C;--primary-dark:#17604A;--primary-light:#E3F1EB;--accent:#1F7A5C;--accent-dark:#17604A;--bg:#F5F8F6;--card:#fff;--line:#D9E6DF;--ink:#17251F;--muted:#566A60;--mark:#1F7A5C;--accent-fg:#1F7A5C;--primary-fg:#1F7A5C;--header-bg:#1F7A5C;--ex-glow:#1F7A5C;--rm-navy:#1F7A5C;--rm-tint:color-mix(in srgb,#1F7A5C 8%,transparent);--rm-tint-line:color-mix(in srgb,#1F7A5C 16%,transparent)}
+html[data-ui="hijau"][data-theme="dark"]{--primary:#2E8A68;--primary-dark:#267155;--primary-light:#17302A;--accent:#2E8A68;--accent-dark:#267155;--bg:#0E1512;--card:#16211C;--line:rgba(255,255,255,.09);--ink:#E6F0EB;--muted:#9DB2A8;--mark:#2E8A68;--accent-fg:#7FD1AE;--primary-fg:#7FD1AE;--header-bg:#131C18;--ex-glow:#2E8A68;--rm-navy:#2E8A68;--rm-tint:rgba(255,255,255,.06);--rm-tint-line:rgba(255,255,255,.12)}
+html[data-ui="merah"]{--primary:#B33A3A;--primary-dark:#8E2A2F;--primary-light:#F8E6E6;--accent:#B33A3A;--accent-dark:#8E2A2F;--bg:#FAF6F6;--card:#fff;--line:#EBDDDD;--ink:#2A1C1D;--muted:#70585A;--mark:#B33A3A;--accent-fg:#B33A3A;--primary-fg:#B33A3A;--header-bg:#B33A3A;--ex-glow:#B33A3A;--rm-navy:#B33A3A;--rm-tint:color-mix(in srgb,#B33A3A 8%,transparent);--rm-tint-line:color-mix(in srgb,#B33A3A 16%,transparent)}
+html[data-ui="merah"][data-theme="dark"]{--primary:#C35B63;--primary-dark:#A04B51;--primary-light:#331A1C;--accent:#C35B63;--accent-dark:#A04B51;--bg:#160F10;--card:#211618;--line:rgba(255,255,255,.09);--ink:#F3E9E9;--muted:#B9A3A5;--mark:#C35B63;--accent-fg:#F0958F;--primary-fg:#F0958F;--header-bg:#1D1415;--ex-glow:#C35B63;--rm-navy:#C35B63;--rm-tint:rgba(255,255,255,.06);--rm-tint-line:rgba(255,255,255,.12)}
+html[data-ui="ungu"]{--primary:#6A4FB0;--primary-dark:#523C8C;--primary-light:#EDE8F7;--accent:#6A4FB0;--accent-dark:#523C8C;--bg:#F8F6FC;--card:#fff;--line:#E2DCF0;--ink:#231C33;--muted:#5F5878;--mark:#6A4FB0;--accent-fg:#6A4FB0;--primary-fg:#6A4FB0;--header-bg:#6A4FB0;--ex-glow:#6A4FB0;--rm-navy:#6A4FB0;--rm-tint:color-mix(in srgb,#6A4FB0 8%,transparent);--rm-tint-line:color-mix(in srgb,#6A4FB0 16%,transparent)}
+html[data-ui="ungu"][data-theme="dark"]{--primary:#836DC8;--primary-dark:#6B59A4;--primary-light:#251E3D;--accent:#836DC8;--accent-dark:#6B59A4;--bg:#110F1B;--card:#1B1830;--line:rgba(255,255,255,.09);--ink:#EDE9F7;--muted:#A8A1C2;--mark:#836DC8;--accent-fg:#B7A3F0;--primary-fg:#B7A3F0;--header-bg:#181526;--ex-glow:#836DC8;--rm-navy:#836DC8;--rm-tint:rgba(255,255,255,.06);--rm-tint-line:rgba(255,255,255,.12)}
+html[data-ui="abu"]{--primary:#3C4650;--primary-dark:#2A3139;--primary-light:#E8EBEE;--accent:#3C4650;--accent-dark:#2A3139;--bg:#F5F6F7;--card:#fff;--line:#DDE1E5;--ink:#1B1F23;--muted:#5A636C;--mark:#3C4650;--accent-fg:#3C4650;--primary-fg:#3C4650;--header-bg:#3C4650;--ex-glow:#3C4650;--rm-navy:#3C4650;--rm-tint:color-mix(in srgb,#3C4650 8%,transparent);--rm-tint-line:color-mix(in srgb,#3C4650 16%,transparent)}
+html[data-ui="abu"][data-theme="dark"]{--primary:#667583;--primary-dark:#54606B;--primary-light:#232A31;--accent:#667583;--accent-dark:#54606B;--bg:#0F1215;--card:#181E23;--line:rgba(255,255,255,.09);--ink:#E8ECEF;--muted:#9CA6AF;--mark:#667583;--accent-fg:#B9C3CD;--primary-fg:#B9C3CD;--header-bg:#151A1E;--ex-glow:#667583;--rm-navy:#667583;--rm-tint:rgba(255,255,255,.06);--rm-tint-line:rgba(255,255,255,.12)}
+
+html[data-ui]:not([data-ui="klasik"]){--font-ui:'Plus Jakarta Sans','Noto Sans JP',system-ui,sans-serif;--font-display:'Plus Jakarta Sans','Noto Sans JP',system-ui,sans-serif;--n5-color:var(--primary-fg);--n4-color:var(--primary-fg);--n3-color:var(--primary-fg);--n2-color:var(--primary-fg);--n1-color:var(--primary-fg);--jft-color:var(--primary-fg);--n5-bg:var(--primary-light);--n4-bg:var(--primary-light);--n3-bg:var(--primary-light);--n2-bg:var(--primary-light);--n1-bg:var(--primary-light);--jft-bg:var(--primary-light)}
+html[data-ui]:not([data-ui="klasik"]) .level-badge:not(.locked){background:var(--primary)!important;color:#fff}
+html[data-ui]:not([data-ui="klasik"]) .level-premium{background:var(--primary-light);color:var(--primary-fg)}
+html[data-ui]:not([data-ui="klasik"]) .rm-start{box-shadow:none}
+/* loading — selaras dengan splash MNN Learning */
+html[data-ui]:not([data-ui="klasik"]) .splash-wrap{position:relative;gap:0;background:var(--bg);overflow:hidden}
+html[data-ui]:not([data-ui="klasik"]) .splash-wrap::before{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(120% 55% at 50% 0%,color-mix(in srgb,var(--ex-glow) 13%,transparent),transparent 70%)}
+html[data-ui]:not([data-ui="klasik"]) .splash-logo-ring{background:none!important;box-shadow:none!important;width:auto;height:auto;border-radius:0;margin-bottom:22px;animation:none;position:relative}
+html[data-ui]:not([data-ui="klasik"]) .splash-logo{width:92px;height:92px}
+html[data-ui]:not([data-ui="klasik"]) .splash-title{position:relative;font-family:var(--font-ui);font-weight:800;font-size:23px;letter-spacing:-.015em;color:var(--ink)}
+html[data-ui]:not([data-ui="klasik"]) .splash-tagline{position:relative;font-weight:500;font-size:12.5px;letter-spacing:.2em;color:var(--muted);margin:8px 0 34px}
+html[data-ui]:not([data-ui="klasik"]) .splash-bar{position:relative;width:112px;height:3px;margin-bottom:16px}
+html[data-ui]:not([data-ui="klasik"]) .splash-bar-fill{background:var(--primary);width:42%}
+html[data-ui]:not([data-ui="klasik"]) .loading-text{position:relative}
+
+
+/* ═════ v28 — menyatu dengan app: jarak, kartu rata, tanpa tint/garis samping ═════ */
+html[data-ui]:not([data-ui="klasik"]) .page{padding:16px 2px 40px}
+html[data-ui]:not([data-ui="klasik"]) .rm-card,
+html[data-ui]:not([data-ui="klasik"]) .tip-card,
+html[data-ui]:not([data-ui="klasik"]) .tutorial-card,
+html[data-ui]:not([data-ui="klasik"]) .q-card,
+html[data-ui]:not([data-ui="klasik"]) .score-card,
+html[data-ui]:not([data-ui="klasik"]) .timer-box{background:var(--card)!important;border:1px solid var(--line)!important;border-radius:14px!important;box-shadow:none!important}
+html[data-ui]:not([data-ui="klasik"]) .level-card,
+html[data-ui]:not([data-ui="klasik"]) .history-item,
+html[data-ui]:not([data-ui="klasik"]) .form-card{border-radius:14px!important;box-shadow:none!important}
+html[data-ui]:not([data-ui="klasik"]) .score-card.total{background:var(--primary)!important;color:#fff;border:0!important}
+html[data-ui]:not([data-ui="klasik"]) .level-card .level-badge{border-radius:10px!important}
+html[data-ui]:not([data-ui="klasik"]) .level-premium{border-radius:8px!important;background:var(--card)!important;border:1px solid var(--line);color:var(--muted)!important;font-weight:700}
+html[data-ui]:not([data-ui="klasik"]) .rm-step-n{border-radius:8px!important;background:var(--primary)!important}
+html[data-ui]:not([data-ui="klasik"]) .rm-sets,
+html[data-ui]:not([data-ui="klasik"]) .ex-tabs{border-radius:12px!important;box-shadow:none!important}
+html[data-ui]:not([data-ui="klasik"]) .rm-set,
+html[data-ui]:not([data-ui="klasik"]) .ex-tab{border-radius:9px!important}
+html[data-ui]:not([data-ui="klasik"]) .rm-set.active{background:var(--primary)!important}
+html[data-ui]:not([data-ui="klasik"]) .rm-mode{background:var(--card)!important;border:1px solid var(--line)!important;border-radius:14px!important}
+html[data-ui]:not([data-ui="klasik"]) .rm-mode.active{border-color:var(--primary)!important;box-shadow:inset 0 0 0 1px var(--primary)!important}
+html[data-ui]:not([data-ui="klasik"]) .rm-mode.active .rm-radio{background:none}
+html[data-ui]:not([data-ui="klasik"]) .rm-mode.active .rm-radio::after{background:var(--primary)}
+html[data-ui]:not([data-ui="klasik"]) .rm-start,
+html[data-ui]:not([data-ui="klasik"]) .start-btn,
+html[data-ui]:not([data-ui="klasik"]) .nav-btn,
+html[data-ui]:not([data-ui="klasik"]) .tutorial-ok{border-radius:12px!important;box-shadow:none!important}
+html[data-ui]:not([data-ui="klasik"]) .rm-hrow{background:var(--card)!important;border:1px solid var(--line);border-radius:12px!important}
+html[data-ui]:not([data-ui="klasik"]) .option-btn{border-radius:12px!important;box-shadow:none!important}
+html[data-ui]:not([data-ui="klasik"]) .option-letter{border-radius:8px!important}
+html[data-ui]:not([data-ui="klasik"]) .exam-level-tag{border-radius:8px!important}
+html[data-ui]:not([data-ui="klasik"]) .ex-help,
+html[data-ui]:not([data-ui="klasik"]) .ex-back{border-radius:11px!important}
+html[data-ui]:not([data-ui="klasik"]) .rm-empty,html[data-ui]:not([data-ui="klasik"]) .history-empty,html[data-ui]:not([data-ui="klasik"]) .rm-history>p,html[data-ui]:not([data-ui="klasik"]) .rm-history>div:only-child{background:var(--card)!important;border:1px solid var(--line);border-radius:12px!important}
+html[data-ui]:not([data-ui="klasik"]) .option-btn{background:var(--card)!important;border:1px solid var(--line)!important}
+html[data-ui]:not([data-ui="klasik"]) .option-btn.active{background:var(--card)!important;border-color:var(--primary)!important;box-shadow:inset 0 0 0 1px var(--primary)!important}
+html[data-ui]:not([data-ui="klasik"]) .ex-stats>*,html[data-ui]:not([data-ui="klasik"]) .counter-chip{background:var(--card)!important;border:1px solid var(--line);border-radius:8px!important}
+html[data-ui]:not([data-ui="klasik"]) .nav-btn.prev-btn,html[data-ui]:not([data-ui="klasik"]) .finish-btn{background:var(--card)!important}
+/* v28: iframe menempel penuh ke app, jarak dibuat di dalam supaya teks terpotong di top bar */
+html[data-ui]:not([data-ui="klasik"]) .page{padding:20px 18px 40px}
+@media (min-width:1024px){html[data-ui]:not([data-ui="klasik"]) .page{padding:28px 32px 48px}}
+
+/* v28 · loading menyatu dengan app utama: tanpa logo/judul sendiri, hanya cincin + teks */
+.exl-wrap,html[data-ui] .exl-wrap{background:var(--bg)!important;gap:14px!important}
+.exl-wrap::before{display:none!important}
+.exl-spin{width:30px;height:30px;border:3px solid var(--line,rgba(127,127,127,.28));border-top-color:var(--primary);border-radius:50%;animation:exlspin .8s linear infinite}
+@keyframes exlspin{to{transform:rotate(360deg)}}
+@media (prefers-reduced-motion:reduce){.exl-spin{animation-duration:2s}}
+
+@font-face{font-family:'Shippori Mincho';font-weight:600;font-style:normal;font-display:swap;src:url(../assets/fonts/ShipporiMincho-600.woff2) format('woff2')}
+.cert-img{display:block;width:100%;height:auto;border:1px solid var(--border,#dbe3f0);border-radius:6px}
+.cert-img-loading{padding:40px 0;text-align:center;font-size:13px;color:var(--text-muted,#5b6b86)}
+.result-actions .download-btn:disabled{opacity:.55}

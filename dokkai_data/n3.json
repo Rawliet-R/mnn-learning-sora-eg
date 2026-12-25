@@ -1,0 +1,911 @@
+[
+  {
+    "id": "N3_01",
+    "title": "在宅{ざいたく}勤務{きんむ}の 増加{ぞうか}",
+    "text": "近年{きんねん}、パソコンや インターネットの 発達{はったつ}によって、会社{かいしゃ}に 行{い}かずに 家{いえ}で 仕事{しごと}を する\n「在宅{ざいたく}勤務{きんむ}」を 選{えら}ぶ 人{ひと}が 増{ふ}えて いる。通勤{つうきん}の 時間{じかん}が 減{へ}り、\n自分{じぶん}の ペースで 働{はたら}ける ことが、この 働{はたら}き方{かた}の 大{おお}きな 魅力{みりょく}だと 言{い}われて いる。\n一方{いっぽう}で、同僚{どうりょう}と 直接{ちょくせつ} 話{はな}す 機会{きかい}が 減{へ}り、コミュニケーションが\n取{と}りにくいと 感{かん}じる 人{ひと}も 少{すく}なくない。今後{こんご}は、在宅{ざいたく}勤務{きんむ}の 良{よ}い 点{てん}を\n生{い}かしながら、どう コミュニケーションの 問題{もんだい}を 解決{かいけつ}するかが 課題{かだい}と なるだろう。",
+    "translation": "Belakangan ini, karena berkembangnya komputer dan internet, jumlah orang yang memilih \"kerja dari rumah\" (tanpa pergi ke kantor) semakin bertambah. Berkurangnya waktu perjalanan ke kantor, dan bisa bekerja dengan ritme sendiri, dikatakan sebagai daya tarik besar dari cara kerja ini.\nDi sisi lain, tidak sedikit orang yang merasa kesempatan berbicara langsung dengan rekan kerja berkurang, sehingga komunikasi jadi sulit.\nKe depannya, sambil memanfaatkan sisi baik kerja dari rumah, bagaimana menyelesaikan masalah komunikasi akan menjadi tantangan tersendiri.",
+    "vocab": [
+      {
+        "word": "在宅勤務",
+        "reading": "ざいたくきんむ",
+        "meaning": "kerja dari rumah (WFH)",
+        "meaning_en": "working from home (WFH)"
+      },
+      {
+        "word": "通勤",
+        "reading": "つうきん",
+        "meaning": "perjalanan ke tempat kerja",
+        "meaning_en": "commute"
+      },
+      {
+        "word": "課題",
+        "reading": "かだい",
+        "meaning": "tantangan/PR ke depan",
+        "meaning_en": "challenge, issue to be tackled"
+      }
+    ],
+    "questions": [
+      {
+        "question": "在宅{ざいたく}勤務{きんむ}の 魅力{みりょく}は 何{なん}だと 言{い}われて いるか。",
+        "choices": [
+          "給料{きゅうりょう}が 上{あ}がる こと",
+          "自分{じぶん}の ペースで 働{はたら}ける こと",
+          "同僚{どうりょう}と たくさん 話{はな}せる こと"
+        ],
+        "answer": 1,
+        "explanation": "「自分のペースで働けることが、この働き方の大きな魅力」と書いてあります。"
+      },
+      {
+        "question": "在宅{ざいたく}勤務{きんむ}の 問題点{もんだいてん}は 何{なん}か。",
+        "choices": [
+          "通勤{つうきん}の 時間{じかん}が 長{なが}い こと",
+          "コミュニケーションが 取{と}りにくい こと",
+          "自由{じゆう}に 働{はたら}けない こと"
+        ],
+        "answer": 1,
+        "explanation": "「コミュニケーションが取りにくいと感じる人も少なくない」と書いてあります。"
+      },
+      {
+        "question": "在宅{ざいたく}勤務{きんむ}を すると、通勤{つうきん}の 時間{じかん}は どう なるか。",
+        "choices": [
+          "増{ふ}える",
+          "減{へ}る",
+          "変{か}わらない"
+        ],
+        "answer": 1,
+        "explanation": "「通勤の時間が減り」と書いてあります。"
+      }
+    ],
+    "difficulty": "sedang",
+    "theme": "shigoto",
+    "translation_en": "Recently, with the development of computers and the internet, the number of people choosing to \"work from home\" (without going to an office) has been increasing. Less commuting time and being able to work at one's own pace are said to be big attractions of this way of working.\nOn the other hand, not a few people feel that opportunities to talk directly with colleagues have decreased, making communication difficult.\nGoing forward, while making use of the good points of working from home, how to solve the communication problem will be a challenge in itself."
+  },
+  {
+    "id": "N3_02",
+    "title": "新{あたら}しい 趣味{しゅみ}",
+    "text": "私{わたし}は 去年{きょねん}の 冬{ふゆ}から 陶芸{とうげい}を 習{なら}い 始{はじ}めた。きっかけは、友人{ゆうじん}に\n誘{さそ}われた ことだった。最初{さいしょ}は うまく 形{かたち}を 作{つく}る ことが できず、何度{なんど}も\n失敗{しっぱい}したが、続{つづ}けて いる うちに 少{すこ}しずつ コツが つかめて きた。\n自分{じぶん}の 手{て}で 何{なに}かを 一{いち}から 作{つく}り上{あ}げる 過程{かてい}は、日常{にちじょう}の\nストレスを 忘{わす}れさせて くれる。完成{かんせい}した 作品{さくひん}を 見{み}る たびに、\n小{ちい}さな 達成感{たっせいかん}を 味{あじ}わって いる。",
+    "translation": "Sejak musim dingin tahun lalu saya mulai belajar keramik. Awalnya karena diajak teman.\nPada awalnya saya tidak bisa membentuk dengan baik, gagal berkali-kali, tapi seiring terus dilakukan, sedikit demi sedikit saya mulai mendapatkan triknya.\nProses membuat sesuatu dengan tangan sendiri dari nol membuat saya melupakan stres sehari-hari.\nSetiap kali melihat karya yang selesai, saya merasakan rasa pencapaian kecil.",
+    "vocab": [
+      {
+        "word": "陶芸",
+        "reading": "とうげい",
+        "meaning": "seni keramik",
+        "meaning_en": "pottery, ceramics"
+      },
+      {
+        "word": "コツ",
+        "reading": "こつ",
+        "meaning": "trik/kiat",
+        "meaning_en": "knack, trick"
+      },
+      {
+        "word": "達成感",
+        "reading": "たっせいかん",
+        "meaning": "rasa pencapaian",
+        "meaning_en": "sense of accomplishment"
+      }
+    ],
+    "questions": [
+      {
+        "question": "この 人{ひと}が 陶芸{とうげい}を 始{はじ}めた きっかけは 何{なん}か。",
+        "choices": [
+          "自分{じぶん}で 決{き}めた",
+          "友人{ゆうじん}に 誘{さそ}われた",
+          "仕事{しごと}で 必要{ひつよう}だった"
+        ],
+        "answer": 1,
+        "explanation": "「きっかけは、友人に誘われたことだった」と書いてあります。"
+      },
+      {
+        "question": "この 人{ひと}に とって、陶芸{とうげい}は どんな ものか。",
+        "choices": [
+          "お金{かね}を かせぐ 手段{しゅだん}",
+          "ストレスを 忘{わす}れさせて くれる もの",
+          "友人{ゆうじん}と 話{はな}す ための もの"
+        ],
+        "answer": 1,
+        "explanation": "「日常のストレスを忘れさせてくれる」と書いてあります。"
+      },
+      {
+        "question": "この 人{ひと}が 陶芸{とうげい}を 通{とお}じて 味{あじ}わって いる ものは 何{なに}か。",
+        "choices": [
+          "経済{けいざい}的{てき}な 利益{りえき}",
+          "小{ちい}さな 達成感{たっせいかん}",
+          "有名{ゆうめい}に なる こと"
+        ],
+        "answer": 1,
+        "explanation": "「完成した作品を見るたびに、小さな達成感を味わっている」と書いてあります。"
+      }
+    ],
+    "difficulty": "sedang",
+    "theme": "nichijou",
+    "translation_en": "Since last winter, I started learning pottery. At first it was because a friend invited me.\nAt the beginning I couldn't shape the clay well and failed many times, but as I kept going, I gradually got the knack.\nThe process of making something by hand from scratch makes me forget everyday stress.\nEvery time I see a finished piece, I feel a small sense of accomplishment."
+  },
+  {
+    "id": "N3_03",
+    "title": "プラスチックごみの 問題{もんだい}",
+    "text": "海{うみ}に 流{なが}れ込{こ}む プラスチックごみが、世界的{せかいてき}な 問題{もんだい}に なって いる。\n細{こま}かく 砕{くだ}けた プラスチックは「マイクロプラスチック」と 呼{よ}ばれ、魚{さかな}などが\n誤{あやま}って 食{た}べて しまう ことが 分{わ}かって いる。それが 巡{めぐ}り巡{めぐ}って、\n私{わたし}たち 人間{にんげん}の 体{からだ}にも 入{はい}って くる 可能性{かのうせい}が 指摘{してき}されて いる。\nこの 問題{もんだい}を 解決{かいけつ}する ために、レジ袋{ぶくろ}を 減{へ}らしたり、マイボトルを\n使{つか}ったり する 取{と}り組{く}みが、様々{さまざま}な 国{くに}で 進{すす}められて いる。",
+    "translation": "Sampah plastik yang mengalir ke laut menjadi masalah global.\nPlastik yang hancur menjadi kecil disebut \"mikroplastik\", dan diketahui bahwa ikan dan lainnya secara tidak sengaja memakannya.\nHal itu, pada gilirannya, disebut memiliki kemungkinan masuk juga ke dalam tubuh kita manusia.\nUntuk menyelesaikan masalah ini, upaya seperti mengurangi kantong plastik dan menggunakan botol minum sendiri sedang dilakukan di berbagai negara.",
+    "vocab": [
+      {
+        "word": "砕ける",
+        "reading": "くだける",
+        "meaning": "hancur/pecah",
+        "meaning_en": "to break into pieces, to shatter"
+      },
+      {
+        "word": "誤って",
+        "reading": "あやまって",
+        "meaning": "secara tidak sengaja",
+        "meaning_en": "by mistake"
+      },
+      {
+        "word": "取り組み",
+        "reading": "とりくみ",
+        "meaning": "upaya/usaha",
+        "meaning_en": "effort, initiative"
+      }
+    ],
+    "questions": [
+      {
+        "question": "マイクロプラスチックとは 何{なに}か。",
+        "choices": [
+          "海{うみ}の 魚{さかな}の 一{いっ}種{しゅ}",
+          "細{こま}かく 砕{くだ}けた プラスチック",
+          "プラスチックを 作{つく}る 機械{きかい}"
+        ],
+        "answer": 1,
+        "explanation": "「細かく砕けたプラスチックは『マイクロプラスチック』と呼ばれ」と書いてあります。"
+      },
+      {
+        "question": "問題{もんだい}を 解決{かいけつ}する ために、何{なに}が 行{おこな}われて いるか。",
+        "choices": [
+          "魚{さかな}を 食{た}べない 運動{うんどう}",
+          "レジ袋{ぶくろ}を 減{へ}らす 取{と}り組{く}み",
+          "海{うみ}に 行{い}かない ように する こと"
+        ],
+        "answer": 1,
+        "explanation": "「レジ袋を減らしたり、マイボトルを使ったりする取り組みが…進められている」と書いてあります。"
+      },
+      {
+        "question": "マイクロプラスチックは どのように 人間{にんげん}の 体{からだ}に 入{はい}る 可能性{かのうせい}が あるか。",
+        "choices": [
+          "空気{くうき}から 直接{ちょくせつ}",
+          "魚{さかな}などを 通{とお}して",
+          "水{みず}を 飲{の}んで"
+        ],
+        "answer": 1,
+        "explanation": "「魚などが誤って食べてしまう…それが巡り巡って、私たち人間の体にも入ってくる可能性」と書いてあります。"
+      }
+    ],
+    "difficulty": "sedang",
+    "theme": "shakai",
+    "translation_en": "Plastic waste flowing into the ocean has become a global problem.\nPlastic that breaks into tiny pieces is called \"microplastic,\" and it is known that fish and other animals eat it by mistake.\nIt is said that this in turn may also enter the bodies of us humans.\nTo solve this problem, efforts such as reducing plastic bags and using your own water bottle are being made in various countries."
+  },
+  {
+    "id": "N3_04",
+    "title": "会議{かいぎ}の 変更{へんこう}に ついて",
+    "text": "各部署{かくぶしょ} 責任者{せきにんしゃ} 各位{かくい}\nお疲{つか}れ様{さま}です。総務部{そうむぶ}です。\n来週{らいしゅう}水曜日{すいようび}に 予定{よてい}して いた 定例{ていれい}会議{かいぎ}ですが、\n会場{かいじょう}の 都合{つごう}により、木曜日{もくようび}の 同{おな}じ 時間{じかん}に 変更{へんこう}させて\nいただきます。資料{しりょう}は 変更{へんこう}前{まえ}と 同{おな}じ ものを 使用{しよう}しますので、\n改{あらた}めて お配{くば}りする ことは いたしません。ご不明{ふめい}な 点{てん}が ございましたら、\n総務部{そうむぶ}まで お問{と}い合{あ}わせください。",
+    "translation": "Kepada seluruh penanggung jawab masing-masing departemen,\nTerima kasih atas kerja kerasnya. Ini dari Bagian Umum.\nRapat rutin yang dijadwalkan Rabu depan, karena alasan tempat, akan diubah ke hari Kamis pada jam yang sama.\nMateri yang digunakan sama seperti sebelum perubahan, jadi tidak akan dibagikan ulang.\nJika ada hal yang kurang jelas, silakan hubungi Bagian Umum.",
+    "vocab": [
+      {
+        "word": "各位",
+        "reading": "かくい",
+        "meaning": "kepada semua (sapaan formal surat)",
+        "meaning_en": "to whom it may concern (formal salutation)"
+      },
+      {
+        "word": "定例会議",
+        "reading": "ていれいかいぎ",
+        "meaning": "rapat rutin",
+        "meaning_en": "regular meeting"
+      },
+      {
+        "word": "問い合わせる",
+        "reading": "といあわせる",
+        "meaning": "menanyakan/menghubungi",
+        "meaning_en": "to inquire, to contact"
+      }
+    ],
+    "questions": [
+      {
+        "question": "会議{かいぎ}は 何{なに}よう日{び}に 変更{へんこう}されたか。",
+        "choices": [
+          "火{か}よう日{び}",
+          "水{すい}よう日{び}",
+          "木{もく}よう日{び}"
+        ],
+        "answer": 2,
+        "explanation": "「木曜日の同じ時間に変更させていただきます」と書いてあります。"
+      },
+      {
+        "question": "会議{かいぎ}の 変更{へんこう}の 理由{りゆう}は 何{なん}か。",
+        "choices": [
+          "資料{しりょう}の 準備{じゅんび}が 間{ま}に合{あ}わないから",
+          "会場{かいじょう}の 都合{つごう}",
+          "参加者{さんかしゃ}が 少{すく}ないから"
+        ],
+        "answer": 1,
+        "explanation": "「会場の都合により」変更すると書いてあります。"
+      },
+      {
+        "question": "会議{かいぎ}の 資料{しりょう}に ついて どう 書{か}かれて いるか。",
+        "choices": [
+          "新{あたら}しい 資料{しりょう}を 準備{じゅんび}する",
+          "変更{へんこう}前{まえ}と 同{おな}じ ものを 使{つか}う",
+          "資料{しりょう}は 不要{ふよう}だ"
+        ],
+        "answer": 1,
+        "explanation": "「資料は変更前と同じものを使用しますので」と書いてあります。"
+      }
+    ],
+    "difficulty": "sedang",
+    "theme": "shigoto",
+    "translation_en": "To all department managers,\nThank you for your hard work. This is the General Affairs Department.\nThe regular meeting scheduled for next Wednesday will be moved to the same time on Thursday due to venue reasons.\nThe materials are the same as before the change, so they will not be redistributed.\nIf anything is unclear, please contact the General Affairs Department."
+  },
+  {
+    "id": "N3_05",
+    "title": "よく 眠{ねむ}る ための 習慣{しゅうかん}",
+    "text": "現代{げんだい}人{じん}の 多{おお}くが 睡眠{すいみん}不足{ぶそく}に 悩{なや}んで いると 言{い}われる。\nスマートフォンの 画面{がめん}から 出{で}る 光{ひかり}は、脳{のう}を 興奮{こうふん}させ、眠{ねむ}りを\n妨{さまた}げる ことが 分{わ}かって いる。良{よ}い 睡眠{すいみん}を 取{と}る ためには、寝{ね}る 1時間{じかん}\n前{まえ}には スマートフォンを 見{み}るのを やめる ことが 効果的{こうかてき}だと 言{い}われて いる。\nまた、毎日{まいにち} 同{おな}じ 時間{じかん}に 寝{ね}て 同{おな}じ 時間{じかん}に 起{お}きる ことも、\n体{からだ}の リズムを 整{ととの}え、睡眠{すいみん}の 質{しつ}を 高{たか}める ために 大切{たいせつ}だ そうだ。",
+    "translation": "Dikatakan bahwa banyak orang modern menderita kurang tidur.\nDiketahui bahwa cahaya dari layar smartphone membuat otak menjadi terlalu aktif dan mengganggu tidur.\nUntuk mendapatkan tidur yang baik, dikatakan efektif untuk berhenti melihat smartphone 1 jam sebelum tidur.\nSelain itu, tidur dan bangun pada jam yang sama setiap hari juga dikatakan penting untuk menyelaraskan ritme tubuh dan meningkatkan kualitas tidur.",
+    "vocab": [
+      {
+        "word": "睡眠不足",
+        "reading": "すいみんぶそく",
+        "meaning": "kurang tidur",
+        "meaning_en": "lack of sleep"
+      },
+      {
+        "word": "妨げる",
+        "reading": "さまたげる",
+        "meaning": "menghalangi/mengganggu",
+        "meaning_en": "to hinder, to disturb"
+      },
+      {
+        "word": "整える",
+        "reading": "ととのえる",
+        "meaning": "menyelaraskan/merapikan",
+        "meaning_en": "to adjust, to put in order"
+      }
+    ],
+    "questions": [
+      {
+        "question": "スマートフォンの 光{ひかり}は 睡眠{すいみん}に どんな 影響{えいきょう}が あるか。",
+        "choices": [
+          "眠{ねむ}りを 妨{さまた}げる",
+          "眠{ねむ}りを 助{たす}ける",
+          "何{なに}も 影響{えいきょう}が ない"
+        ],
+        "answer": 0,
+        "explanation": "「脳を興奮させ、眠りを妨げることが分かっている」と書いてあります。"
+      },
+      {
+        "question": "良{よ}い 睡眠{すいみん}の ために 大切{たいせつ}な ことは 何{なん}か。",
+        "choices": [
+          "たくさん 運動{うんどう}する こと",
+          "毎日{まいにち} 同{おな}じ 時間{じかん}に 寝起{ねお}きする こと",
+          "寝{ね}る 前{まえ}に たくさん 食{た}べる こと"
+        ],
+        "answer": 1,
+        "explanation": "「毎日同じ時間に寝て同じ時間に起きることも…大切だ」と書いてあります。"
+      },
+      {
+        "question": "睡眠{すいみん}の 質{しつ}を 高{たか}める ために 大切{たいせつ}な ことは 何{なに}か。",
+        "choices": [
+          "毎日{まいにち} 違{ちが}う 時間{じかん}に 寝{ね}る こと",
+          "毎日{まいにち} 同{おな}じ 時間{じかん}に 寝{ね}て 起{お}きる こと",
+          "できるだけ 長{なが}く 寝{ね}る こと"
+        ],
+        "answer": 1,
+        "explanation": "「毎日同じ時間に寝て同じ時間に起きることも…睡眠の質を高めるために大切だ」と書いてあります。"
+      }
+    ],
+    "difficulty": "sedang",
+    "theme": "kenkou",
+    "translation_en": "It is said that many modern people suffer from lack of sleep.\nIt is known that the light from a smartphone screen overstimulates the brain and disturbs sleep.\nTo get good sleep, it is said to be effective to stop looking at your smartphone 1 hour before bed.\nIn addition, going to bed and waking up at the same time every day is also said to be important for regulating the body's rhythm and improving sleep quality."
+  },
+  {
+    "id": "N3_M01",
+    "title": "コンビニの べんり さ",
+    "text": "最近{さいきん}の コンビニは、買{か}い物{もの}だけで なく、公共{こうきょう}料金{りょうきん}の 支払{しはら}いや\n宅配便{たくはいびん}の 受{う}け取{と}りも できる。24時間{じかん} 開{あ}いて いる ため、\nいつでも 利用{りよう}できる ことが 多{おお}くの 人{ひと}に 支持{しじ}されて いる 理由{りゆう}だろう。",
+    "translation": "Convenience store belakangan ini bukan hanya untuk berbelanja, tapi juga bisa membayar tagihan umum dan menerima paket kiriman.\nKarena buka 24 jam, bisa digunakan kapan saja, itulah alasan mengapa disukai banyak orang.",
+    "vocab": [
+      {
+        "word": "公共料金",
+        "reading": "こうきょうりょうきん",
+        "meaning": "tagihan umum (listrik/air dll)",
+        "meaning_en": "utility bills (electricity, water, etc.)"
+      },
+      {
+        "word": "支持",
+        "reading": "しじ",
+        "meaning": "dukungan",
+        "meaning_en": "support, popularity"
+      }
+    ],
+    "questions": [
+      {
+        "question": "コンビニが 支持{しじ}されて いる 理由{りゆう}は 何{なに}か。",
+        "choices": [
+          "物{もの}が 安{やす}いから",
+          "24時間{じかん} 利用{りよう}できるから",
+          "店員{てんいん}が 多{おお}いから"
+        ],
+        "answer": 1,
+        "explanation": "「24時間開いているため、いつでも利用できることが…理由だろう」と書いてあります。"
+      },
+      {
+        "question": "最近{さいきん}の コンビニで できる ことは 何{なに}か。",
+        "choices": [
+          "買{か}い物{もの}だけ",
+          "買{か}い物{もの}と 公共{こうきょう}料金{りょうきん}の 支払{しはら}い、宅配便{たくはいびん}の 受{う}け取{と}り",
+          "銀行{ぎんこう}の 手続{てつづ}きだけ"
+        ],
+        "answer": 1,
+        "explanation": "「買い物だけでなく、公共料金の支払いや宅配便の受け取りもできる」と書いてあります。"
+      }
+    ],
+    "difficulty": "mudah",
+    "theme": "nichijou",
+    "translation_en": "Convenience stores these days are not only for shopping; you can also pay utility bills and receive packages.\nBecause they are open 24 hours, they can be used at any time, which is why they are loved by many people."
+  },
+  {
+    "id": "N3_M02",
+    "title": "オンライン授業{じゅぎょう}の 課題{かだい}",
+    "text": "コロナ禍{か}以降{いこう}、オンライン授業{じゅぎょう}を 導入{どうにゅう}する 学校{がっこう}が 増{ふ}えた。\n通学{つうがく}の 負担{ふたん}が 減{へ}る 一方{いっぽう}で、学生{がくせい}同士{どうし}の 交流{こうりゅう}が\n少{すく}なく なった ことを 心配{しんぱい}する 声{こえ}も 上{あ}がって いる。",
+    "translation": "Sejak pandemi Covid, semakin banyak sekolah yang menerapkan kelas online.\nDi sisi lain, sambil beban perjalanan ke sekolah berkurang, muncul juga suara yang khawatir tentang berkurangnya interaksi antar siswa.",
+    "vocab": [
+      {
+        "word": "導入",
+        "reading": "どうにゅう",
+        "meaning": "penerapan/pengenalan",
+        "meaning_en": "introduction, adoption"
+      },
+      {
+        "word": "負担",
+        "reading": "ふたん",
+        "meaning": "beban",
+        "meaning_en": "burden"
+      }
+    ],
+    "questions": [
+      {
+        "question": "オンライン授業{じゅぎょう}の 心配{しんぱい}な 点{てん}は 何{なに}か。",
+        "choices": [
+          "費用{ひよう}が 高{たか}い こと",
+          "学生{がくせい}同士{どうし}の 交流{こうりゅう}が 減{へ}る こと",
+          "先生{せんせい}が 足{た}りない こと"
+        ],
+        "answer": 1,
+        "explanation": "「学生同士の交流が少なくなったことを心配する声も上がっている」と書いてあります。"
+      },
+      {
+        "question": "オンライン授業{じゅぎょう}の いい 点{てん}は 何{なに}か。",
+        "choices": [
+          "通学{つうがく}の 負担{ふたん}が 減{へ}る こと",
+          "学生{がくせい}同士{どうし}の 交流{こうりゅう}が 増{ふ}える こと",
+          "先生{せんせい}が 増{ふ}える こと"
+        ],
+        "answer": 0,
+        "explanation": "「通学の負担が減る一方で」と書いてあります。"
+      }
+    ],
+    "difficulty": "mudah",
+    "theme": "shigoto",
+    "translation_en": "Since the Covid pandemic, more and more schools have introduced online classes.\nOn the other hand, while the burden of commuting to school has decreased, there are also voices worried about less interaction among students."
+  },
+  {
+    "id": "N3_S01",
+    "title": "ペットと 暮{く}らす こと",
+    "text": "近年{きんねん}、一人暮{ひとりぐ}らしの 高齢者{こうれいしゃ}や 若者{わかもの}の 間{あいだ}で、ペットを 飼{か}う 人{ひと}が\n増{ふ}えて いる。ペットは、話{はな}し相手{あいて}が いない 寂{さび}しさを 和{やわ}らげて くれる 存在{そんざい}として、\n心{こころ}の 支{ささ}えに なる ことが 多{おお}い。研究{けんきゅう}に よれば、ペットと 過{す}ごす 時間{じかん}が\nストレスホルモンを 減{へ}らす 効果{こうか}が ある ことも 分{わ}かって いる。\n一方{いっぽう}で、ペットを 飼{か}う ことには 経済的{けいざいてき}な 負担{ふたん}や、旅行{りょこう}などの\n自由{じゆう}が 制限{せいげん}される という 面{めん}も ある。ペットを 迎{むか}える 前{まえ}には、\nこうした 責任{せきにん}を 十分{じゅうぶん}に 理解{りかい}して おく ことが 大切{たいせつ}だ。",
+    "translation": "Belakangan ini, di kalangan lansia dan anak muda yang tinggal sendiri, jumlah orang yang memelihara hewan peliharaan bertambah.\nHewan peliharaan sering menjadi sosok yang meredakan kesepian karena tidak ada teman bicara, dan menjadi penopang hati.\nMenurut penelitian, diketahui bahwa waktu yang dihabiskan bersama hewan peliharaan memiliki efek mengurangi hormon stres.\nDi sisi lain, memelihara hewan peliharaan juga memiliki sisi beban ekonomi, dan kebebasan seperti bepergian menjadi terbatas.\nSebelum mengadopsi hewan peliharaan, penting untuk memahami tanggung jawab ini dengan baik.",
+    "vocab": [
+      {
+        "word": "和らげる",
+        "reading": "やわらげる",
+        "meaning": "meredakan",
+        "meaning_en": "to ease, to soften"
+      },
+      {
+        "word": "支え",
+        "reading": "ささえ",
+        "meaning": "penopang/penyangga",
+        "meaning_en": "support, prop"
+      },
+      {
+        "word": "迎える",
+        "reading": "むかえる",
+        "meaning": "menyambut/mengadopsi",
+        "meaning_en": "to welcome, to take in"
+      }
+    ],
+    "questions": [
+      {
+        "question": "ペットは 飼{か}い主{ぬし}に とって どんな 存在{そんざい}か。",
+        "choices": [
+          "経済的{けいざいてき}な 負担{ふたん}だけ",
+          "寂{さび}しさを 和{やわ}らげ、心{こころ}の 支{ささ}えに なる 存在{そんざい}",
+          "自由{じゆう}を 増{ふ}やす 存在{そんざい}"
+        ],
+        "answer": 1,
+        "explanation": "「話し相手がいない寂しさを和らげてくれる存在として、心の支えになる」と書いてあります。"
+      },
+      {
+        "question": "研究{けんきゅう}で 分{わ}かった ことは 何{なに}か。",
+        "choices": [
+          "ペットと 過{す}ごす 時間{じかん}が ストレスホルモンを 減{へ}らす",
+          "ペットは お金{かね}が かからない",
+          "ペットは 誰{だれ}にでも 向{む}いて いる"
+        ],
+        "answer": 0,
+        "explanation": "「ペットと過ごす時間がストレスホルモンを減らす効果があることも分かっている」と書いてあります。"
+      },
+      {
+        "question": "筆者{ひっしゃ}は ペットを 飼{か}う 前{まえ}に 何{なに}が 大切{たいせつ}だと 述{の}べて いるか。",
+        "choices": [
+          "すぐに 決{き}める こと",
+          "責任{せきにん}を 十分{じゅうぶん}に 理解{りかい}する こと",
+          "友達{ともだち}に 相談{そうだん}しない こと"
+        ],
+        "answer": 1,
+        "explanation": "「こうした責任を十分に理解しておくことが大切だ」と述べています。"
+      },
+      {
+        "question": "研究{けんきゅう}に よると、ペットと 過{す}ごす 時間{じかん}には どんな 効果{こうか}が あるか。",
+        "choices": [
+          "ストレスホルモンを 増{ふ}やす",
+          "ストレスホルモンを 減{へ}らす",
+          "何{なに}も 変{か}わらない"
+        ],
+        "answer": 1,
+        "explanation": "「ペットと過ごす時間がストレスホルモンを減らす効果がある」と書いてあります。"
+      },
+      {
+        "question": "ペットを 飼{か}う ことの マイナス面{めん}は 何{なに}か。",
+        "choices": [
+          "家{いえ}が 汚{よご}れる こと",
+          "経済{けいざい}的{てき}な 負担{ふたん}や 旅行{りょこう}などの 自由{じゆう}が 制限{せいげん}される こと",
+          "近所{きんじょ}に 迷惑{めいわく}を かける こと"
+        ],
+        "answer": 1,
+        "explanation": "「経済的な負担や、旅行などの自由が制限されるという面もある」と書いてあります。"
+      }
+    ],
+    "difficulty": "sulit",
+    "theme": "kenkou",
+    "translation_en": "Recently, among elderly people and young people living alone, the number of people keeping pets has been increasing.\nPets often ease the loneliness of having no one to talk to and become an emotional support.\nAccording to research, time spent with pets is known to have the effect of reducing stress hormones.\nOn the other hand, keeping a pet also has a financial burden, and freedoms such as traveling become limited.\nBefore taking in a pet, it is important to understand these responsibilities well."
+  },
+  {
+    "id": "N3_S02",
+    "title": "商店街{しょうてんがい}の 変化{へんか}",
+    "text": "私{わたし}の 住{す}む 町{まち}には、昔{むかし}から 続{つづ}く 商店街{しょうてんがい}が ある。\n子{こ}どもの 頃{ころ}は、八百屋{やおや}や 魚屋{さかなや}、パン屋{や}が 並{なら}び、いつも 買{か}い物{もの}客{きゃく}で\nにぎわって いた。しかし、近{ちか}くに 大{おお}きな スーパーマーケットが できて からは、\n商店街{しょうてんがい}を 訪{おとず}れる 人{ひと}が 少{すく}なく なり、シャッターを 閉{し}めた ままの 店{みせ}も\n目立{めだ}つ ように なった。\nそれでも 最近{さいきん}では、空{あ}き店舗{てんぽ}を 利用{りよう}して、若{わか}い 人{ひと}たちが\nおしゃれな カフェや 雑貨屋{ざっかや}を 開{ひら}く ケースが 増{ふ}えて きた。古{ふる}い 商店街{しょうてんがい}が、\n新{あたら}しい 形{かたち}で 生{う}まれ変{か}わろうと して いるのかも しれない。",
+    "translation": "Di kota tempat saya tinggal, ada jalan pertokoan (shotengai) yang sudah lama ada sejak dulu.\nSaat kecil, toko sayur, toko ikan, dan toko roti berjajar, dan selalu ramai oleh pembeli.\nNamun, sejak supermarket besar dibangun di dekatnya, orang yang mengunjungi jalan pertokoan menjadi sedikit, dan toko-toko yang tetap menutup pintu rolingnya menjadi mencolok.\nMeski begitu, belakangan ini, dengan memanfaatkan toko kosong, kasus anak muda membuka kafe atau toko barang unik yang bergaya semakin bertambah.\nJalan pertokoan lama ini mungkin sedang berubah menjadi bentuk baru.",
+    "vocab": [
+      {
+        "word": "商店街",
+        "reading": "しょうてんがい",
+        "meaning": "jalan pertokoan tradisional",
+        "meaning_en": "traditional shopping street"
+      },
+      {
+        "word": "にぎわう",
+        "reading": "にぎわう",
+        "meaning": "ramai",
+        "meaning_en": "to be lively, to be bustling"
+      },
+      {
+        "word": "生まれ変わる",
+        "reading": "うまれかわる",
+        "meaning": "terlahir kembali/berubah bentuk",
+        "meaning_en": "to be reborn, to take on a new form"
+      }
+    ],
+    "questions": [
+      {
+        "question": "商店街{しょうてんがい}の 客{きゃく}が 減{へ}った 理由{りゆう}は 何{なに}か。",
+        "choices": [
+          "店{みせ}が 少{すく}ないから",
+          "近{ちか}くに 大{おお}きな スーパーが できたから",
+          "商品{しょうひん}が 高{たか}いから"
+        ],
+        "answer": 1,
+        "explanation": "「近くに大きなスーパーマーケットができてからは、商店街を訪れる人が少なくなり」と書いてあります。"
+      },
+      {
+        "question": "最近{さいきん}の 商店街{しょうてんがい}に どんな 変化{へんか}が あるか。",
+        "choices": [
+          "すべての 店{みせ}が 閉{し}まった",
+          "若{わか}い 人{ひと}が 新{あたら}しい 店{みせ}を 開{ひら}いて いる",
+          "スーパーが なくなった"
+        ],
+        "answer": 1,
+        "explanation": "「空き店舗を利用して、若い人たちがおしゃれなカフェや雑貨屋を開くケースが増えてきた」と書いてあります。"
+      },
+      {
+        "question": "筆者{ひっしゃ}は 商店街{しょうてんがい}の 未来{みらい}を どう 考{かんが}えて いるか。",
+        "choices": [
+          "完全{かんぜん}に なくなる だろう",
+          "新{あたら}しい 形{かたち}で 生{う}まれ変{か}わるかも しれない",
+          "昔{むかし}のままで 変{か}わらない"
+        ],
+        "answer": 1,
+        "explanation": "「新しい形で生まれ変わろうとしているのかもしれない」と述べています。"
+      },
+      {
+        "question": "子{こ}どもの 頃{ころ}、商店街{しょうてんがい}は どんな 様子{ようす}でしたか。",
+        "choices": [
+          "静{しず}かだった",
+          "買{か}い物{もの}客{きゃく}で にぎわって いた",
+          "店{みせ}が 少{すく}なかった"
+        ],
+        "answer": 1,
+        "explanation": "「いつも買い物客でにぎわっていた」と書いてあります。"
+      },
+      {
+        "question": "空{あ}き店舗{てんぽ}は 今{いま}、どのように 使{つか}われて いるか。",
+        "choices": [
+          "そのまま 空{あ}いて いる",
+          "若{わか}い 人{ひと}が カフェや 雑貨屋{ざっかや}を 開{ひら}いて いる",
+          "こわされて いる"
+        ],
+        "answer": 1,
+        "explanation": "「空き店舗を利用して、若い人たちがおしゃれなカフェや雑貨屋を開くケースが増えてきた」と書いてあります。"
+      }
+    ],
+    "difficulty": "sulit",
+    "theme": "shakai",
+    "translation_en": "In the town where I live, there is a shopping street (shotengai) that has existed for a long time.\nWhen I was a child, vegetable shops, fish shops, and bakeries lined the street, and it was always crowded with shoppers.\nHowever, since a large supermarket was built nearby, fewer people visit the shopping street, and shops that keep their shutters closed have become conspicuous.\nStill, recently, making use of empty shops, cases of young people opening cafés or stylish specialty shops are increasing.\nThis old shopping street may be turning into a new form."
+  },
+  {
+    "id": "N3_M03",
+    "title": "スマホの 充電{じゅうでん}習慣{しゅうかん}",
+    "text": "スマートフォンの バッテリーは、0%に なって から 充電{じゅうでん}するより、\n20%ぐらいで 充電{じゅうでん}を 始{はじ}める ほうが、バッテリーの 寿命{じゅみょう}が 長{なが}く なると 言{い}われて いる。",
+    "translation": "Baterai smartphone, dikatakan lebih baik mulai diisi daya sekitar 20% daripada menunggu sampai 0%, karena itu bisa membuat umur baterai lebih panjang.",
+    "vocab": [
+      {
+        "word": "充電",
+        "reading": "じゅうでん",
+        "meaning": "pengisian daya",
+        "meaning_en": "charging"
+      },
+      {
+        "word": "寿命",
+        "reading": "じゅみょう",
+        "meaning": "umur/masa pakai",
+        "meaning_en": "lifespan"
+      }
+    ],
+    "questions": [
+      {
+        "question": "バッテリーの 寿命{じゅみょう}を 長{なが}く する ためには どうすれば いいか。",
+        "choices": [
+          "0%に なってから 充電{じゅうでん}する",
+          "20%ぐらいで 充電{じゅうでん}を 始{はじ}める",
+          "毎日{まいにち} 100%まで 使{つか}う"
+        ],
+        "answer": 1,
+        "explanation": "「20%ぐらいで充電を始めるほうが、バッテリーの寿命が長くなる」と書いてあります。"
+      },
+      {
+        "question": "バッテリーの 寿命{じゅみょう}を 縮{ちぢ}める 充電{じゅうでん}の 仕方{しかた}は どちらか。",
+        "choices": [
+          "20%ぐらいで 充電{じゅうでん}を 始{はじ}める",
+          "0%に なって から 充電{じゅうでん}する",
+          "50%で 充電{じゅうでん}する"
+        ],
+        "answer": 1,
+        "explanation": "「0%になってから充電するより、20%ぐらいで充電を始めるほうが、バッテリーの寿命が長くなる」と書いてあります。"
+      }
+    ],
+    "difficulty": "mudah",
+    "theme": "nichijou",
+    "translation_en": "It is said that you should start charging your smartphone battery at around 20%, rather than waiting until it reaches 0%, because this can make the battery last longer."
+  },
+  {
+    "id": "N3_M04",
+    "title": "カフェの 新{あたら}しい メニュー",
+    "text": "駅前{えきまえ}の カフェで、今月{こんげつ}から 新{あたら}しい メニューが 始{はじ}まった。\n地元{じもと}の 果物{くだもの}を 使{つか}った ドリンクが 人気{にんき}で、SNSでも 話題{わだい}に なって いる。",
+    "translation": "Di kafe depan stasiun, mulai bulan ini menu baru dimulai.\nMinuman yang menggunakan buah lokal populer, dan menjadi topik pembicaraan di media sosial juga.",
+    "vocab": [
+      {
+        "word": "地元",
+        "reading": "じもと",
+        "meaning": "daerah setempat/lokal",
+        "meaning_en": "local, the local area"
+      },
+      {
+        "word": "話題",
+        "reading": "わだい",
+        "meaning": "topik pembicaraan",
+        "meaning_en": "topic of conversation"
+      }
+    ],
+    "questions": [
+      {
+        "question": "新{あたら}しい メニューで 何{なに}が 人気{にんき}か。",
+        "choices": [
+          "地元{じもと}の 果物{くだもの}を 使{つか}った ドリンク",
+          "コーヒー",
+          "ケーキ"
+        ],
+        "answer": 0,
+        "explanation": "「地元の果物を使ったドリンクが人気で」と書いてあります。"
+      },
+      {
+        "question": "新{あたら}しい メニューの ドリンクの 特徴{とくちょう}は 何{なに}か。",
+        "choices": [
+          "安{やす}い こと",
+          "地元{じもと}の 果物{くだもの}を 使{つか}って いる こと",
+          "冷{つめ}たい こと"
+        ],
+        "answer": 1,
+        "explanation": "「地元の果物を使ったドリンクが人気で」と書いてあります。"
+      }
+    ],
+    "difficulty": "mudah",
+    "theme": "nichijou",
+    "translation_en": "At the café in front of the station, a new menu started this month.\nDrinks made with local fruit are popular and have also become a topic of conversation on social media."
+  },
+  {
+    "id": "N3_06",
+    "title": "SNSとの つきあい方{かた}",
+    "text": "SNSは 便利{べんり}な コミュニケーション手段{しゅだん}である 一方{いっぽう}で、使{つか}い方{かた}を 誤{あやま}ると、\n精神{せいしん}的{てき}な 負担{ふたん}に なる ことも ある。他人{たにん}の 楽{たの}しそうな 投稿{とうこう}ばかり 見{み}て いると、\n自分{じぶん}の 生活{せいかつ}と 比{くら}べて 落{お}ち込{こ}んで しまう 人{ひと}も 少{すく}なくない。\n専門家{せんもんか}は、SNSを 見{み}る 時間{じかん}を 決{き}めたり、通知{つうち}を オフに したり する ことを\nすすめて いる。上手{じょうず}に つきあう ことが 大切{たいせつ}だ。",
+    "translation": "SNS adalah alat komunikasi yang praktis, tapi di sisi lain, jika cara pakainya salah, bisa juga menjadi beban mental.\nTidak sedikit orang yang jadi murung karena membandingkan hidupnya sendiri setelah terus melihat postingan orang lain yang terlihat menyenangkan.\nAhli menyarankan untuk menentukan waktu melihat SNS, atau mematikan notifikasi.\nPenting untuk berteman dengan SNS secara bijak.",
+    "vocab": [
+      {
+        "word": "投稿",
+        "reading": "とうこう",
+        "meaning": "unggahan/postingan",
+        "meaning_en": "post"
+      },
+      {
+        "word": "落ち込む",
+        "reading": "おちこむ",
+        "meaning": "murung/terpuruk",
+        "meaning_en": "to feel down, to become depressed"
+      },
+      {
+        "word": "通知",
+        "reading": "つうち",
+        "meaning": "notifikasi",
+        "meaning_en": "notification"
+      }
+    ],
+    "questions": [
+      {
+        "question": "SNSの 使{つか}い方{かた}を 誤{あやま}ると どう なる ことが あるか。",
+        "choices": [
+          "お金{かね}が かかる",
+          "精神{せいしん}的{てき}な 負担{ふたん}に なる",
+          "友達{ともだち}が 増{ふ}える"
+        ],
+        "answer": 1,
+        "explanation": "「使い方を誤ると、精神的な負担になることもある」と書いてあります。"
+      },
+      {
+        "question": "専門家{せんもんか}は 何{なに}を すすめて いるか。",
+        "choices": [
+          "SNSを やめる こと",
+          "見{み}る 時間{じかん}を 決{き}めたり 通知{つうち}を オフに したり する こと",
+          "もっと 投稿{とうこう}する こと"
+        ],
+        "answer": 1,
+        "explanation": "「SNSを見る時間を決めたり、通知をオフにしたりすることをすすめている」と書いてあります。"
+      },
+      {
+        "question": "落{お}ち込{こ}んで しまう 人{ひと}は なぜ そう なるか。",
+        "choices": [
+          "SNSが 使{つか}えないから",
+          "他人{たにん}の 楽{たの}しそうな 投稿{とうこう}と 自分{じぶん}の 生活{せいかつ}を 比{くら}べるから",
+          "友達{ともだち}が いないから"
+        ],
+        "answer": 1,
+        "explanation": "「他人の楽しそうな投稿ばかり見ていると、自分の生活と比べて落ち込んでしまう人も少なくない」と書いてあります。"
+      }
+    ],
+    "difficulty": "sedang",
+    "theme": "shakai",
+    "translation_en": "Social media is a convenient communication tool, but on the other hand, if used the wrong way, it can also become a mental burden.\nNot a few people become depressed by comparing their own lives after continuing to see other people's posts that look enjoyable.\nExperts recommend setting a time for checking social media or turning off notifications.\nIt is important to get along with social media wisely."
+  },
+  {
+    "id": "N3_07",
+    "title": "一人{ひとり}暮{ぐ}らしの 始{はじ}め方{かた}",
+    "text": "大学{だいがく}進学{しんがく}を きっかけに、一人{ひとり}暮{ぐ}らしを 始{はじ}める 人{ひと}は 多{おお}い。\n初{はじ}めての 一人{ひとり}暮{ぐ}らしでは、家賃{やちん}だけで なく、電気{でんき}・ガス・水道{すいどう}などの\n光熱費{こうねつひ}も かかる ことを 忘{わす}れては いけない。\nまた、料理{りょうり}や 掃除{そうじ}、洗濯{せんたく}を すべて 自分{じぶん}で やらなければ ならない ため、\n最初{さいしょ}は 大変{たいへん}に 感{かん}じる かも しれない。しかし、少{すこ}しずつ 生活{せいかつ}リズムを\n作{つく}って いけば、一人{ひとり}暮{ぐ}らしは 自由{じゆう}で 楽{たの}しい ものに なる はずだ。",
+    "translation": "Banyak orang yang mulai hidup sendiri terpicu oleh masuk kuliah.\nDalam hidup sendiri untuk pertama kalinya, jangan lupa bahwa bukan hanya biaya sewa, tapi juga ada biaya listrik-gas-air (utilitas) yang harus dikeluarkan.\nSelain itu, karena harus melakukan sendiri semua hal seperti memasak, membersihkan, dan mencuci, awalnya mungkin terasa berat.\nNamun, jika sedikit demi sedikit membangun ritme hidup, hidup sendiri seharusnya menjadi hal yang bebas dan menyenangkan.",
+    "vocab": [
+      {
+        "word": "光熱費",
+        "reading": "こうねつひ",
+        "meaning": "biaya utilitas (listrik/gas/air)",
+        "meaning_en": "utility costs (electricity, gas, water)"
+      },
+      {
+        "word": "家賃",
+        "reading": "やちん",
+        "meaning": "biaya sewa",
+        "meaning_en": "rent"
+      }
+    ],
+    "questions": [
+      {
+        "question": "一人{ひとり}暮{ぐ}らしで 忘{わす}れては いけない ことは 何{なに}か。",
+        "choices": [
+          "家賃{やちん}だけ かかる こと",
+          "光熱費{こうねつひ}も かかる こと",
+          "お金{かね}が かからない こと"
+        ],
+        "answer": 1,
+        "explanation": "「光熱費もかかることを忘れてはいけない」と書いてあります。"
+      },
+      {
+        "question": "最初{さいしょ}は なぜ 大変{たいへん}に 感{かん}じるか。",
+        "choices": [
+          "お金{かね}が ないから",
+          "家事{かじ}を すべて 自分{じぶん}で やらなければ ならないから",
+          "友達{ともだち}が いないから"
+        ],
+        "answer": 1,
+        "explanation": "「料理や掃除、洗濯をすべて自分でやらなければならないため」と書いてあります。"
+      },
+      {
+        "question": "一人{ひとり}暮{ぐ}らしを 始{はじ}める きっかけとして 挙{あ}げられて いるのは 何{なに}か。",
+        "choices": [
+          "結婚{けっこん}",
+          "大学{だいがく}進学{しんがく}",
+          "退職{たいしょく}"
+        ],
+        "answer": 1,
+        "explanation": "「大学進学をきっかけに、一人暮らしを始める人は多い」と書いてあります。"
+      }
+    ],
+    "difficulty": "sedang",
+    "theme": "nichijou",
+    "translation_en": "Many people start living alone triggered by entering university.\nWhen living alone for the first time, don't forget that besides rent, there are also utility costs (electricity, gas, water) to pay.\nIn addition, since you have to do everything yourself, such as cooking, cleaning, and laundry, it may feel hard at first.\nHowever, if you build a life rhythm little by little, living alone should become something free and enjoyable."
+  },
+  {
+    "id": "N3_S03",
+    "title": "ボランティア活動{かつどう}の 意義{いぎ}",
+    "text": "災害{さいがい}が 起{お}こる たびに、多{おお}くの ボランティアが 被災地{ひさいち}に 集{あつ}まる。\n彼{かれ}らは 報酬{ほうしゅう}を もらう わけでは なく、自分{じぶん}の 時間{じかん}と 労力{ろうりょく}を 使{つか}って\n見{み}知{し}らぬ 人{ひと}々{びと}を 助{たす}けようと する。この 行動{こうどう}の 背後{はいご}には、\n「誰{だれ}かの 役{やく}に 立{た}ちたい」という 純粋{じゅんすい}な 気持{きも}ちが あるのだろう。\n一方{いっぽう}で、ボランティアには 専門{せんもん}的{てき}な 知識{ちしき}が 不足{ふそく}して いる 場合{ばあい}も あり、\n現場{げんば}が 混乱{こんらん}する ことも 指摘{してき}されて いる。ボランティアを 効果{こうか}的{てき}に 活{い}かす\nためには、事前{じぜん}の 研修{けんしゅう}や、専門{せんもん}家{か}との 連携{れんけい}が 欠{か}かせない。",
+    "translation": "Setiap kali bencana terjadi, banyak relawan berkumpul di daerah bencana.\nMereka tidak dibayar, tapi menggunakan waktu dan tenaga sendiri untuk mencoba membantu orang-orang asing yang tidak dikenal.\nDi balik tindakan ini, mungkin ada perasaan murni \"ingin berguna bagi seseorang\".\nDi sisi lain, ada kasus di mana relawan kekurangan pengetahuan spesifik, dan ditunjukkan bahwa hal itu bisa membuat lapangan menjadi kacau.\nUntuk memanfaatkan relawan secara efektif, pelatihan sebelumnya dan kerja sama dengan ahli tidak bisa dihindari.",
+    "vocab": [
+      {
+        "word": "被災地",
+        "reading": "ひさいち",
+        "meaning": "daerah bencana",
+        "meaning_en": "disaster area"
+      },
+      {
+        "word": "報酬",
+        "reading": "ほうしゅう",
+        "meaning": "imbalan/gaji",
+        "meaning_en": "reward, pay"
+      },
+      {
+        "word": "連携",
+        "reading": "れんけい",
+        "meaning": "kerja sama/kolaborasi",
+        "meaning_en": "cooperation, collaboration"
+      }
+    ],
+    "questions": [
+      {
+        "question": "ボランティアの 行動{こうどう}の 背後{はいご}に あるのは 何{なに}だと 述{の}べられて いるか。",
+        "choices": [
+          "お金{かね}を もらいたい 気持{きも}ち",
+          "誰{だれ}かの 役{やく}に 立{た}ちたい 純粋{じゅんすい}な 気持{きも}ち",
+          "有名{ゆうめい}に なりたい 気持{きも}ち"
+        ],
+        "answer": 1,
+        "explanation": "「『誰かの役に立ちたい』という純粋な気持ちがあるのだろう」と書いてあります。"
+      },
+      {
+        "question": "ボランティアの 問題点{もんだいてん}として 何{なに}が 挙{あ}げられて いるか。",
+        "choices": [
+          "人{ひと}が 集{あつ}まりすぎる こと",
+          "専門{せんもん}的{てき}な 知識{ちしき}が 不足{ふそく}して 現場{げんば}が 混乱{こんらん}する こと",
+          "お金{かね}が かかりすぎる こと"
+        ],
+        "answer": 1,
+        "explanation": "「専門的な知識が不足している場合もあり、現場が混乱することも指摘されている」と書いてあります。"
+      },
+      {
+        "question": "ボランティアを 効果{こうか}的{てき}に 活{い}かす ために 必要{ひつよう}な ことは 何{なに}か。",
+        "choices": [
+          "ボランティアの 数{かず}を 増{ふ}やす こと",
+          "事前{じぜん}の 研修{けんしゅう}や 専門家{せんもんか}との 連携{れんけい}",
+          "お金{かね}を 集{あつ}める こと"
+        ],
+        "answer": 1,
+        "explanation": "「事前の研修や、専門家との連携が欠かせない」と書いてあります。"
+      },
+      {
+        "question": "ボランティアは 報酬{ほうしゅう}を もらって いるか。",
+        "choices": [
+          "もらって いる",
+          "もらって いない",
+          "場合{ばあい}に よる"
+        ],
+        "answer": 1,
+        "explanation": "「彼らは報酬をもらうわけではなく」と書いてあります。"
+      },
+      {
+        "question": "ボランティアが 効果{こうか}的{てき}に 活動{かつどう}する ために 欠{か}かせない ものは 何{なに}か。",
+        "choices": [
+          "たくさんの お金{かね}",
+          "事前{じぜん}の 研修{けんしゅう}や 専門家{せんもんか}との 連携{れんけい}",
+          "多{おお}くの 経験{けいけん}年数{ねんすう}"
+        ],
+        "answer": 1,
+        "explanation": "「事前の研修や、専門家との連携が欠かせない」と書いてあります。"
+      }
+    ],
+    "difficulty": "sulit",
+    "theme": "shakai",
+    "translation_en": "Whenever a disaster occurs, many volunteers gather in the disaster area.\nThey are not paid, but use their own time and energy to try to help people they don't even know.\nBehind these actions, there may be a pure feeling of \"wanting to be of use to someone.\"\nOn the other hand, there are cases where volunteers lack specific knowledge, and it has been pointed out that this can cause confusion at the site.\nTo make effective use of volunteers, prior training and cooperation with experts are indispensable."
+  },
+  {
+    "id": "N3_S04",
+    "title": "外国語{がいこくご}学習{がくしゅう}の コツ",
+    "text": "外国語{がいこくご}を 効率{こうりつ}よく 身{み}に つける ためには、ただ 単語{たんご}や 文法{ぶんぽう}を\n覚{おぼ}えるだけでは 不十分{ふじゅうぶん}だと 言{い}われて いる。実際{じっさい}に その 言語{げんご}を 使{つか}う\n機会{きかい}を できるだけ 多{おお}く 作{つく}る ことが 重要{じゅうよう}だ。たとえば、その 言語{げんご}の\n映画{えいが}や 音楽{おんがく}を 楽{たの}しんだり、ネイティブスピーカーと 会話{かいわ}したり する ことで、\n自然{しぜん}な 表現{ひょうげん}を 身{み}に つける ことが できる。\nまた、間違{まちが}いを 恐{おそ}れずに どんどん 話{はな}す ことも 大切{たいせつ}だ。完璧{かんぺき}を\n目指{めざ}すより、まず 伝{つた}えたい ことを 伝{つた}えようと する 姿勢{しせい}が、\n上達{じょうたつ}への 近道{ちかみち}だと 言{い}えるだろう。",
+    "translation": "Untuk menguasai bahasa asing secara efisien, dikatakan bahwa hanya menghafal kosakata dan tata bahasa saja tidak cukup.\nPenting untuk menciptakan sebanyak mungkin kesempatan untuk benar-benar menggunakan bahasa itu.\nMisalnya, dengan menikmati film atau musik dalam bahasa itu, atau bercakap-cakap dengan penutur asli, kita bisa menguasai ekspresi yang alami.\nSelain itu, penting juga untuk terus berbicara tanpa takut salah.\nDaripada menargetkan kesempurnaan, sikap untuk mencoba menyampaikan apa yang ingin disampaikan terlebih dahulu bisa dikatakan sebagai jalan pintas menuju kemajuan.",
+    "vocab": [
+      {
+        "word": "身につける",
+        "reading": "みにつける",
+        "meaning": "menguasai",
+        "meaning_en": "to acquire, to master"
+      },
+      {
+        "word": "近道",
+        "reading": "ちかみち",
+        "meaning": "jalan pintas",
+        "meaning_en": "shortcut"
+      }
+    ],
+    "questions": [
+      {
+        "question": "外国語{がいこくご}を 効率{こうりつ}よく 身{み}に つける ために 重要{じゅうよう}な ことは 何{なに}か。",
+        "choices": [
+          "単語{たんご}を たくさん 覚{おぼ}える こと",
+          "その 言語{げんご}を 使{つか}う 機会{きかい}を できるだけ 多{おお}く 作{つく}る こと",
+          "文法{ぶんぽう}の 本{ほん}を 読{よ}む こと"
+        ],
+        "answer": 1,
+        "explanation": "「実際にその言語を使う機会をできるだけ多く作ることが重要だ」と書いてあります。"
+      },
+      {
+        "question": "筆者{ひっしゃ}が 大切{たいせつ}だと 述{の}べて いる 姿勢{しせい}は 何{なに}か。",
+        "choices": [
+          "完璧{かんぺき}を 目指{めざ}す こと",
+          "間違{まちが}いを 恐{おそ}れずに 話{はな}す こと",
+          "静{しず}かに 聞{き}くだけの こと"
+        ],
+        "answer": 1,
+        "explanation": "「間違いを恐れずにどんどん話すことも大切だ」と書いてあります。"
+      },
+      {
+        "question": "外国語{がいこくご}を 身{み}に つける ために、映画{えいが}や 音楽{おんがく}を 楽{たの}しむ ことは どんな 意味{いみ}が あるか。",
+        "choices": [
+          "時間{じかん}を つぶす だけ",
+          "自然{しぜん}な 表現{ひょうげん}を 身{み}に つける ことが できる",
+          "テストで いい 点{てん}が 取{と}れる"
+        ],
+        "answer": 1,
+        "explanation": "「自然な表現を身につけることができる」と書いてあります。"
+      },
+      {
+        "question": "筆者{ひっしゃ}が 上達{じょうたつ}への 近道{ちかみち}だと 考{かんが}えて いるのは 何{なに}か。",
+        "choices": [
+          "完璧{かんぺき}を 目指{めざ}す こと",
+          "間違{まちが}いを 恐{おそ}れずに 話{はな}そうとする 姿勢{しせい}",
+          "文法{ぶんぽう}の 本{ほん}を たくさん 読{よ}む こと"
+        ],
+        "answer": 1,
+        "explanation": "「伝えたいことを伝えようとする姿勢が、上達への近道だと言えるだろう」と書いてあります。"
+      }
+    ],
+    "difficulty": "sulit",
+    "theme": "ryokou",
+    "translation_en": "To master a foreign language efficiently, it is said that memorizing vocabulary and grammar alone is not enough.\nIt is important to create as many opportunities as possible to actually use that language.\nFor example, by enjoying movies or music in that language, or talking with native speakers, we can acquire natural expressions.\nIt is also important to keep speaking without being afraid of making mistakes.\nRather than aiming for perfection, the attitude of first trying to convey what you want to say can be called a shortcut to progress."
+  }
+]

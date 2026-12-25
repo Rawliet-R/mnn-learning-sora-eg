@@ -1,0 +1,80 @@
+{
+  "name": "MNN Learning — Learn Japanese (Minna no Nihongo)",
+  "short_name": "MNN Learning",
+  "version": "3.7.3",
+  "id": "/?source=pwa",
+  "start_url": "/?source=pwa",
+  "scope": "/",
+  "display": "standalone",
+  "display_override": [
+    "window-controls-overlay",
+    "standalone"
+  ],
+  "background_color": "#f7f9fd",
+  "theme_color": "#f7f9fd",
+  "orientation-note": "Intentionally omitted — see comment in README/manifest history: neither 'any' nor 'natural' correctly respected the OS auto-rotate toggle when packaged via PWABuilder (any = always rotates ignoring lock; natural = hard-locked ignoring lock). Omitting the key lets Android use its native unspecified default, which does follow the OS toggle.",
+  "lang": "en",
+  "dir": "ltr",
+  "categories": [
+    "education"
+  ],
+  "icons": [
+    {
+      "src": "icons/icon-128.png",
+      "sizes": "128x128",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-144.png",
+      "sizes": "144x144",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-152.png",
+      "sizes": "152x152",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512-maskable.png?v=3",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "icons/icon-192-maskable.png?v=3",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Flashcard",
+      "short_name": "Flashcard",
+      "description": "Latihan flashcard kosakata",
+      "url": "/?shortcut=flashcard",
+      "icons": [
+        {
+          "src": "icons/icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    }
+  ],
+  "description": "Learn Japanese with Minna no Nihongo Book I & II. Offline-ready PWA."
+}

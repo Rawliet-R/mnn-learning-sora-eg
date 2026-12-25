@@ -1,0 +1,915 @@
+[
+  {
+    "id": "N5_01",
+    "title": "自己{じこ}紹介{しょうかい}",
+    "text": "私{わたし}は アリです。インドネシア人{じん}です。20さいです。\n今{いま}、日本{にほん}で 働{はたら}いて います。仕事{しごと}は 楽{たの}しいです。\nしゅみは サッカーです。日曜日{にちようび}に 友達{ともだち}と サッカーを します。",
+    "translation": "Nama saya Ali. Saya orang Indonesia. Umur saya 20 tahun.\nSekarang, saya bekerja di Jepang. Pekerjaannya menyenangkan.\nHobi saya sepak bola. Hari Minggu saya main sepak bola dengan teman.",
+    "vocab": [
+      {
+        "word": "紹介",
+        "reading": "しょうかい",
+        "meaning": "perkenalan",
+        "meaning_en": "introduction"
+      },
+      {
+        "word": "働く",
+        "reading": "はたらく",
+        "meaning": "bekerja",
+        "meaning_en": "to work"
+      },
+      {
+        "word": "しゅみ",
+        "reading": "しゅみ",
+        "meaning": "hobi",
+        "meaning_en": "hobby"
+      }
+    ],
+    "questions": [
+      {
+        "question": "アリさんは 何{なん}さいですか。",
+        "choices": [
+          "18さい",
+          "20さい",
+          "25さい"
+        ],
+        "answer": 1,
+        "explanation": "文章に「20さいです」とはっきり書いてあります。"
+      },
+      {
+        "question": "アリさんは いつ サッカーを しますか。",
+        "choices": [
+          "土曜日",
+          "日曜日",
+          "毎日"
+        ],
+        "answer": 1,
+        "explanation": "「日曜日に友達とサッカーをします」と書いてあるので、答えは日曜日です。"
+      },
+      {
+        "question": "アリさんの しゅみは 何ですか。",
+        "choices": [
+          "サッカー",
+          "やきゅう",
+          "すいえい"
+        ],
+        "answer": 0,
+        "explanation": "「しゅみはサッカーです」と書いてあります。"
+      }
+    ],
+    "difficulty": "sedang",
+    "theme": "shigoto",
+    "translation_en": "My name is John. I am American. I am 20 years old.\nNow, I work in Japan. The work is fun.\nMy hobby is soccer. On Sundays I play soccer with my friends."
+  },
+  {
+    "id": "N5_02",
+    "title": "友達{ともだち}への メモ",
+    "text": "ゆきちゃん\n今日{きょう}、じゅぎょうの あとで 買{か}い物{もの}に 行{い}きます。\nだから、6じの えいがには 行{い}けません。ごめんなさい。\nまた 今度{こんど}、いっしょに 行{い}きましょう。\nアリより",
+    "translation": "Yuki-chan,\nHari ini, setelah kelas saya akan pergi belanja.\nJadi, saya tidak bisa pergi ke bioskop jam 6. Maaf ya.\nLain kali, ayo pergi bersama lagi.\nDari Ali",
+    "vocab": [
+      {
+        "word": "じゅぎょう",
+        "reading": "じゅぎょう",
+        "meaning": "kelas/pelajaran",
+        "meaning_en": "class, lesson"
+      },
+      {
+        "word": "買い物",
+        "reading": "かいもの",
+        "meaning": "belanja",
+        "meaning_en": "shopping"
+      },
+      {
+        "word": "今度",
+        "reading": "こんど",
+        "meaning": "lain kali",
+        "meaning_en": "next time"
+      }
+    ],
+    "questions": [
+      {
+        "question": "アリさんは 今日{きょう}、何{なに}を しますか。",
+        "choices": [
+          "えいがを 見{み}る",
+          "買{か}い物{もの}に 行{い}く",
+          "うちで 休{やす}む"
+        ],
+        "answer": 1,
+        "explanation": "「じゅぎょうのあとで買い物に行きます」と書いてあります。"
+      },
+      {
+        "question": "アリさんは どうして えいがに 行{い}けませんか。",
+        "choices": [
+          "いそがしいから",
+          "びょうきだから",
+          "おかねが ないから"
+        ],
+        "answer": 0,
+        "explanation": "買い物に行くので、6時のえいがに行く時間がありません。つまり、いそがしいからです。"
+      },
+      {
+        "question": "この メモは だれが 書きましたか。",
+        "choices": [
+          "ゆきちゃん",
+          "アリ",
+          "せんせい"
+        ],
+        "answer": 1,
+        "explanation": "メモの さいごに「アリより」と 書いてあります。"
+      }
+    ],
+    "difficulty": "sedang",
+    "theme": "nichijou",
+    "translation_en": "Yuki,\nToday, after class, I am going shopping.\nSo I can't go to the movies at 6 o'clock. Sorry.\nNext time, let's go together again.\nFrom John"
+  },
+  {
+    "id": "N5_03",
+    "title": "明日{あした}の 天気{てんき}",
+    "text": "今日{きょう}は はれです。あついです。\nでも、明日{あした}は 雨{あめ}が ふります。かぜも つよいです。\n明日{あした}、出{で}かける 人{ひと}は かさを 持{も}って いって ください。",
+    "translation": "Hari ini cerah. Panas.\nTapi, besok akan hujan. Anginnya juga kencang.\nBesok, orang yang mau keluar tolong bawa payung.",
+    "vocab": [
+      {
+        "word": "はれ",
+        "reading": "はれ",
+        "meaning": "cerah",
+        "meaning_en": "sunny"
+      },
+      {
+        "word": "かぜ",
+        "reading": "かぜ",
+        "meaning": "angin",
+        "meaning_en": "wind"
+      },
+      {
+        "word": "出かける",
+        "reading": "でかける",
+        "meaning": "keluar rumah/pergi",
+        "meaning_en": "to go out"
+      }
+    ],
+    "questions": [
+      {
+        "question": "明日{あした}の 天気{てんき}は どうですか。",
+        "choices": [
+          "はれ",
+          "雨{あめ}",
+          "ゆき"
+        ],
+        "answer": 1,
+        "explanation": "「明日は雨がふります」と書いてあります。"
+      },
+      {
+        "question": "明日{あした} 出{で}かける 人{ひと}は 何{なに}を 持{も}って いきますか。",
+        "choices": [
+          "ぼうし",
+          "かさ",
+          "水{みず}"
+        ],
+        "answer": 1,
+        "explanation": "「かさを持っていってください」と書いてあります。"
+      },
+      {
+        "question": "今日{きょう}の 天気{てんき}は どうですか。",
+        "choices": [
+          "はれ",
+          "雨{あめ}",
+          "ゆき"
+        ],
+        "answer": 0,
+        "explanation": "「今日ははれです」と書いてあります。"
+      }
+    ],
+    "difficulty": "sedang",
+    "theme": "nichijou",
+    "translation_en": "Today is sunny. It is hot.\nBut tomorrow it will rain. The wind will also be strong.\nTomorrow, please take an umbrella if you are going out."
+  },
+  {
+    "id": "N5_04",
+    "title": "私{わたし}の 一日{いちにち}",
+    "text": "私{わたし}は 毎朝{まいあさ}6じに おきます。それから、シャワーを あびます。\n7じに あさごはんを 食{た}べます。パンと ぎゅうにゅうです。\n8じに 家{いえ}を 出{で}て、電車{でんしゃ}で 会社{かいしゃ}に 行{い}きます。",
+    "translation": "Saya bangun jam 6 setiap pagi. Setelah itu, saya mandi.\nJam 7 saya makan sarapan. Roti dan susu.\nJam 8 saya keluar rumah, dan pergi ke kantor naik kereta.",
+    "vocab": [
+      {
+        "word": "毎朝",
+        "reading": "まいあさ",
+        "meaning": "setiap pagi",
+        "meaning_en": "every morning"
+      },
+      {
+        "word": "あびる",
+        "reading": "あびる",
+        "meaning": "mandi (shower)",
+        "meaning_en": "to take (a shower)"
+      },
+      {
+        "word": "出る",
+        "reading": "でる",
+        "meaning": "keluar",
+        "meaning_en": "to leave, to go out"
+      }
+    ],
+    "questions": [
+      {
+        "question": "この 人{ひと}は 何{なん}じに おきますか。",
+        "choices": [
+          "6じ",
+          "7じ",
+          "8じ"
+        ],
+        "answer": 0,
+        "explanation": "「毎朝6じにおきます」と書いてあります。"
+      },
+      {
+        "question": "会社{かいしゃ}まで 何{なに}で 行{い}きますか。",
+        "choices": [
+          "バス",
+          "電車{でんしゃ}",
+          "くるま"
+        ],
+        "answer": 1,
+        "explanation": "「電車で会社に行きます」と書いてあります。"
+      },
+      {
+        "question": "あさごはんは 何{なに}を 食{た}べますか。",
+        "choices": [
+          "ごはん",
+          "パンと ぎゅうにゅう",
+          "くだもの"
+        ],
+        "answer": 1,
+        "explanation": "「あさごはんを食べます。パンとぎゅうにゅうです」と書いてあります。"
+      }
+    ],
+    "difficulty": "sedang",
+    "theme": "nichijou",
+    "translation_en": "I get up at 6 every morning. After that, I take a shower.\nAt 7 I eat breakfast: bread and milk.\nAt 8 I leave the house and go to the office by train."
+  },
+  {
+    "id": "N5_05",
+    "title": "お店{みせ}の お知{し}らせ",
+    "text": "いつも ありがとうございます。\n来週{らいしゅう}の 月曜日{げつようび}から 金曜日{きんようび}まで、\nこの お店{みせ}は 休{やす}みです。\n土曜日{どようび}から また あきます。すみません。",
+    "translation": "Terima kasih selalu. \nMulai hari Senin sampai Jumat minggu depan,\ntoko ini libur.\nMulai hari Sabtu buka lagi. Mohon maaf.",
+    "vocab": [
+      {
+        "word": "来週",
+        "reading": "らいしゅう",
+        "meaning": "minggu depan",
+        "meaning_en": "next week"
+      },
+      {
+        "word": "休み",
+        "reading": "やすみ",
+        "meaning": "libur",
+        "meaning_en": "day off, closed"
+      },
+      {
+        "word": "あく",
+        "reading": "あく",
+        "meaning": "buka",
+        "meaning_en": "to open"
+      }
+    ],
+    "questions": [
+      {
+        "question": "お店{みせ}は いつから いつまで 休{やす}みですか。",
+        "choices": [
+          "月{げつ}よう日{び}から 金{きん}よう日{び}",
+          "土{ど}よう日{び}から 日{にち}よう日{び}",
+          "毎日{まいにち}"
+        ],
+        "answer": 0,
+        "explanation": "「月曜日から金曜日まで休みです」と書いてあります。"
+      },
+      {
+        "question": "お店{みせ}は 何{なに}よう日{び}から また あきますか。",
+        "choices": [
+          "金{きん}よう日{び}",
+          "土{ど}よう日{び}",
+          "日{にち}よう日{び}"
+        ],
+        "answer": 1,
+        "explanation": "「土曜日からまたあきます」と書いてあります。"
+      },
+      {
+        "question": "お店{みせ}は 何{なに}よう日{び}から 休{やす}みですか。",
+        "choices": [
+          "日{にち}よう日{び}",
+          "月{げつ}よう日{び}",
+          "土{ど}よう日{び}"
+        ],
+        "answer": 1,
+        "explanation": "「来週の月曜日から金曜日まで、この店は休みです」と書いてあります。"
+      }
+    ],
+    "difficulty": "sedang",
+    "theme": "nichijou",
+    "translation_en": "Thank you for your continued support.\nFrom Monday to Friday next week,\nthis shop will be closed.\nWe will open again from Saturday. We apologize for the inconvenience."
+  },
+  {
+    "id": "N5_M01",
+    "title": "買{か}い物{もの}メモ",
+    "text": "牛乳{ぎゅうにゅう}を 買{か}って ください。パンも 買{か}って ください。\nたまごは 買{か}わないで ください。うちに あります。",
+    "translation": "Tolong beli susu. Roti juga tolong beli.\nTelur jangan dibeli. Di rumah sudah ada.",
+    "vocab": [
+      {
+        "word": "牛乳",
+        "reading": "ぎゅうにゅう",
+        "meaning": "susu",
+        "meaning_en": "milk"
+      },
+      {
+        "word": "たまご",
+        "reading": "たまご",
+        "meaning": "telur",
+        "meaning_en": "egg"
+      }
+    ],
+    "questions": [
+      {
+        "question": "何{なに}を 買{か}いませんか。",
+        "choices": [
+          "牛乳{ぎゅうにゅう}",
+          "パン",
+          "たまご"
+        ],
+        "answer": 2,
+        "explanation": "「たまごは買わないでください」と書いてあります。"
+      },
+      {
+        "question": "パンは 買{か}いますか。",
+        "choices": [
+          "はい、買{か}います",
+          "いいえ、買{か}いません",
+          "わかりません"
+        ],
+        "answer": 0,
+        "explanation": "「パンも買ってください」と書いてあります。"
+      }
+    ],
+    "difficulty": "mudah",
+    "theme": "nichijou",
+    "translation_en": "Please buy milk. Please buy bread too.\nDon't buy eggs. We already have some at home."
+  },
+  {
+    "id": "N5_M02",
+    "title": "きょうの じゅぎょう",
+    "text": "きょうの じゅぎょうは 9じからです。きょうしつは 3かいです。\nしゅくだいを わすれないで ください。",
+    "translation": "Kelas hari ini mulai jam 9. Ruang kelasnya di lantai 3.\nJangan lupa PR-nya.",
+    "vocab": [
+      {
+        "word": "じゅぎょう",
+        "reading": "じゅぎょう",
+        "meaning": "kelas/pelajaran",
+        "meaning_en": "class, lesson"
+      },
+      {
+        "word": "しゅくだい",
+        "reading": "しゅくだい",
+        "meaning": "PR",
+        "meaning_en": "homework"
+      }
+    ],
+    "questions": [
+      {
+        "question": "きょうしつは 何{なん}かいですか。",
+        "choices": [
+          "2かい",
+          "3かい",
+          "4かい"
+        ],
+        "answer": 1,
+        "explanation": "「きょうしつは3かいです」と書いてあります。"
+      },
+      {
+        "question": "きょうの じゅぎょうは 何{なん}じからですか。",
+        "choices": [
+          "8じ",
+          "9じ",
+          "10じ"
+        ],
+        "answer": 1,
+        "explanation": "「きょうのじゅぎょうは9じからです」と書いてあります。"
+      }
+    ],
+    "difficulty": "mudah",
+    "theme": "shigoto",
+    "translation_en": "Today's class starts at 9. The classroom is on the 3rd floor.\nDon't forget your homework."
+  },
+  {
+    "id": "N5_S01",
+    "title": "しゅうまつの けいかく",
+    "text": "こんしゅうの どようびは、あさ 友達{ともだち}と こうえんで テニスを します。\nそれから、いっしょに おひるごはんを 食{た}べます。ひるごはんの あとは、わたしは かいものに 行{い}きます。\n友達{ともだち}は うちに かえります。にちようびは どこにも 行{い}きません。うちで ゆっくり 休{やす}みます。\nテレビを 見{み}たり、本{ほん}を 読{よ}んだり します。",
+    "translation": "Sabtu minggu ini, pagi hari saya main tenis di taman dengan teman.\nSetelah itu, kami makan siang bersama. Setelah makan siang, saya pergi belanja.\nTeman saya pulang ke rumah. Hari Minggu saya tidak pergi ke mana-mana. Saya istirahat santai di rumah.\nSaya menonton TV atau membaca buku.",
+    "vocab": [
+      {
+        "word": "けいかく",
+        "reading": "けいかく",
+        "meaning": "rencana",
+        "meaning_en": "plan"
+      },
+      {
+        "word": "ゆっくり",
+        "reading": "ゆっくり",
+        "meaning": "santai/perlahan",
+        "meaning_en": "slowly, leisurely"
+      }
+    ],
+    "questions": [
+      {
+        "question": "どようびの あさ、何{なに}を しますか。",
+        "choices": [
+          "かいもの",
+          "テニス",
+          "しゅくだい"
+        ],
+        "answer": 1,
+        "explanation": "「あさ友達とこうえんでテニスをします」と書いてあります。"
+      },
+      {
+        "question": "ひるごはんの あと、この 人{ひと}は 何{なに}を しますか。",
+        "choices": [
+          "かいものに 行{い}く",
+          "うちに かえる",
+          "テレビを 見{み}る"
+        ],
+        "answer": 0,
+        "explanation": "「ひるごはんのあとは、わたしはかいものに行きます」と書いてあります。"
+      },
+      {
+        "question": "にちようびは 何{なに}を しますか。",
+        "choices": [
+          "友達{ともだち}と あそぶ",
+          "うちで 休{やす}む",
+          "かいものに 行{い}く"
+        ],
+        "answer": 1,
+        "explanation": "「にちようびはどこにも行きません。うちでゆっくり休みます」と書いてあります。"
+      },
+      {
+        "question": "友達{ともだち}は ひるごはんの あとで どこへ 行{い}きますか。",
+        "choices": [
+          "かいもの",
+          "こうえん",
+          "うち"
+        ],
+        "answer": 2,
+        "explanation": "「友達はうちにかえります」と書いてあります。"
+      },
+      {
+        "question": "にちようびは どこへ 行{い}きますか。",
+        "choices": [
+          "こうえん",
+          "かいもの",
+          "どこにも 行{い}かない"
+        ],
+        "answer": 2,
+        "explanation": "「にちようびはどこにも行きません」と書いてあります。"
+      }
+    ],
+    "difficulty": "sulit",
+    "theme": "nichijou",
+    "translation_en": "This Saturday morning, I will play tennis in the park with a friend.\nAfter that, we will have lunch together. After lunch, I will go shopping.\nMy friend will go home. On Sunday I won't go anywhere. I will relax at home.\nI will watch TV or read a book."
+  },
+  {
+    "id": "N5_S02",
+    "title": "新{あたら}しい ペットの みせ",
+    "text": "らいしゅう、駅{えき}の 前{まえ}に 新{あたら}しい ペットの みせが できます。\nこの みせには、いぬや ねこや 小{ちい}さい 鳥{とり}が います。ペットの ごはんや おもちゃも 売{う}って います。\nみせは あさ10じから よる7じまで あいて います。げつようびは やすみです。\nオープンの 日{ひ}は、ペットを 見{み}に 来{き}た 人{ひと}に プレゼントが あります。",
+    "translation": "Minggu depan, toko hewan peliharaan baru akan dibuka di depan stasiun.\nDi toko ini, ada anjing, kucing, dan burung kecil. Makanan dan mainan hewan peliharaan juga dijual.\nToko buka dari jam 10 pagi sampai jam 7 malam. Hari Senin libur.\nPada hari pembukaan, ada hadiah untuk orang yang datang melihat hewan peliharaan.",
+    "vocab": [
+      {
+        "word": "ペット",
+        "reading": "ぺっと",
+        "meaning": "hewan peliharaan",
+        "meaning_en": "pet"
+      },
+      {
+        "word": "オープン",
+        "reading": "おーぷん",
+        "meaning": "pembukaan (toko)",
+        "meaning_en": "opening (of a shop)"
+      }
+    ],
+    "questions": [
+      {
+        "question": "みせは 何{なん}よう日{び}が やすみですか。",
+        "choices": [
+          "日{にち}よう日{び}",
+          "月{げつ}よう日{び}",
+          "土{ど}よう日{び}"
+        ],
+        "answer": 1,
+        "explanation": "「げつようびはやすみです」と書いてあります。"
+      },
+      {
+        "question": "みせに 何{なに}が いますか。",
+        "choices": [
+          "いぬと ねこと 鳥{とり}",
+          "さかなだけ",
+          "うさぎだけ"
+        ],
+        "answer": 0,
+        "explanation": "「いぬやねこや小さい鳥がいます」と書いてあります。"
+      },
+      {
+        "question": "オープンの 日{ひ}に 何{なに}が ありますか。",
+        "choices": [
+          "わりびき",
+          "プレゼント",
+          "パーティー"
+        ],
+        "answer": 1,
+        "explanation": "「ペットを見に来た人にプレゼントがあります」と書いてあります。"
+      },
+      {
+        "question": "みせは 何時{なんじ}から 何時{なんじ}まで あいていますか。",
+        "choices": [
+          "9じから 6じ",
+          "10じから 7じ",
+          "8じから 8じ"
+        ],
+        "answer": 1,
+        "explanation": "「みせはあさ10じからよる7じまであいています」と書いてあります。"
+      },
+      {
+        "question": "みせは どこに できますか。",
+        "choices": [
+          "学校{がっこう}の 前{まえ}",
+          "駅{えき}の 前{まえ}",
+          "こうえんの 前{まえ}"
+        ],
+        "answer": 1,
+        "explanation": "「駅の前に新しいペットのみせができます」と書いてあります。"
+      }
+    ],
+    "difficulty": "sulit",
+    "theme": "nichijou",
+    "translation_en": "Next week, a new pet shop will open in front of the station.\nThis shop has dogs, cats, and small birds. Pet food and toys are also sold.\nThe shop is open from 10 a.m. to 7 p.m. It is closed on Mondays.\nOn opening day, there is a gift for people who come to see the pets."
+  },
+  {
+    "id": "N5_M03",
+    "title": "家族{かぞく}の しょうかい",
+    "text": "わたしの かぞくは 4人{にん}です。ちちと ははと あにと わたしです。\nちちは かいしゃいんです。ははは りょうりが じょうずです。",
+    "translation": "Keluarga saya berjumlah 4 orang. Ayah, ibu, kakak laki-laki, dan saya.\nAyah adalah karyawan perusahaan. Ibu pandai memasak.",
+    "vocab": [
+      {
+        "word": "家族",
+        "reading": "かぞく",
+        "meaning": "keluarga",
+        "meaning_en": "family"
+      },
+      {
+        "word": "かいしゃいん",
+        "reading": "かいしゃいん",
+        "meaning": "karyawan perusahaan",
+        "meaning_en": "company employee"
+      }
+    ],
+    "questions": [
+      {
+        "question": "かぞくは 何人{なんにん}ですか。",
+        "choices": [
+          "3人{にん}",
+          "4人{にん}",
+          "5人{にん}"
+        ],
+        "answer": 1,
+        "explanation": "「わたしのかぞくは4人です」と書いてあります。"
+      },
+      {
+        "question": "ちちの しごとは 何{なに}ですか。",
+        "choices": [
+          "せんせい",
+          "かいしゃいん",
+          "いしゃ"
+        ],
+        "answer": 1,
+        "explanation": "「ちちはかいしゃいんです」と書いてあります。"
+      }
+    ],
+    "difficulty": "mudah",
+    "theme": "nichijou",
+    "translation_en": "My family has 4 people: my father, my mother, my older brother, and me.\nMy father is a company employee. My mother is good at cooking."
+  },
+  {
+    "id": "N5_M04",
+    "title": "たんじょうびパーティー",
+    "text": "土曜日{どようび}は わたしの たんじょうびです。\nよる7じから うちで パーティーを します。友達{ともだち}を よびました。",
+    "translation": "Hari Sabtu adalah hari ulang tahun saya.\nMulai jam 7 malam ada pesta di rumah. Saya sudah mengundang teman.",
+    "vocab": [
+      {
+        "word": "たんじょうび",
+        "reading": "たんじょうび",
+        "meaning": "ulang tahun",
+        "meaning_en": "birthday"
+      },
+      {
+        "word": "よぶ",
+        "reading": "よぶ",
+        "meaning": "mengundang/memanggil",
+        "meaning_en": "to invite, to call"
+      }
+    ],
+    "questions": [
+      {
+        "question": "パーティーは 何{なん}じからですか。",
+        "choices": [
+          "6じ",
+          "7じ",
+          "8じ"
+        ],
+        "answer": 1,
+        "explanation": "「よる7じからうちでパーティーをします」と書いてあります。"
+      },
+      {
+        "question": "パーティーは いつですか。",
+        "choices": [
+          "金{きん}よう日{び}",
+          "土{ど}よう日{び}",
+          "日{にち}よう日{び}"
+        ],
+        "answer": 1,
+        "explanation": "「土曜日はわたしのたんじょうびです」「よる7じからうちでパーティーをします」と書いてあります。"
+      }
+    ],
+    "difficulty": "mudah",
+    "theme": "nichijou",
+    "translation_en": "Saturday is my birthday.\nThere will be a party at my house from 7 p.m. I have already invited my friends."
+  },
+  {
+    "id": "N5_06",
+    "title": "びょういんへ 行{い}く",
+    "text": "きのうから 頭{あたま}が いたいです。今日{きょう}、びょういんへ 行{い}きました。\nお医者{いしゃ}さんは「かぜですね。くすりを のんで、うちで 休{やす}んで ください」と 言{い}いました。\n薬{くすり}は 1日{にち}に 3回{かい}、食{た}べた あとで のみます。",
+    "translation": "Sejak kemarin kepala saya sakit. Hari ini, saya pergi ke rumah sakit.\nDokternya berkata, \"Ini flu ya. Minum obat, dan istirahat di rumah.\"\nObatnya diminum 3 kali sehari, setelah makan.",
+    "vocab": [
+      {
+        "word": "頭",
+        "reading": "あたま",
+        "meaning": "kepala",
+        "meaning_en": "head"
+      },
+      {
+        "word": "お医者さん",
+        "reading": "おいしゃさん",
+        "meaning": "dokter",
+        "meaning_en": "doctor"
+      },
+      {
+        "word": "薬",
+        "reading": "くすり",
+        "meaning": "obat",
+        "meaning_en": "medicine"
+      }
+    ],
+    "questions": [
+      {
+        "question": "お医者{いしゃ}さんは 何{なに}を するように 言{い}いましたか。",
+        "choices": [
+          "すぐ 会社{かいしゃ}に 行{い}く",
+          "薬{くすり}を のんで 休{やす}む",
+          "たくさん あるく"
+        ],
+        "answer": 1,
+        "explanation": "「くすりをのんで、うちで休んでください」と書いてあります。"
+      },
+      {
+        "question": "薬{くすり}は いつ のみますか。",
+        "choices": [
+          "食{た}べる まえ",
+          "食{た}べた あと",
+          "ねる まえ"
+        ],
+        "answer": 1,
+        "explanation": "「食べたあとでのみます」と書いてあります。"
+      },
+      {
+        "question": "薬{くすり}は 1日{にち}に 何回{なんかい} のみますか。",
+        "choices": [
+          "1回{かい}",
+          "2回{かい}",
+          "3回{かい}"
+        ],
+        "answer": 2,
+        "explanation": "「1日に3回、食べたあとでのみます」と書いてあります。"
+      }
+    ],
+    "difficulty": "sedang",
+    "theme": "kenkou",
+    "translation_en": "My head has hurt since yesterday. Today, I went to the hospital.\nThe doctor said, \"It's a cold. Take some medicine and rest at home.\"\nTake the medicine 3 times a day, after meals."
+  },
+  {
+    "id": "N5_07",
+    "title": "ゆうびんきょくで",
+    "text": "今日{きょう}、ゆうびんきょくへ 行{い}きました。くにの かぞくに てがみを 送{おく}りたかったです。\nゆうびんきょくの 人{ひと}に「これは どのぐらい かかりますか」と 聞{き}きました。\n「ひこうきで 1しゅうかんぐらいです」と 言{い}われました。切手{きって}を 買{か}って、てがみを 出{だ}しました。",
+    "translation": "Hari ini, saya pergi ke kantor pos. Saya ingin mengirim surat ke keluarga di negara saya.\nSaya bertanya ke petugas kantor pos, \"Ini berapa lama waktunya?\"\nDijawab, \"Naik pesawat sekitar 1 minggu.\" Saya membeli perangko, dan mengirim suratnya.",
+    "vocab": [
+      {
+        "word": "ゆうびんきょく",
+        "reading": "ゆうびんきょく",
+        "meaning": "kantor pos",
+        "meaning_en": "post office"
+      },
+      {
+        "word": "切手",
+        "reading": "きって",
+        "meaning": "perangko",
+        "meaning_en": "stamp"
+      }
+    ],
+    "questions": [
+      {
+        "question": "この 人{ひと}は 何{なに}を 送{おく}りたかったですか。",
+        "choices": [
+          "にもつ",
+          "てがみ",
+          "おかね"
+        ],
+        "answer": 1,
+        "explanation": "「くにのかぞくにてがみを送りたかったです」と書いてあります。"
+      },
+      {
+        "question": "てがみは どのぐらいで つきますか。",
+        "choices": [
+          "1にち",
+          "1しゅうかん",
+          "1かげつ"
+        ],
+        "answer": 1,
+        "explanation": "「ひこうきで1しゅうかんぐらいです」と言われました。"
+      },
+      {
+        "question": "この 人{ひと}は 何{なに}を 買{か}いましたか。",
+        "choices": [
+          "はがき",
+          "切手{きって}",
+          "ふうとう"
+        ],
+        "answer": 1,
+        "explanation": "「切手を買って、てがみを出しました」と書いてあります。"
+      }
+    ],
+    "difficulty": "sedang",
+    "theme": "nichijou",
+    "translation_en": "Today, I went to the post office. I wanted to send a letter to my family in my home country.\nI asked the post office clerk, \"How long will this take?\"\nThe clerk answered, \"About 1 week by air.\" I bought stamps and sent the letter."
+  },
+  {
+    "id": "N5_S03",
+    "title": "はじめての りょうり",
+    "text": "きのう、はじめて 一人{ひとり}で ばんごはんを 作{つく}りました。カレーを 作{つく}りたかったです。\nでも、レシピが よく わからなくて、やさいを 切{き}るのに 1じかんも かかりました。\nつくって いる とき、へやが けむりで いっぱいに なって、びっくりしました。まどを あけて、けむりを 出{だ}しました。\nさいごに できた カレーは、少{すこ}し からかったですが、とても おいしかったです。\nこんどは もっと じょうずに 作{つく}りたいです。",
+    "translation": "Kemarin, untuk pertama kalinya saya memasak makan malam sendirian. Saya ingin membuat kari.\nTapi, saya tidak begitu paham resepnya, sampai memotong sayur saja butuh 1 jam.\nSaat sedang memasak, ruangan penuh dengan asap, saya kaget. Saya buka jendela, mengeluarkan asapnya.\nAkhirnya kari yang jadi sedikit pedas, tapi sangat enak.\nLain kali saya ingin membuatnya lebih baik lagi.",
+    "vocab": [
+      {
+        "word": "レシピ",
+        "reading": "れしぴ",
+        "meaning": "resep",
+        "meaning_en": "recipe"
+      },
+      {
+        "word": "けむり",
+        "reading": "けむり",
+        "meaning": "asap",
+        "meaning_en": "smoke"
+      },
+      {
+        "word": "からい",
+        "reading": "からい",
+        "meaning": "pedas",
+        "meaning_en": "spicy"
+      }
+    ],
+    "questions": [
+      {
+        "question": "何{なに}を 作{つく}りましたか。",
+        "choices": [
+          "ラーメン",
+          "カレー",
+          "すし"
+        ],
+        "answer": 1,
+        "explanation": "「カレーを作りたかったです」と書いてあります。"
+      },
+      {
+        "question": "やさいを 切{き}るのに どのぐらい かかりましたか。",
+        "choices": [
+          "30ぷん",
+          "1じかん",
+          "2じかん"
+        ],
+        "answer": 1,
+        "explanation": "「やさいを切るのに1じかんもかかりました」と書いてあります。"
+      },
+      {
+        "question": "こんどは どう したいですか。",
+        "choices": [
+          "もっと じょうずに 作{つく}りたい",
+          "もう 作{つく}りたくない",
+          "レストランに 行{い}きたい"
+        ],
+        "answer": 0,
+        "explanation": "さいごに「こんどは もっと じょうずに 作{つく}りたいです」と 言{い}っています。"
+      },
+      {
+        "question": "へやが けむりで いっぱいに なった とき、何{なに}を しましたか。",
+        "choices": [
+          "ドアを あけた",
+          "まどを あけた",
+          "水{みず}を かけた"
+        ],
+        "answer": 1,
+        "explanation": "「まどをあけて、けむりを出しました」と書いてあります。"
+      },
+      {
+        "question": "できた カレーは どうでしたか。",
+        "choices": [
+          "まずかった",
+          "からかったが おいしかった",
+          "あまかった"
+        ],
+        "answer": 1,
+        "explanation": "「少しからかったですが、とてもおいしかったです」と書いてあります。"
+      }
+    ],
+    "difficulty": "sulit",
+    "theme": "nichijou",
+    "translation_en": "Yesterday, I cooked dinner all by myself for the first time. I wanted to make curry.\nBut I didn't really understand the recipe, and even cutting the vegetables took 1 hour.\nWhile I was cooking, the room filled with smoke and I was shocked. I opened the window and let the smoke out.\nIn the end, the curry I made was a little spicy, but very delicious.\nNext time I want to make it even better."
+  },
+  {
+    "id": "N5_S04",
+    "title": "電車{でんしゃ}の じこ",
+    "text": "今日{きょう}の あさ、しごとに 行{い}く とき、電車{でんしゃ}が とまりました。\nアナウンスで「じこの ため、電車{でんしゃ}は 30ぷん とまります」と 言{い}いました。\n駅{えき}には 人{ひと}が たくさん いて、みんな こまった かおを して いました。\nわたしは 会社{かいしゃ}に でんわを して、「電車{でんしゃ}が とまって いるので、少{すこ}し おくれます」と 言{い}いました。\nけっきょく、いつもより 1じかん おそく 会社{かいしゃ}に つきました。",
+    "translation": "Pagi ini, saat berangkat kerja, kereta berhenti.\nDi pengumuman dikatakan, \"Karena kecelakaan, kereta akan berhenti selama 30 menit.\"\nDi stasiun ada banyak orang, semuanya terlihat bingung/kesal.\nSaya menelepon kantor, dan bilang, \"Karena kereta berhenti, saya akan sedikit terlambat.\"\nAkhirnya, saya sampai kantor 1 jam lebih lambat dari biasanya.",
+    "vocab": [
+      {
+        "word": "じこ",
+        "reading": "じこ",
+        "meaning": "kecelakaan",
+        "meaning_en": "accident"
+      },
+      {
+        "word": "アナウンス",
+        "reading": "あなうんす",
+        "meaning": "pengumuman",
+        "meaning_en": "announcement"
+      },
+      {
+        "word": "けっきょく",
+        "reading": "けっきょく",
+        "meaning": "akhirnya",
+        "meaning_en": "in the end"
+      }
+    ],
+    "questions": [
+      {
+        "question": "どうして 電車{でんしゃ}が とまりましたか。",
+        "choices": [
+          "じこの ため",
+          "雨{あめ}の ため",
+          "こしょうの ため"
+        ],
+        "answer": 0,
+        "explanation": "「じこのため、電車はとまります」と言いました。"
+      },
+      {
+        "question": "この 人{ひと}は 会社{かいしゃ}に 何{なに}を しましたか。",
+        "choices": [
+          "メールを 送{おく}った",
+          "でんわを した",
+          "何{なに}も しなかった"
+        ],
+        "answer": 1,
+        "explanation": "「会社にでんわをして」と書いてあります。"
+      },
+      {
+        "question": "会社{かいしゃ}に いつもより どのぐらい おそく つきましたか。",
+        "choices": [
+          "30ぷん",
+          "1じかん",
+          "2じかん"
+        ],
+        "answer": 1,
+        "explanation": "「いつもより1じかんおそく会社につきました」と書いてあります。"
+      },
+      {
+        "question": "駅{えき}には どんな 人{ひと}が いましたか。",
+        "choices": [
+          "だれも いなかった",
+          "たくさんの 人{ひと}が いた",
+          "子{こ}どもだけ いた"
+        ],
+        "answer": 1,
+        "explanation": "「駅には人がたくさんいて」と書いてあります。"
+      },
+      {
+        "question": "この 人{ひと}は 会社{かいしゃ}に 何{なん}と 言{い}いましたか。",
+        "choices": [
+          "今日{きょう}は 休{やす}みます",
+          "電車{でんしゃ}が とまって いるので おくれます",
+          "もう 行{い}きません"
+        ],
+        "answer": 1,
+        "explanation": "「電車がとまっているので、少しおくれます」と言いました。"
+      }
+    ],
+    "difficulty": "sulit",
+    "theme": "shigoto",
+    "translation_en": "This morning, on my way to work, the train stopped.\nAn announcement said, \"Because of an accident, the train will be stopped for 30 minutes.\"\nThere were many people at the station, and everyone looked confused and upset.\nI called my office and said, \"Because the train has stopped, I will be a little late.\"\nIn the end, I arrived at the office 1 hour later than usual."
+  }
+]
