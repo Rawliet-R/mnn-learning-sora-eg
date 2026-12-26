@@ -12,14 +12,16 @@ const adminStub = { apps: [1], initializeApp() {}, credential: { cert: () => ({}
   firestore: Object.assign(() => fakeDb, { FieldValue: { serverTimestamp: () => 'TS' } }),
   auth: () => ({ getUserByEmail: async (e) => { if (authUsers[e]) return { uid: authUsers[e] }; const x = new Error('nf'); x.code = 'auth/user-not-found'; throw x; } }) };
 const orig = Module._load; Module._load = function (r, ...a) { return r === 'firebase-admin' ? adminStub : orig.call(this, r, ...a); };
-process.env.POLAR_WEBHOOK_SECRET = 'whsec_test'; process.env.FIREBASE_PROJECT_ID = 'p'; process.env.FIREBASE_CLIENT_EMAIL = 'e'; process.env.FIREBASE_PRIVATE_KEY = 'k';
+process.env.POLAR_WEBHOOK_SECRET = 'whsec_' + Buffer.from('super-secret-key-bytes').toString('base64') + '\n'; process.env.FIREBASE_PROJECT_ID = 'p'; process.env.FIREBASE_CLIENT_EMAIL = 'e'; process.env.FIREBASE_PRIVATE_KEY = 'k';
+let MODE = 'base64';
 const handler = require('../api/webhook/polar.js');
-function call(event, { badSig = false } = {}) {
+function call(event, { badSig = false, stringBody = false } = {}) {
   const body = JSON.stringify(event), id = 'msg_1', ts = String(Math.floor(Date.now() / 1000));
-  const sig = crypto.createHmac('sha256', 'whsec_test').update(`${id}.${ts}.${body}`).digest('base64');
+  const sig = crypto.createHmac('sha256', MODE === 'utf8' ? Buffer.from(process.env.POLAR_WEBHOOK_SECRET.trim(), 'utf8') : Buffer.from('super-secret-key-bytes')).update(`${id}.${ts}.${body}`).digest('base64');
   const handlers = {}; const req = { method: 'POST', headers: { 'webhook-id': id, 'webhook-timestamp': ts, 'webhook-signature': 'v1,' + (badSig ? 'AAAA' : sig) }, on: (e, f) => { handlers[e] = f; } };
   let out; const res = { status(c) { out = { code: c }; return this; }, json(j) { out.body = j; return this; } };
-  const p = handler(req, res); handlers.data(body); handlers.end(); return p.then(() => out);
+  if (stringBody) req.body = body;
+  const p = handler(req, res); if (!stringBody) { handlers.data(body); handlers.end(); } return p.then(() => out);
 }
 (async () => {
   assert.strictEqual((await call({ type: 'order.paid', data: { id: 'o1', customer: { email: 'Buyer@Example.com' } } }, { badSig: true })).code, 403);
@@ -34,5 +36,9 @@ function call(event, { badSig = false } = {}) {
   await call({ type: 'checkout.updated', data: { id: 'c4', status: 'open', customer_email: 'buyer@example.com' } });
   await call({ type: 'order.refunded', data: { id: 'o1', customer: { email: 'buyer@example.com' } } });
   assert.strictEqual(store['users/UID1'].isPremium, false);
+  MODE = 'utf8'; // older Polar: raw utf-8 secret as key
+  assert.strictEqual((await call({ type: 'order.paid', data: { id: 'o9', customer: { email: 'buyer@example.com' } } })).code, 200);
+  MODE = 'base64'; // body already read by the platform (string)
+  assert.strictEqual((await call({ type: 'order.paid', data: { id: 'o10', customer: { email: 'buyer@example.com' } } }, { stringBody: true })).code, 200);
   console.log('polar webhook: all tests passed');
 })().catch(e => { console.error(e); process.exit(1); });

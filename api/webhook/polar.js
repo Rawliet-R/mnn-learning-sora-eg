@@ -31,30 +31,49 @@ function initFirebase() {
   return admin.firestore();
 }
 
-function readRawBody(req) {
+// Raw body: with bodyParser disabled the request is an unread stream. If something already consumed it
+// (req.body set, or a Buffer/string), reuse that instead of waiting for stream events that never come.
+async function readRawBody(req) {
+  if (Buffer.isBuffer(req.rawBody)) return req.rawBody.toString('utf8');
+  if (typeof req.rawBody === 'string') return req.rawBody;
+  if (Buffer.isBuffer(req.body)) return req.body.toString('utf8');
+  if (typeof req.body === 'string') return req.body;
+  if (req.body && typeof req.body === 'object' && (req.readableEnded || req.complete || req.destroyed)) {
+    return JSON.stringify(req.body); // last resort: key order may differ, signature can then fail
+  }
   return new Promise((resolve, reject) => {
-    let data = '';
-    req.on('data', (c) => { data += c; });
-    req.on('end', () => resolve(data));
+    const chunks = [];
+    req.on('data', (c) => chunks.push(Buffer.isBuffer(c) ? c : Buffer.from(c)));
+    req.on('end', () => resolve(Buffer.concat(chunks).toString('utf8')));
     req.on('error', reject);
   });
 }
 
 // Standard Webhooks: HMAC-SHA256 over "{webhook-id}.{webhook-timestamp}.{rawBody}".
+// Main key: base64-decoded secret without the "whsec_" prefix. Fallback: raw utf-8 secret (older Polar behaviour).
 function verifySignature(rawBody, headers, secret, toleranceSec = 300) {
   const id = headers['webhook-id'];
   const ts = headers['webhook-timestamp'];
   const sigHeader = headers['webhook-signature'];
-  if (!id || !ts || !sigHeader) return false;
+  if (!id || !ts || !sigHeader || !secret) return false;
+
   const age = Math.abs(Math.floor(Date.now() / 1000) - Number(ts));
   if (!Number.isFinite(age) || age > toleranceSec) return false;
-  const expected = crypto.createHmac('sha256', Buffer.from(secret, 'utf8')).update(`${id}.${ts}.${rawBody}`).digest();
+
+  const cleanSecret = String(secret).trim();
+  const keys = [
+    Buffer.from(cleanSecret.replace(/^whsec_/, ''), 'base64'),
+    Buffer.from(cleanSecret, 'utf8'),
+  ];
+  const payload = `${id}.${ts}.${rawBody}`;
+  const expectedSigs = keys.map((k) => crypto.createHmac('sha256', k).update(payload).digest());
+
   return String(sigHeader).split(' ').some((part) => {
     const [version, sig] = part.split(',');
     if (version !== 'v1' || !sig) return false;
     let given;
     try { given = Buffer.from(sig, 'base64'); } catch (e) { return false; }
-    return given.length === expected.length && crypto.timingSafeEqual(given, expected);
+    return expectedSigs.some((exp) => given.length === exp.length && crypto.timingSafeEqual(given, exp));
   });
 }
 
