@@ -16,7 +16,12 @@
   // ── Edition flags ─────────────────────────────────────────
   // 'en' = English-only standalone edition (Indonesian UI hidden, not removed).
   // Set window.MNN_EDITION = 'id' before this script to restore the bilingual build.
-  var EDITION = (window.MNN_EDITION || "en");
+  // Hostname lock: any host containing "mnn-en" (e.g. mnn-en.rawliet-app.uk) is always the English edition,
+  // regardless of window.MNN_EDITION or a stale "mnn_lang" value in localStorage.
+  var IS_EN_HOST = /mnn-en/i.test(window.location.hostname || "");
+  var EDITION = IS_EN_HOST ? "en" : (window.MNN_EDITION || "en");
+  window.MNN_IS_EN_HOST = IS_EN_HOST;
+  if (EDITION === "en") { try { localStorage.setItem(STORAGE_KEY, "en"); } catch (e) {} }
   var EDITION_FLAGS = {
     showLanguagePicker: EDITION !== "en",
     showMoreApps: EDITION !== "en",   // "Aplikasi Lainnya" panel

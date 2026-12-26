@@ -8,8 +8,7 @@ This project is a standalone English edition. Deploy it as a **new Vercel projec
 bash scripts/prepare-en-deploy.sh
 ```
 Removes the Tripay / AI proxy functions, the QRIS image, the Indonesian APK and the leftover snippet files.
-`api/` then contains only `polar-create-checkout.js` and `polar-webhook.js`.
-(`vercel.json` already lists only those two functions.)
+`api/` then contains only `webhook/polar.js` (already listed in `vercel.json`).
 
 ## 1. Edit before the first deploy
 | File | What to change |
@@ -29,42 +28,31 @@ also be Premium here) — only do this on purpose.
 3. Firestore → create a document `config/appSettings` with:
    `autoPaymentEnabled: true`, `autoPaymentMaintenance: false`
    (the checkout function refuses to run unless this flag is on).
-4. Project settings → Service accounts → generate a key → paste the whole JSON into the Vercel env var `FIREBASE_SERVICE_ACCOUNT`.
+4. Project settings → Service accounts → generate a key → copy `project_id`, `client_email`, `private_key` into the Vercel env vars of section 3.
 5. Firestore rules — a starting point to review (not tested against your app's full read/write paths):
    - `users/{uid}`: a signed-in user may read/write their own document **except** `isPremium`, `premiumSource`,
      `premiumActivatedAt`, `premiumRevokedAt` (only the server, via the service account, may set those).
    - `transactions/{id}`: read only if `resource.data.uid == request.auth.uid`; no client writes.
    - `config/appSettings`: read-only for clients.
 
-## 3. Polar (payments) — do everything in the **Sandbox** first
-Sandbox is a separate environment (sandbox.polar.sh): its own account, organization, products and access tokens.
-1. Create an organization, then a product: **MNN Learning Premium — Lifetime**, one-time, USD, e.g. 9.99. Copy the **Product ID**.
-2. Settings → Developers → create an **Access Token**.
-3. Settings → Webhooks → add endpoint: `https://<your-domain>/api/polar-webhook`, format **Raw**,
-   events **order.paid** and **order.refunded**. Copy the **signing secret**.
-4. Vercel → Settings → Environment Variables:
+## 3. Polar (payments) — Checkout Link + webhook
+The app opens the static Polar **Checkout Link** (set in `polar-pay.js` → `CHECKOUT_LINK`). When the user is signed in,
+`?customer_email=<Firebase email>` is appended, so the buyer's email in Polar equals the account email.
+Polar then calls `POST /api/webhook/polar`, which finds the Firebase user by that email and sets
+`isPremium: true`, `premiumProvider: "polar"`, `premiumUpdatedAt`.
+
+1. Polar → the checkout link's **Success URL**: `https://mnn-en.rawliet-app.uk/?premium=return`.
+2. Polar → Settings → Webhooks → Add endpoint: `https://mnn-en.rawliet-app.uk/api/webhook/polar`, format **Raw**,
+   events **order.paid**, **checkout.updated**, **order.refunded**. Copy the **signing secret**.
+3. Vercel → Project → Settings → Environment Variables (Production, then redeploy):
 
 | Variable | Value |
 |---|---|
-| `POLAR_ENV` | `sandbox` (later `production`) |
-| `POLAR_ACCESS_TOKEN` | the token from step 2 |
-| `POLAR_PRODUCT_ID` | the product ID from step 1 |
-| `POLAR_WEBHOOK_SECRET` | the signing secret from step 3 |
-| `FIREBASE_SERVICE_ACCOUNT` | JSON from section 2 |
-| `APP_BASE_URL` | `https://<your-domain>` (no trailing slash) |
-| `POLAR_REVOKE_ON_REFUND` | optional, `false` to keep Premium after a refund (default: revoke) |
+| `POLAR_WEBHOOK_SECRET` | the signing secret from step 2 |
+| `FIREBASE_PROJECT_ID` | `project_id` in the service-account JSON |
+| `FIREBASE_CLIENT_EMAIL` | `client_email` in the JSON |
+| `FIREBASE_PRIVATE_KEY` | `private_key` in the JSON, pasted whole (with the `\n` sequences) |
+| `POLAR_REVOKE_ON_REFUND` | optional, `false` to keep Premium after a refund |
 
-5. Test: sign in → open Premium → **Upgrade** → pay with a sandbox test card (see Polar's Sandbox page for the current one)
-   → you return to the app, the "verifying payment" overlay appears, and Premium turns on (Firestore: `users/{uid}.isPremium = true`,
-   `transactions/{ref}.status = "paid"`). Then refund the order in the Polar dashboard and confirm Premium is revoked.
-
-## 4. Going live
-1. Complete Polar's account review (identity verification + payout account) — payouts are held until it passes.
-2. In the **production** Polar dashboard create the product, an access token and a webhook again (sandbox values do not carry over).
-3. Switch the Vercel variables to the production values and set `POLAR_ENV=production`, then redeploy.
-4. Before announcing: publish reviewed Privacy / Terms / Refund pages (drafts are in `legal-drafts/`, with placeholders) and add a support email address; link them from Settings and the Premium modal.
-
-## 5. Things to know
-- Premium is granted by the webhook, never by the browser. The `?premium=return&ref=…` page only *verifies* what the webhook wrote.
-- The webhook checks the Standard Webhooks signature and ignores orders for other products (`POLAR_PRODUCT_ID`).
-- Local check of the two functions (no network needed): `node dev-tests/polar-functions.test.js` (needs `firebase-admin` and `standardwebhooks` installed locally).
+4. Test: `node dev-tests/polar-webhook.test.js` (offline). Then pay once and check `users/{uid}` in Firestore.
+   Payments whose email matches no Firebase account are stored as `transactions/POLAR-<id>` with `status: "unmatched"`.

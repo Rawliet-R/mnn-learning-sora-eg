@@ -5,8 +5,8 @@
    (QRIS / Tripay / WhatsApp / Instagram) is hidden, not deleted.
 
    Flow (same pattern as the Tripay flow):
-     button → POST /api/polar-create-checkout → redirect to Polar
-     Polar → POST /api/polar-webhook (order.paid) → users/{uid}.isPremium
+     button → Polar Checkout Link (+ ?customer_email=<account email>)
+     Polar → POST /api/webhook/polar (order.paid) → users/{uid}.isPremium
      return → /?premium=return&ref=...  (existing handler verifies
      transactions/{ref} in Firestore and shows the result)
    ============================================================ */
@@ -15,8 +15,14 @@
   var FLAGS = window.MNN_EDITION_FLAGS || {};
   if (FLAGS.paymentProvider !== "polar") return;
 
-  // ---- Edit here when the price changes (must match the product in Polar) ----
+  // ---- Edit here when the price / checkout link changes (must match the product in Polar) ----
   var PRICE_LABEL = "$9.99";
+  var CHECKOUT_LINK = "https://buy.polar.sh/polar_cl_PFJEmgyVYJ0JEbjha9IByLI0ksCokFuEF2E5o0KFGx6";
+
+  function checkoutUrl() {
+    var email = (typeof AUTH !== "undefined" && AUTH && AUTH.user && AUTH.user.email) || "";
+    return email ? CHECKOUT_LINK + "?customer_email=" + encodeURIComponent(email) : CHECKOUT_LINK;
+  }
 
   var LEGACY_IDS = [
     "pm-identity-card", "pm-guest-note", "pm-msg-preview-wrap",
@@ -68,8 +74,11 @@
     note.innerHTML = "Secure checkout by Polar &middot; cards &amp; local payment methods<br>One-time payment &middot; lifetime access &middot; no subscription";
     var fine = document.createElement("p");
     fine.style.cssText = "margin:0;text-align:center;font-size:10.5px;line-height:1.6;color:var(--pm-navy-soft,#6b7a99)";
-    fine.textContent = "Payments are processed by Polar, our Merchant of Record. You will receive a receipt by email, and Premium activates automatically, usually within a minute.";
-    block.appendChild(btn); block.appendChild(note); block.appendChild(fine);
+    fine.textContent = "Payments are securely processed by Polar, our Merchant of Record. Use the same email as your account: Premium activates automatically, usually within a minute.";
+    var legal = document.createElement("div");
+    legal.style.cssText = "text-align:center;font-size:10.5px;color:var(--pm-navy-soft,#6b7a99)";
+    legal.innerHTML = '<a href="https://rawliet-app.uk/en/terms" target="_blank" rel="noopener" style="color:inherit">Terms</a> &middot; <a href="https://rawliet-app.uk/en/privacy" target="_blank" rel="noopener" style="color:inherit">Privacy</a> &middot; <a href="https://rawliet-app.uk/en/refund" target="_blank" rel="noopener" style="color:inherit">Refund</a>';
+    block.appendChild(btn); block.appendChild(note); block.appendChild(fine); block.appendChild(legal);
     if (cta && cta.parentElement) cta.parentElement.insertBefore(block, cta.parentElement.firstChild);
     else host.appendChild(block);
     refresh();
@@ -92,25 +101,9 @@
       alert("Demo build: in the live app this opens the secure Polar checkout for " + PRICE_LABEL + ".");
       return;
     }
-    var label = document.getElementById("pm-polar-btn-label");
-    var original = label.textContent;
-    btn.disabled = true;
-    label.textContent = "Opening secure checkout…";
-    try {
-      var res = await fetch("/api/polar-create-checkout", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ uid: AUTH.user.uid, email: AUTH.user.email || "" })
-      });
-      var data = await res.json().catch(function () { return {}; });
-      if (!res.ok || !data.paymentUrl) throw new Error(data.error || "Could not start checkout");
-      window.location.href = data.paymentUrl;
-    } catch (err) {
-      console.error("[polar-pay]", err);
-      alert("Could not start the payment: " + (err.message || "something went wrong") + ".\nPlease try again in a moment.");
-      btn.disabled = false;
-      label.textContent = original;
-    }
+    // Static Polar Checkout Link; the buyer's email is pre-filled with the Firebase account email so the
+    // webhook (/api/webhook/polar) can match the payment to the account.
+    window.location.href = checkoutUrl();
   }
 
   // wrap the existing modal opener: refresh the button state, keep everything else untouched

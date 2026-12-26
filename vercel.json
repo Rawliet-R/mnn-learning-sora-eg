@@ -1,10 +1,7 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "functions": {
-    "api/polar-create-checkout.js": {
-      "maxDuration": 30
-    },
-    "api/polar-webhook.js": {
+    "api/webhook/polar.js": {
       "maxDuration": 15
     }
   },

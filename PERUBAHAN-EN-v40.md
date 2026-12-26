@@ -22,6 +22,7 @@ SRS review, roadmap, onboarding, premium panel). The English edition keeps its o
 - English text added for: onboarding guide, SRS review card, roadmap details, navigation labels, premium comparison, aria-labels.
 - Indonesian-only pages and APIs removed (contact, FAQ, privacy, terms, refund, Tripay functions, QRIS image, ID APK, master_kotoba.json).
 - Service worker cache: `mnn-en-v3`.
+- v40b: hostname lock (`mnn-en` → English), Polar Checkout Link with `?customer_email=`, webhook `api/webhook/polar.js` (matches buyer by email via Firebase Auth), Terms/Privacy/Refund footer links.
 
 ## Known gaps
 - Legal pages for the English domain are still drafts in `legal-drafts/`.
