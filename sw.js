@@ -23,7 +23,7 @@
 // ═══════════════════════════════════════════════════════════
 // CONFIG
 // ═══════════════════════════════════════════════════════════
-const CACHE       = 'mnn-en-v3';
+const CACHE       = 'mnn-en-v4';
 const OFFLINE_URL = './offline.html';
 // Cache CDN terpisah & TIDAK ikut dihapus saat versi naik — supaya Firebase SDK selalu tersedia
 // saat update (dulu ikut terhapus, lalu app macet di splash kalau sinyal lemah).

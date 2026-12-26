@@ -27,3 +27,6 @@ SRS review, roadmap, onboarding, premium panel). The English edition keeps its o
 ## Known gaps
 - Legal pages for the English domain are still drafts in `legal-drafts/`.
 - Polar product id / price must match `PRICE_LABEL` in `polar-pay.js` (see DEPLOY-EN.md).
+- v40c: Payment status card (Verifying / Premium Active / Not Yet Confirmed / Cancelled) redesigned: white card with a thin blue border and the Fuji/torii ornament on top, Sora-blue title and button, dark-blue blurred backdrop (replaces the dark card with the red border). The "Premium is now active" toast uses the same style. Styles live in styles.css (.pmr-*).
+- v40c: About section social links replaced with the English-edition accounts (Facebook Rawliet.EN, Instagram @rawliet.en, TikTok @rawliet.en, YouTube @rawliet-en); the WhatsApp community button is removed.
+- v40c: Texts that sent buyers to the WhatsApp admin or a Contact page now point to Instagram @rawliet.en (the English edition has no WhatsApp or Contact page). Service-worker cache: `mnn-en-v4`.

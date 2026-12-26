@@ -4666,7 +4666,7 @@ function renderPremiumGateHTML(featureName, desc) {
 // Format: 62 + phone (no leading 0). Example: 6281234567890
 // ════════════════════════════════════════════════════════
 const ADMIN_WA_NUMBER = '6285601381064'; // GANTI dengan nomor WA admin yang sebenarnya
-const ADMIN_IG_URL    = 'https://www.instagram.com/rawliet.id?igsh=MWV6Z2p4b3hidjk5NQ==';
+const ADMIN_IG_URL    = 'https://www.instagram.com/rawliet.en';
 
 // ── Member ID System ─────────────────────────────────────
 // Format: MNN-XXXXXX (6-digit random number)
@@ -5959,15 +5959,19 @@ async function _handlePremiumReturnRedirect() {
     if (!uid) return;
 
     const overlay = document.createElement('div');
-    overlay.style.cssText = 'position:fixed;inset:0;z-index:99999;display:flex;align-items:center;justify-content:center;background:rgba(4,7,15,.85);backdrop-filter:blur(4px);font-family:"DM Sans",sans-serif';
+    overlay.className = 'pmr-overlay';
     overlay.innerHTML = `
-      <div style="width:90%;max-width:340px;background:#070c1a;border:1.5px solid #e8384f;border-radius:20px;padding:28px 22px;display:flex;flex-direction:column;align-items:center;gap:14px;text-align:center;color:#f5f7fb">
-        <span id="pm-return-spinner" style="width:32px;height:32px;border:3px solid #25355e;border-top-color:#e8384f;border-radius:50%;display:inline-block;animation:pmSpin .8s linear infinite"></span>
-        <div id="pm-return-title" style="font-weight:700;font-size:15px">${T('pay.verifying','Memverifikasi pembayaran…')}</div>
-        <div id="pm-return-body" style="font-size:12px;color:#aab3c9;line-height:1.6">${T('pay.verifyWait','Mohon tunggu sebentar, kami sedang mengecek status pembayaran kamu.')}</div>
-        <div style="display:none;gap:8px" id="pm-return-actions">
-          <button id="pm-return-retry" style="display:none;padding:10px 18px;border-radius:12px;border:1.5px solid #e8384f;background:transparent;color:#f5f7fb;font-weight:700;font-size:13px;cursor:pointer">${T('quiz.retry','Coba Lagi')}</button>
-          <button id="pm-return-close" style="display:none;padding:10px 20px;border-radius:12px;border:none;background:linear-gradient(135deg,#e8384f,#c11f38);color:#fff;font-weight:700;font-size:13px;cursor:pointer">${T('pay.gotIt','Oke, Mengerti')}</button>
+      <div class="pmr-card" role="dialog" aria-modal="true" aria-labelledby="pm-return-title" data-state="loading">
+        <div class="pmr-orn" aria-hidden="true"></div>
+        <div class="pmr-body">
+          <span id="pm-return-spinner" class="pmr-spin"></span>
+          <span id="pm-return-mark" class="pmr-mark" style="display:none"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m8 12.5 2.8 2.8L16.5 9.5"/></svg></span>
+          <div id="pm-return-title" class="pmr-title">${T('pay.verifying','Memverifikasi pembayaran…')}</div>
+          <div id="pm-return-body" class="pmr-text">${T('pay.verifyWait','Mohon tunggu sebentar, kami sedang mengecek status pembayaran kamu.')}</div>
+          <div class="pmr-actions" id="pm-return-actions" style="display:none">
+            <button id="pm-return-retry" class="pmr-btn pmr-btn-ghost" style="display:none">${T('quiz.retry','Coba Lagi')}</button>
+            <button id="pm-return-close" class="pmr-btn" style="display:none">${T('pay.gotIt','Oke, Mengerti')}</button>
+          </div>
         </div>
       </div>`;
     document.body.appendChild(overlay);
@@ -5981,6 +5985,7 @@ async function _handlePremiumReturnRedirect() {
     const setResult = (state) => {
         if (_overlayGone) return; // overlay sudah ditutup user — jangan sentuh DOM yang udah lepas
         overlay.querySelector('#pm-return-spinner').style.display = 'none';
+        overlay.querySelector('.pmr-card').dataset.state = state;
         overlay.querySelector('#pm-return-actions').style.display = 'flex';
         const title = overlay.querySelector('#pm-return-title');
         const body  = overlay.querySelector('#pm-return-body');
@@ -5989,18 +5994,16 @@ async function _handlePremiumReturnRedirect() {
         closeBtn.style.display = 'inline-block';
         if (state === 'success') {
             retryBtn.style.display = 'none';
-            title.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="width:16px;height:16px;display:inline;vertical-align:-2px;flex-shrink:0"><path d="M12 3v4M12 17v4M5 12H3M21 12h-2M7.05 7.05 5.64 5.64M18.36 18.36l-1.41-1.41M7.05 16.95l-1.41 1.41M18.36 5.64l-1.41 1.41"/><circle cx="12" cy="12" r="3"/></svg> ' + T('pay.active','Premium Aktif!');
-            title.style.color = '#4ade80';
+            overlay.querySelector('#pm-return-mark').style.display = 'inline-flex';
+            title.textContent = T('pay.active','Premium Aktif!');
             body.textContent = T('pay.successBody','Pembayaran berhasil dan akses Premium kamu sudah aktif. Selamat belajar!');
         } else if (state === 'failed') {
             retryBtn.style.display = 'inline-block';
             title.textContent = T('pay.cancelledTitle','Transaksi Dibatalkan');
-            title.style.color = '#f5f7fb';
             body.innerHTML = T('pay.cancelledBody','Sepertinya kamu belum menyelesaikan pembayaran, atau transaksinya sudah kadaluarsa. Nggak masalah — kamu bisa coba lagi kapan aja.');
         } else {
             retryBtn.style.display = 'none';
             title.textContent = T('pay.pendingTitle','Belum Ada Konfirmasi');
-            title.style.color = '#f5f7fb';
             body.innerHTML = T('pay.pendingBody','Kalau kamu sudah bayar, kami akan aktifkan Premium otomatis di halaman ini begitu konfirmasinya masuk — boleh tutup jendela ini dan lanjut belajar sambil nunggu.<br>Kalau belum sempat bayar, coba lagi aja lewat menu Upgrade Premium. Kalau sudah bayar tapi lebih dari 30 menit belum aktif, hubungi Admin via WhatsApp.');
         }
     };
@@ -6010,7 +6013,7 @@ async function _handlePremiumReturnRedirect() {
     function _showPremiumActivatedToast() {
         if (!_overlayGone) return; // overlay masih ada, setResult('success') sudah cukup
         const toast = document.createElement('div');
-        toast.style.cssText = 'position:fixed;left:50%;bottom:24px;transform:translateX(-50%);z-index:99999;background:#070c1a;border:1.5px solid #4ade80;border-radius:14px;padding:12px 18px;color:#f5f7fb;font-family:"DM Sans",sans-serif;font-size:13px;font-weight:600;box-shadow:0 8px 24px rgba(0,0,0,.4);display:flex;align-items:center;gap:8px';
+        toast.className = 'pmr-toast';
         toast.innerHTML = T('premium.activeToast','Premium kamu sudah aktif!');
         document.body.appendChild(toast);
         setTimeout(() => toast.remove(), 6000);
